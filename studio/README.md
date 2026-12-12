@@ -28,7 +28,7 @@ Or run the steps one at a time:
 | Step | Command | Output |
 |---|---|---|
 | Voice | `npm run voice -- <slug>` | `public/stories/<slug>/vo.wav` and `words.json` (word timings) |
-| Check framing | `npm run stills -- <slug> [3,7,12]` | `stills/<slug>/shot-NN.jpg` and `sheet.jpg` |
+| Check framing | `npm run stills -- <slug> [3,7,12]` | `stills/<slug>/shot-NN.jpg` and `sheet.jpg`. Prefix `STILL_AT=end` to see boards fully drawn |
 | Preview live | `npm run studio` | Remotion Studio: set the `slug` prop |
 | Final render | `npm run render -- <slug>` | `out/<slug>.mp4` (h264 CRF 18, AAC, loudnorm −14 LUFS / −1.5 dBTP) |
 
@@ -91,7 +91,7 @@ M: A rocket? On a cycle? Next you'll launch it from a church!
 2. Write about 8 beats, 150–190 words: hook (first 2 s) → mock / disbelief → setup → struggle → turn → payoff number → twist → button line.
 3. Run `npm run voice -- <slug>` and aim for 3.3–3.5 words/s. The script prints the duration.
 4. Write the shots: a new shot every 1.5–2.5 s, with roughly every 4th shot a hold or a board.
-5. Run `npm run stills -- <slug>` and open `stills/<slug>/sheet.jpg`. Fix anything cropped, off-frame or empty, then re-render just those shots with `npm run stills -- <slug> 4,9`.
+5. Run `npm run stills -- <slug>` and open `stills/<slug>/sheet.jpg`. Fix anything cropped, off-frame or empty, then re-render just those shots with `npm run stills -- <slug> 4,9`. Then check the boards with `STILL_AT=end`. A board's cue must be spoken *inside* its shot, and nothing important should sit in the caption band (about y 1240–1380 of 1920).
 6. Run `npm run render -- <slug>`, then watch it once with sound.
 
 ## Layout
