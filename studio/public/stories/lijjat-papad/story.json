@@ -1,0 +1,1170 @@
+{
+ "slug": "lijjat-papad",
+ "title": "Seven women, 80 rupees, one rooftop",
+ "music": "cheerful",
+ "voices": {
+  "N": {
+   "voice": "en-IN-PrabhatNeural",
+   "rate": "+22%"
+  },
+  "M": {
+   "voice": "en-IN-PrabhatNeural",
+   "rate": "+18%",
+   "pitch": "-10Hz"
+  }
+ },
+ "cast": {
+  "jaswanti": {
+   "hair": "bun",
+   "bindi": true,
+   "outfit": "saree",
+   "top": "#fdd835",
+   "bottom": "#c62828",
+   "accent": "#2e7d32"
+  },
+  "w2": {
+   "hair": "bun",
+   "bindi": true,
+   "outfit": "saree",
+   "top": "#4fc3f7",
+   "bottom": "#6a1b9a",
+   "accent": "#ffeb3b"
+  },
+  "w3": {
+   "hair": "bun",
+   "glasses": true,
+   "outfit": "saree",
+   "top": "#a5d6a7",
+   "bottom": "#ef6c00",
+   "accent": "#ffffff"
+  },
+  "w4": {
+   "hair": "bun",
+   "bindi": true,
+   "outfit": "saree",
+   "top": "#f48fb1",
+   "bottom": "#00897b",
+   "accent": "#ffd54f"
+  },
+  "parekh": {
+   "hat": "topi",
+   "glasses": true,
+   "outfit": "kurta",
+   "top": "#fafafa",
+   "bottom": "#ffffff"
+  },
+  "mocker": {
+   "hair": "short",
+   "mustache": true,
+   "outfit": "shirt",
+   "top": "#ffcc80",
+   "bottom": "#5d4037"
+  }
+ },
+ "shots": [
+  {
+   "at": "In 1959,",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      7.4
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      6.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jaswanti",
+     "pos": [
+      -0.85,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "rollingpin"
+    },
+    {
+     "id": "w2",
+     "pos": [
+      0,
+      -0.3
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "papad"
+    },
+    {
+     "id": "w3",
+     "pos": [
+      0.85,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "rollingpin",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "kind": "papads",
+     "pos": [
+      0,
+      0,
+      1.4
+     ]
+    }
+   ],
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "at": "On a rooftop.",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      1.5,
+      2.6,
+      6
+     ],
+     "target": [
+      0,
+      0.5,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      3,
+      4.5,
+      9
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "jaswanti",
+     "pos": [
+      -0.85,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "w2",
+     "pos": [
+      0,
+      -0.3
+     ],
+     "face": "grin",
+     "pose": "raise"
+    },
+    {
+     "id": "w3",
+     "pos": [
+      0.85,
+      0
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "papad"
+    }
+   ],
+   "props": [
+    {
+     "kind": "papads",
+     "pos": [
+      0,
+      0,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Eighty rupees?",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "rupees?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "That won't even",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    },
+    {
+     "id": "jaswanti",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "smug",
+     "pose": "arms_crossed",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "They lived in Girgaon,",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      -3,
+      5,
+      14
+     ],
+     "target": [
+      0,
+      0.5,
+      -6
+     ]
+    },
+    "to": {
+     "pos": [
+      1,
+      3.6,
+      11.5
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jaswanti",
+     "pos": [
+      -0.3,
+      0
+     ],
+     "face": "smile",
+     "pose": "raise"
+    },
+    {
+     "id": "w4",
+     "pos": [
+      0.4,
+      0.1
+     ],
+     "face": "smile",
+     "pose": "idle"
+    }
+   ]
+  },
+  {
+   "at": "They wanted to earn",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      3.2
+     ],
+     "target": [
+      0,
+      0.9,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      2.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "w2",
+     "pos": [
+      0,
+      -1
+     ],
+     "face": "worried",
+     "pose": "think",
+     "cues": [
+      {
+       "at": "home.",
+       "face": "smile",
+       "sprite": "heart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "They borrowed the money",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "parekh",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "smile",
+     "pose": "point"
+    },
+    {
+     "id": "jaswanti",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "item": "pad",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "Chhaganlal Parekh.",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "parekh",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "raise",
+     "cues": [
+      {
+       "at": "Parekh.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "On day one,",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.4,
+      2.2,
+      2.6
+     ],
+     "target": [
+      0,
+      0.1,
+      0.6
+     ]
+    },
+    "to": {
+     "pos": [
+      0.3,
+      2.0,
+      2.2
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "w3",
+     "pos": [
+      -0.6,
+      -0.4
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "rollingpin"
+    }
+   ],
+   "props": [
+    {
+     "kind": "papads",
+     "pos": [
+      0,
+      0,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "four packets of papad.",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "jaswanti",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "item": "papad",
+     "cues": [
+      {
+       "at": "four",
+       "sprite": "sparkle"
+      }
+     ]
+    },
+    {
+     "id": "mocker",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "shocked",
+     "pose": "idle",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": "papad.",
+     "file": "ding.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "Then they made a rule.",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "jaswanti",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "raise",
+     "cues": [
+      {
+       "at": "rule.",
+       "sprite": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Every woman who rolls",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      7.4
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      6.8
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "w2",
+     "pos": [
+      -0.85,
+      0
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "rollingpin"
+    },
+    {
+     "id": "jaswanti",
+     "pos": [
+      0,
+      -0.2
+     ],
+     "face": "grin",
+     "pose": "point"
+    },
+    {
+     "id": "w4",
+     "pos": [
+      0.85,
+      0
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "papad",
+     "flip": true,
+     "cues": [
+      {
+       "at": "owner.",
+       "face": "grin",
+       "pose": "cheer",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "In three years,",
+   "world": "rooftop",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      3.5,
+      9.5
+     ],
+     "target": [
+      0,
+      0.5,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      3.0,
+      8.0
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jaswanti",
+     "pos": [
+      -1.8,
+      0.5
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "w2",
+     "pos": [
+      -0.9,
+      -0.5
+     ],
+     "face": "smile",
+     "pose": "idle"
+    },
+    {
+     "id": "w3",
+     "pos": [
+      0,
+      0.6
+     ],
+     "face": "grin",
+     "pose": "raise"
+    },
+    {
+     "id": "w4",
+     "pos": [
+      0.9,
+      -0.4
+     ],
+     "face": "smile",
+     "pose": "idle"
+    },
+    {
+     "id": "w2",
+     "pos": [
+      1.8,
+      0.4
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "papads",
+     "pos": [
+      -0.6,
+      0,
+      1.8
+     ]
+    },
+    {
+     "kind": "papads",
+     "pos": [
+      1.2,
+      0,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "You see,",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "route",
+    "points": [
+     [
+      540,
+      520
+     ],
+     [
+      200,
+      1300
+     ],
+     [
+      540,
+      1450
+     ],
+     [
+      880,
+      1300
+     ],
+     [
+      540,
+      520
+     ]
+    ],
+    "labels": [
+     "dough centre",
+     "home",
+     "home",
+     "home",
+     ""
+    ],
+    "colors": [
+     "#e65100",
+     "#fdd835",
+     "#ffffff",
+     "#ffffff",
+     "#ffffff",
+     "#fdd835"
+    ],
+    "cues": {
+     "draw": "Women"
+    },
+    "bg": "#f6e2b3"
+   },
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "at": "so every papad",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      3.0
+     ],
+     "target": [
+      0,
+      0.9,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      2.4
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "w4",
+     "pos": [
+      0,
+      -1
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "item": "papad",
+     "cues": [
+      {
+       "at": "same.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "table",
+     "pos": [
+      0,
+      0,
+      -2.4
+     ]
+    }
+   ]
+  },
+  {
+   "at": "That's how Lijjat grew",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.4
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.8000000000000003
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jaswanti",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smug",
+     "pose": "hips"
+    }
+   ]
+  },
+  {
+   "at": "Today,",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "bars",
+    "values": [
+     7,
+     300,
+     45000
+    ],
+    "labels": [
+     "7",
+     "300+",
+     "45,000"
+    ],
+    "title": "women owners",
+    "colors": [
+     "#fdd835",
+     "#fb8c00",
+     "#e53935"
+    ],
+    "cues": {
+     "b0": "Today,",
+     "b1": "forty",
+     "b2": "women"
+    }
+   }
+  },
+  {
+   "at": "Its sales crossed",
+   "world": "rooftop",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      7.4
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "w2",
+     "pos": [
+      -0.85,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "jaswanti",
+     "pos": [
+      0,
+      -0.2
+     ],
+     "face": "grin",
+     "pose": "raise"
+    },
+    {
+     "id": "w3",
+     "pos": [
+      0.85,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer",
+     "flip": true
+    }
+   ],
+   "sparkles": [
+    0,
+    1.6,
+    -0.5
+   ],
+   "sfx": [
+    {
+     "at": "crore",
+     "file": "cheer.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "And in 2021,",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      3.2
+     ],
+     "target": [
+      0,
+      0.9,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      2.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jaswanti",
+     "pos": [
+      0,
+      -1
+     ],
+     "face": "grin",
+     "pose": "salute",
+     "cues": [
+      {
+       "at": "Padma Shri.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Padma",
+     "file": "sparkle.wav"
+    }
+   ]
+  },
+  {
+   "at": "Eighty rupees, huh?",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "rollingpin",
+     "cues": [
+      {
+       "at": "join?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Sorry.",
+   "world": "rooftop",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "jaswanti",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "smug",
+     "pose": "arms_crossed"
+    },
+    {
+     "id": "mocker",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "sad",
+     "pose": "shrug",
+     "flip": true,
+     "cues": [
+      {
+       "at": "members.",
+       "sprite": "sweat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

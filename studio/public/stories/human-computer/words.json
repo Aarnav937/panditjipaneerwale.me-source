@@ -1,0 +1,1181 @@
+{
+ "duration": 48.424,
+ "words": [
+  {
+   "text": "In",
+   "start": 0.085,
+   "end": 0.395,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "1980,",
+   "start": 0.395,
+   "end": 1.013,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "a",
+   "start": 1.159,
+   "end": 1.202,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "computer",
+   "start": 1.212,
+   "end": 1.666,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "in",
+   "start": 1.736,
+   "end": 1.868,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "London",
+   "start": 1.876,
+   "end": 2.165,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "picked",
+   "start": 2.165,
+   "end": 2.375,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "two",
+   "start": 2.437,
+   "end": 2.533,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "random",
+   "start": 2.533,
+   "end": 2.866,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "thirteen",
+   "start": 2.874,
+   "end": 3.268,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "digit",
+   "start": 3.268,
+   "end": 3.496,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "numbers.",
+   "start": 3.496,
+   "end": 3.934,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "A",
+   "start": 4.079,
+   "end": 4.114,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "woman",
+   "start": 4.123,
+   "end": 4.394,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "multiplied",
+   "start": 4.394,
+   "end": 4.902,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "them",
+   "start": 4.902,
+   "end": 5.164,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "in",
+   "start": 5.209,
+   "end": 5.322,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "her",
+   "start": 5.331,
+   "end": 5.497,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "head.",
+   "start": 5.497,
+   "end": 5.751,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "In",
+   "start": 6.196,
+   "end": 6.295,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "her",
+   "start": 6.295,
+   "end": 6.485,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "head?",
+   "start": 6.485,
+   "end": 6.757,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "Impossible.",
+   "start": 6.902,
+   "end": 7.418,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "Even",
+   "start": 7.564,
+   "end": 7.771,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "I",
+   "start": 7.808,
+   "end": 7.962,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "need",
+   "start": 7.962,
+   "end": 8.187,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "a",
+   "start": 8.251,
+   "end": 8.305,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "calculator",
+   "start": 8.305,
+   "end": 8.867,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "for",
+   "start": 8.867,
+   "end": 9.066,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "my",
+   "start": 9.066,
+   "end": 9.229,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "bill!",
+   "start": 9.229,
+   "end": 9.482,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "The",
+   "start": 9.926,
+   "end": 9.988,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "numbers",
+   "start": 9.988,
+   "end": 10.355,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "were",
+   "start": 10.399,
+   "end": 10.592,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "chosen",
+   "start": 10.609,
+   "end": 10.942,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "at",
+   "start": 10.994,
+   "end": 11.178,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "Imperial",
+   "start": 11.213,
+   "end": 11.59,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "College.",
+   "start": 11.59,
+   "end": 11.931,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "They",
+   "start": 12.077,
+   "end": 12.199,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "looked",
+   "start": 12.251,
+   "end": 12.453,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "like",
+   "start": 12.479,
+   "end": 12.698,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "this.",
+   "start": 12.698,
+   "end": 12.96,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "Shakuntala",
+   "start": 13.217,
+   "end": 13.68,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "Devi",
+   "start": 13.68,
+   "end": 13.909,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "closed",
+   "start": 13.909,
+   "end": 14.215,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "her",
+   "start": 14.215,
+   "end": 14.373,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "eyes.",
+   "start": 14.425,
+   "end": 14.723,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "Twenty",
+   "start": 14.979,
+   "end": 15.259,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "eight",
+   "start": 15.312,
+   "end": 15.487,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "seconds",
+   "start": 15.487,
+   "end": 15.854,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "later,",
+   "start": 15.854,
+   "end": 16.196,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "she",
+   "start": 16.341,
+   "end": 16.516,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "gave",
+   "start": 16.516,
+   "end": 16.735,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "the",
+   "start": 16.735,
+   "end": 16.849,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "answer.",
+   "start": 16.857,
+   "end": 17.216,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "Twenty",
+   "start": 17.361,
+   "end": 17.625,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "six",
+   "start": 17.625,
+   "end": 17.852,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "digits",
+   "start": 17.887,
+   "end": 18.194,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "long.",
+   "start": 18.194,
+   "end": 18.482,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "The",
+   "start": 18.739,
+   "end": 18.8,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "computer",
+   "start": 18.8,
+   "end": 19.229,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "checked",
+   "start": 19.229,
+   "end": 19.439,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "it.",
+   "start": 19.457,
+   "end": 19.623,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "She",
+   "start": 19.768,
+   "end": 19.917,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "was",
+   "start": 19.917,
+   "end": 20.154,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "right.",
+   "start": 20.154,
+   "end": 20.443,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "She",
+   "start": 20.699,
+   "end": 20.856,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "was",
+   "start": 20.856,
+   "end": 21.066,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "born",
+   "start": 21.066,
+   "end": 21.355,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "in",
+   "start": 21.417,
+   "end": 21.539,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "Bangalore.",
+   "start": 21.539,
+   "end": 21.907,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "Her",
+   "start": 22.052,
+   "end": 22.21,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "father",
+   "start": 22.21,
+   "end": 22.551,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "did",
+   "start": 22.551,
+   "end": 22.735,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "tricks",
+   "start": 22.779,
+   "end": 23.05,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "in",
+   "start": 23.094,
+   "end": 23.172,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "a",
+   "start": 23.181,
+   "end": 23.225,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "circus.",
+   "start": 23.225,
+   "end": 23.663,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "When",
+   "start": 23.919,
+   "end": 24.129,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "she",
+   "start": 24.129,
+   "end": 24.27,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "was",
+   "start": 24.27,
+   "end": 24.488,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "three,",
+   "start": 24.488,
+   "end": 24.769,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "he",
+   "start": 24.914,
+   "end": 25.019,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "taught",
+   "start": 25.027,
+   "end": 25.246,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "her",
+   "start": 25.246,
+   "end": 25.403,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "card",
+   "start": 25.403,
+   "end": 25.667,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "tricks.",
+   "start": 25.719,
+   "end": 26.043,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "She",
+   "start": 26.188,
+   "end": 26.381,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "beat",
+   "start": 26.389,
+   "end": 26.635,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "him",
+   "start": 26.635,
+   "end": 26.827,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "using",
+   "start": 26.827,
+   "end": 27.107,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "memory",
+   "start": 27.107,
+   "end": 27.493,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "and",
+   "start": 27.563,
+   "end": 27.738,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "numbers.",
+   "start": 27.738,
+   "end": 28.184,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "She",
+   "start": 28.44,
+   "end": 28.615,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "never",
+   "start": 28.615,
+   "end": 28.904,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "went",
+   "start": 28.904,
+   "end": 29.149,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "to",
+   "start": 29.149,
+   "end": 29.237,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "school.",
+   "start": 29.237,
+   "end": 29.587,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "But",
+   "start": 29.732,
+   "end": 29.899,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "soon,",
+   "start": 29.899,
+   "end": 30.197,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "she",
+   "start": 30.342,
+   "end": 30.481,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "was",
+   "start": 30.491,
+   "end": 30.683,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "showing",
+   "start": 30.683,
+   "end": 30.981,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "off",
+   "start": 30.998,
+   "end": 31.217,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "her",
+   "start": 31.217,
+   "end": 31.366,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "maths",
+   "start": 31.366,
+   "end": 31.672,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "on",
+   "start": 31.725,
+   "end": 31.874,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "stage.",
+   "start": 31.874,
+   "end": 32.198,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "You",
+   "start": 32.454,
+   "end": 32.55,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "see,",
+   "start": 32.55,
+   "end": 32.787,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "writing",
+   "start": 32.932,
+   "end": 33.274,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "a",
+   "start": 33.299,
+   "end": 33.352,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "twenty",
+   "start": 33.361,
+   "end": 33.641,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "six",
+   "start": 33.641,
+   "end": 33.851,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "digit",
+   "start": 33.878,
+   "end": 34.149,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "number",
+   "start": 34.149,
+   "end": 34.464,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "down",
+   "start": 34.464,
+   "end": 34.709,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "takes",
+   "start": 34.761,
+   "end": 35.024,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "most",
+   "start": 35.024,
+   "end": 35.295,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "of",
+   "start": 35.34,
+   "end": 35.453,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "us",
+   "start": 35.462,
+   "end": 35.593,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "longer",
+   "start": 35.593,
+   "end": 35.909,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "than",
+   "start": 35.909,
+   "end": 36.136,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "she",
+   "start": 36.136,
+   "end": 36.285,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "took",
+   "start": 36.293,
+   "end": 36.468,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "to",
+   "start": 36.486,
+   "end": 36.556,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "calculate",
+   "start": 36.556,
+   "end": 36.959,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "it.",
+   "start": 36.959,
+   "end": 37.117,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "Guinness",
+   "start": 37.373,
+   "end": 37.688,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "put",
+   "start": 37.688,
+   "end": 37.846,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "her",
+   "start": 37.846,
+   "end": 38.021,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "feat",
+   "start": 38.021,
+   "end": 38.301,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "in",
+   "start": 38.345,
+   "end": 38.432,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "its",
+   "start": 38.441,
+   "end": 38.59,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "book",
+   "start": 38.59,
+   "end": 38.774,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "of",
+   "start": 38.817,
+   "end": 38.949,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "world",
+   "start": 38.949,
+   "end": 39.255,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "records.",
+   "start": 39.281,
+   "end": 39.737,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "And",
+   "start": 39.993,
+   "end": 40.168,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 40.168,
+   "end": 40.273,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "world",
+   "start": 40.273,
+   "end": 40.562,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "gave",
+   "start": 40.571,
+   "end": 40.816,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "her",
+   "start": 40.816,
+   "end": 41.017,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "a",
+   "start": 41.088,
+   "end": 41.148,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "new",
+   "start": 41.148,
+   "end": 41.341,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "name.",
+   "start": 41.341,
+   "end": 41.657,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "The",
+   "start": 41.802,
+   "end": 41.889,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Human",
+   "start": 41.889,
+   "end": 42.178,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Computer.",
+   "start": 42.196,
+   "end": 42.633,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Okay.",
+   "start": 43.078,
+   "end": 43.349,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "Can",
+   "start": 43.495,
+   "end": 43.684,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "she",
+   "start": 43.684,
+   "end": 43.838,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "do",
+   "start": 43.838,
+   "end": 43.956,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "my",
+   "start": 43.974,
+   "end": 44.128,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "taxes?",
+   "start": 44.137,
+   "end": 44.589,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "She'd",
+   "start": 45.033,
+   "end": 45.279,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "rather",
+   "start": 45.288,
+   "end": 45.577,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "teach",
+   "start": 45.577,
+   "end": 45.822,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "you.",
+   "start": 45.822,
+   "end": 45.979,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "She",
+   "start": 46.124,
+   "end": 46.308,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "wrote",
+   "start": 46.308,
+   "end": 46.527,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "books",
+   "start": 46.536,
+   "end": 46.799,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "to",
+   "start": 46.807,
+   "end": 46.877,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "help",
+   "start": 46.877,
+   "end": 47.14,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "kids",
+   "start": 47.149,
+   "end": 47.394,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "love",
+   "start": 47.429,
+   "end": 47.674,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "numbers.",
+   "start": 47.674,
+   "end": 48.085,
+   "speaker": "N",
+   "line": 13
+  }
+ ]
+}

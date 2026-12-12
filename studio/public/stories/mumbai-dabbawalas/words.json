@@ -1,0 +1,1244 @@
+{
+ "duration": 50.997,
+ "words": [
+  {
+   "text": "Every",
+   "start": 0.085,
+   "end": 0.32,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "day",
+   "start": 0.32,
+   "end": 0.519,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "in",
+   "start": 0.597,
+   "end": 0.719,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "Mumbai,",
+   "start": 0.719,
+   "end": 1.023,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "about",
+   "start": 1.168,
+   "end": 1.419,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "five",
+   "start": 1.419,
+   "end": 1.671,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "thousand",
+   "start": 1.671,
+   "end": 1.966,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "men",
+   "start": 1.966,
+   "end": 2.158,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "deliver",
+   "start": 2.158,
+   "end": 2.522,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "two",
+   "start": 2.539,
+   "end": 2.627,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "hundred",
+   "start": 2.653,
+   "end": 2.905,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "thousand",
+   "start": 2.905,
+   "end": 3.226,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "home",
+   "start": 3.226,
+   "end": 3.443,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "cooked",
+   "start": 3.443,
+   "end": 3.643,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "lunches.",
+   "start": 3.66,
+   "end": 4.086,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "Without",
+   "start": 4.23,
+   "end": 4.543,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "a",
+   "start": 4.586,
+   "end": 4.639,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "single",
+   "start": 4.639,
+   "end": 4.951,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "app.",
+   "start": 4.951,
+   "end": 5.159,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "No",
+   "start": 5.6,
+   "end": 5.726,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "GPS?",
+   "start": 5.735,
+   "end": 6.283,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "No",
+   "start": 6.428,
+   "end": 6.544,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "tracking?",
+   "start": 6.562,
+   "end": 6.975,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "They'll",
+   "start": 7.119,
+   "end": 7.326,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "lose",
+   "start": 7.326,
+   "end": 7.587,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "half",
+   "start": 7.587,
+   "end": 7.784,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "of",
+   "start": 7.82,
+   "end": 7.919,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "them!",
+   "start": 7.919,
+   "end": 8.188,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "Meet",
+   "start": 8.629,
+   "end": 8.82,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "the",
+   "start": 8.855,
+   "end": 8.968,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "dabbawalas.",
+   "start": 8.968,
+   "end": 9.584,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "In",
+   "start": 9.728,
+   "end": 9.789,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "the",
+   "start": 9.789,
+   "end": 9.876,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "morning,",
+   "start": 9.876,
+   "end": 10.258,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "a",
+   "start": 10.389,
+   "end": 10.441,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "mother",
+   "start": 10.441,
+   "end": 10.693,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "packs",
+   "start": 10.702,
+   "end": 10.98,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "lunch",
+   "start": 10.98,
+   "end": 11.249,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "into",
+   "start": 11.293,
+   "end": 11.475,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "a",
+   "start": 11.51,
+   "end": 11.561,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "steel",
+   "start": 11.561,
+   "end": 11.823,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "tiffin.",
+   "start": 11.866,
+   "end": 12.135,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "A",
+   "start": 12.389,
+   "end": 12.424,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "dabbawala",
+   "start": 12.433,
+   "end": 12.902,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "picks",
+   "start": 12.902,
+   "end": 13.137,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "it",
+   "start": 13.18,
+   "end": 13.266,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "up",
+   "start": 13.266,
+   "end": 13.423,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "on",
+   "start": 13.458,
+   "end": 13.597,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "his",
+   "start": 13.606,
+   "end": 13.779,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "bicycle,",
+   "start": 13.779,
+   "end": 14.197,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "and",
+   "start": 14.341,
+   "end": 14.488,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "races",
+   "start": 14.488,
+   "end": 14.783,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "to",
+   "start": 14.783,
+   "end": 14.853,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "the",
+   "start": 14.853,
+   "end": 14.94,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "station.",
+   "start": 14.94,
+   "end": 15.287,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "Hundreds",
+   "start": 15.541,
+   "end": 15.889,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "of",
+   "start": 15.924,
+   "end": 16.089,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "tiffins",
+   "start": 16.089,
+   "end": 16.393,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "ride",
+   "start": 16.437,
+   "end": 16.671,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "the",
+   "start": 16.671,
+   "end": 16.784,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "local",
+   "start": 16.784,
+   "end": 17.106,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "train",
+   "start": 17.106,
+   "end": 17.374,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "into",
+   "start": 17.418,
+   "end": 17.601,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "the",
+   "start": 17.609,
+   "end": 17.705,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "city.",
+   "start": 17.705,
+   "end": 17.992,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "Then",
+   "start": 18.246,
+   "end": 18.455,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "they're",
+   "start": 18.455,
+   "end": 18.68,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "sorted,",
+   "start": 18.68,
+   "end": 19.028,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "carried",
+   "start": 19.172,
+   "end": 19.45,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "on",
+   "start": 19.51,
+   "end": 19.658,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "heads",
+   "start": 19.667,
+   "end": 19.97,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "and",
+   "start": 20.084,
+   "end": 20.258,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "handcarts,",
+   "start": 20.258,
+   "end": 20.77,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "and",
+   "start": 20.914,
+   "end": 21.045,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "delivered",
+   "start": 21.045,
+   "end": 21.418,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "to",
+   "start": 21.47,
+   "end": 21.565,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "offices",
+   "start": 21.609,
+   "end": 22.0,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "before",
+   "start": 22.0,
+   "end": 22.295,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "lunch.",
+   "start": 22.295,
+   "end": 22.6,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "Many",
+   "start": 22.854,
+   "end": 23.106,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "dabbawalas",
+   "start": 23.106,
+   "end": 23.722,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "never",
+   "start": 23.732,
+   "end": 24.018,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "finished",
+   "start": 24.018,
+   "end": 24.313,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "school.",
+   "start": 24.322,
+   "end": 24.687,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "So",
+   "start": 24.831,
+   "end": 24.961,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "how",
+   "start": 24.987,
+   "end": 25.178,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "do",
+   "start": 25.178,
+   "end": 25.274,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "they",
+   "start": 25.3,
+   "end": 25.413,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "never",
+   "start": 25.413,
+   "end": 25.665,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "get",
+   "start": 25.665,
+   "end": 25.83,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "lost?",
+   "start": 25.83,
+   "end": 26.125,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "You",
+   "start": 26.379,
+   "end": 26.492,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "see,",
+   "start": 26.492,
+   "end": 26.745,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "every",
+   "start": 26.889,
+   "end": 27.149,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "tiffin",
+   "start": 27.158,
+   "end": 27.436,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "wears",
+   "start": 27.436,
+   "end": 27.722,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "a",
+   "start": 27.775,
+   "end": 27.827,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "code.",
+   "start": 27.827,
+   "end": 28.105,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "A",
+   "start": 28.249,
+   "end": 28.284,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "colour",
+   "start": 28.284,
+   "end": 28.57,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "for",
+   "start": 28.57,
+   "end": 28.761,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "the",
+   "start": 28.761,
+   "end": 28.84,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "home",
+   "start": 28.84,
+   "end": 29.057,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "station.",
+   "start": 29.057,
+   "end": 29.422,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "A",
+   "start": 29.566,
+   "end": 29.618,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "number",
+   "start": 29.618,
+   "end": 29.93,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "for",
+   "start": 29.93,
+   "end": 30.122,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "the",
+   "start": 30.122,
+   "end": 30.243,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "office",
+   "start": 30.243,
+   "end": 30.521,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "station.",
+   "start": 30.53,
+   "end": 30.887,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "Letters",
+   "start": 31.031,
+   "end": 31.387,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "for",
+   "start": 31.387,
+   "end": 31.543,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "the",
+   "start": 31.543,
+   "end": 31.621,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "building",
+   "start": 31.621,
+   "end": 31.986,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "and",
+   "start": 32.038,
+   "end": 32.177,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "the",
+   "start": 32.177,
+   "end": 32.29,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "floor.",
+   "start": 32.29,
+   "end": 32.56,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "One",
+   "start": 32.814,
+   "end": 33.022,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "box",
+   "start": 33.022,
+   "end": 33.326,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "can",
+   "start": 33.326,
+   "end": 33.552,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "change",
+   "start": 33.552,
+   "end": 33.813,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "hands",
+   "start": 33.813,
+   "end": 34.099,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "three",
+   "start": 34.134,
+   "end": 34.377,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "or",
+   "start": 34.438,
+   "end": 34.586,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "four",
+   "start": 34.603,
+   "end": 34.838,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "times.",
+   "start": 34.838,
+   "end": 35.202,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "And",
+   "start": 35.346,
+   "end": 35.503,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "it",
+   "start": 35.503,
+   "end": 35.599,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "still",
+   "start": 35.608,
+   "end": 35.851,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "reaches",
+   "start": 35.851,
+   "end": 36.172,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "the",
+   "start": 36.172,
+   "end": 36.267,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "right",
+   "start": 36.267,
+   "end": 36.485,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "desk,",
+   "start": 36.528,
+   "end": 36.806,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "on",
+   "start": 36.928,
+   "end": 37.093,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "time.",
+   "start": 37.093,
+   "end": 37.38,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "The",
+   "start": 37.634,
+   "end": 37.695,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "system",
+   "start": 37.695,
+   "end": 38.016,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "started",
+   "start": 38.016,
+   "end": 38.355,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "around",
+   "start": 38.355,
+   "end": 38.616,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "1890,",
+   "start": 38.667,
+   "end": 39.345,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "over",
+   "start": 39.489,
+   "end": 39.715,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "a",
+   "start": 39.75,
+   "end": 39.793,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "hundred",
+   "start": 39.802,
+   "end": 40.088,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "years",
+   "start": 40.088,
+   "end": 40.358,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "ago.",
+   "start": 40.358,
+   "end": 40.567,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "In",
+   "start": 40.821,
+   "end": 41.157,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "2003,",
+   "start": 41.157,
+   "end": 41.828,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Prince",
+   "start": 41.972,
+   "end": 42.173,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Charles",
+   "start": 42.173,
+   "end": 42.512,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "came",
+   "start": 42.52,
+   "end": 42.763,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "to",
+   "start": 42.763,
+   "end": 42.85,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "watch",
+   "start": 42.85,
+   "end": 43.093,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "them",
+   "start": 43.093,
+   "end": 43.293,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "work.",
+   "start": 43.293,
+   "end": 43.572,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Two",
+   "start": 43.716,
+   "end": 43.794,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "dabbawalas",
+   "start": 43.82,
+   "end": 44.436,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "were",
+   "start": 44.436,
+   "end": 44.61,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "even",
+   "start": 44.662,
+   "end": 44.897,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "invited",
+   "start": 44.949,
+   "end": 45.366,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "to",
+   "start": 45.41,
+   "end": 45.496,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "his",
+   "start": 45.496,
+   "end": 45.696,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "wedding.",
+   "start": 45.696,
+   "end": 46.0,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Okay,",
+   "start": 46.441,
+   "end": 46.692,
+   "speaker": "M",
+   "line": 11
+  },
+  {
+   "text": "fine.",
+   "start": 46.773,
+   "end": 47.115,
+   "speaker": "M",
+   "line": 11
+  },
+  {
+   "text": "Can",
+   "start": 47.259,
+   "end": 47.447,
+   "speaker": "M",
+   "line": 11
+  },
+  {
+   "text": "they",
+   "start": 47.447,
+   "end": 47.555,
+   "speaker": "M",
+   "line": 11
+  },
+  {
+   "text": "deliver",
+   "start": 47.564,
+   "end": 47.869,
+   "speaker": "M",
+   "line": 11
+  },
+  {
+   "text": "my",
+   "start": 47.869,
+   "end": 48.031,
+   "speaker": "M",
+   "line": 11
+  },
+  {
+   "text": "lunch",
+   "start": 48.031,
+   "end": 48.336,
+   "speaker": "M",
+   "line": 11
+  },
+  {
+   "text": "too?",
+   "start": 48.346,
+   "end": 48.507,
+   "speaker": "M",
+   "line": 11
+  },
+  {
+   "text": "Sure.",
+   "start": 48.948,
+   "end": 49.234,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "If",
+   "start": 49.378,
+   "end": 49.474,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "someone",
+   "start": 49.474,
+   "end": 49.83,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "at",
+   "start": 49.874,
+   "end": 50.047,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "home",
+   "start": 50.047,
+   "end": 50.282,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "cooks",
+   "start": 50.282,
+   "end": 50.508,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "it.",
+   "start": 50.508,
+   "end": 50.656,
+   "speaker": "N",
+   "line": 12
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+out/
+stills/
+.env
+# never commit other people's footage or reference frames
+ref/
+*.reference.*
+public/stories/*/.tts-cache/
+# generated: npm run audio (music/sfx) and npm run voice (vo.wav; words.json is kept so stills work right away)
+public/music/*.wav
+public/sfx/*.wav
+public/stories/*/vo.wav

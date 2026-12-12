@@ -1,0 +1,1645 @@
+{
+ "slug": "thumba-rocket",
+ "title": "India's first rocket came on a bicycle",
+ "music": "cheerful",
+ "voices": {
+  "N": {
+   "voice": "en-IN-PrabhatNeural",
+   "rate": "+22%"
+  },
+  "M": {
+   "voice": "en-IN-NeerjaExpressiveNeural",
+   "rate": "+16%",
+   "pitch": "+6Hz"
+  }
+ },
+ "cast": {
+  "kalam": {
+   "hair": "side",
+   "outfit": "shirt",
+   "top": "#f5f5f5",
+   "bottom": "#37474f"
+  },
+  "sarabhai": {
+   "hair": "swept",
+   "outfit": "shirt",
+   "top": "#ffffff",
+   "bottom": "#546e7a",
+   "tie": "#1e3a8a"
+  },
+  "mocker": {
+   "hair": "bun",
+   "bindi": true,
+   "outfit": "saree",
+   "top": "#26a69a",
+   "bottom": "#ef6c00",
+   "accent": "#fdd835"
+  },
+  "bishop": {
+   "hair": "short",
+   "hairColor": "#9e9e9e",
+   "glasses": true,
+   "hat": "zucchetto",
+   "outfit": "robe",
+   "top": "#fafafa",
+   "bottom": "#fafafa",
+   "accent": "#7b1fa2"
+  },
+  "fisher1": {
+   "hat": "gamcha",
+   "mustache": true,
+   "outfit": "lungi",
+   "top": "#90caf9",
+   "bottom": "#1565c0",
+   "accent": "#0d47a1"
+  },
+  "fisher2": {
+   "hair": "short",
+   "outfit": "lungi",
+   "top": "#ffcc80",
+   "bottom": "#2e7d32",
+   "accent": "#1b5e20"
+  },
+  "critic1": {
+   "hair": "bald_tufts",
+   "glasses": true,
+   "mustache": true,
+   "outfit": "kurta",
+   "top": "#d7ccc8",
+   "bottom": "#ffffff"
+  },
+  "critic2": {
+   "hat": "topi",
+   "mustache": true,
+   "outfit": "kurta",
+   "top": "#ffffff",
+   "bottom": "#eeeeee"
+  }
+ },
+ "shots": [
+  {
+   "at": "In 1963",
+   "world": "coast",
+   "light": "golden",
+   "fx": [
+    "speedlines"
+   ],
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.0
+     ],
+     "target": [
+      0,
+      0.85,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      4.3
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "kalam",
+     "pos": [
+      -0.25,
+      -0.15
+     ],
+     "face": "focused",
+     "pose": "hold"
+    },
+    {
+     "id": "bike",
+     "card": "bicycle_rocket",
+     "pos": [
+      0.25,
+      0.15
+     ],
+     "scale": 0.85
+    }
+   ]
+  },
+  {
+   "at": "On a bicycle.",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.1,
+      3.6
+     ],
+     "target": [
+      0.1,
+      0.95,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.1,
+      1.1,
+      3.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "kalam",
+     "pos": [
+      -0.25,
+      -0.15
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "cues": [
+      {
+       "at": "bicycle",
+       "sprite": "sparkle"
+      }
+     ]
+    },
+    {
+     "id": "bike",
+     "card": "bicycle_rocket",
+     "pos": [
+      0.25,
+      0.15
+     ],
+     "scale": 0.85
+    }
+   ]
+  },
+  {
+   "at": "A rocket?",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.32,
+      2.6
+     ],
+     "target": [
+      0,
+      1.25,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "cues": [
+      {
+       "at": "On a cycle?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Next you'll launch",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.15,
+      0.95,
+      5.4
+     ],
+     "target": [
+      0.15,
+      0.85,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    },
+    {
+     "id": "kalam",
+     "pos": [
+      0.5,
+      -0.15
+     ],
+     "face": "neutral",
+     "pose": "arms_crossed"
+    },
+    {
+     "id": "bike",
+     "card": "bicycle_rocket",
+     "pos": [
+      1.1,
+      -0.8
+     ],
+     "scale": 0.85
+    }
+   ]
+  },
+  {
+   "at": "This is Thumba",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      -3,
+      5,
+      14
+     ],
+     "target": [
+      0,
+      0.5,
+      -5
+     ]
+    },
+    "to": {
+     "pos": [
+      1,
+      3.6,
+      11.5
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "fisher1",
+     "pos": [
+      -1,
+      -2
+     ],
+     "pose": "raise",
+     "face": "smile"
+    },
+    {
+     "id": "fisher2",
+     "pos": [
+      1.6,
+      -3.5
+     ],
+     "pose": "idle"
+    }
+   ]
+  },
+  {
+   "at": "No roads.",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.6,
+      0.45,
+      3.2
+     ],
+     "target": [
+      0,
+      0.8,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      -0.2,
+      0.5,
+      3.0
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "fisher1",
+     "pos": [
+      0,
+      -0.6
+     ],
+     "face": "smug",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "No labs.",
+       "face": "neutral",
+       "pose": "hips"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Just coconut trees",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      3,
+      2.4,
+      -3.5
+     ],
+     "target": [
+      0.8,
+      0.3,
+      -9.5
+     ]
+    },
+    "to": {
+     "pos": [
+      1.5,
+      2.2,
+      -4.0
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "fisher2",
+     "pos": [
+      1.0,
+      -8.2
+     ],
+     "pose": "raise",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "at": "India was young",
+   "world": "coast",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      4.7
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.05,
+      4.2
+     ]
+    },
+    "ease": "slow",
+    "dutch": 6
+   },
+   "actors": [
+    {
+     "id": "critic1",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "angry",
+     "pose": "point",
+     "cues": [
+      {
+       "at": "Critics asked",
+       "face": "shout",
+       "sprite": "!"
+      }
+     ]
+    },
+    {
+     "id": "critic2",
+     "pos": [
+      0.45,
+      0
+     ],
+     "face": "angry",
+     "pose": "arms_crossed",
+     "flip": true,
+     "cues": [
+      {
+       "at": "hungry",
+       "face": "shout",
+       "pose": "raise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "But a scientist",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.3
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "sarabhai",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "cues": [
+      {
+       "at": "dream",
+       "face": "grin",
+       "pose": "raise",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "He believed science",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.15,
+      1.32,
+      2.4
+     ],
+     "target": [
+      0,
+      1.25,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.1,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "sarabhai",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "at": "He needed an office.",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      1.6,
+      1.0,
+      3.8
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "sarabhai",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "worried",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "office.",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "The only big building",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.8,
+      1.3,
+      2.5
+     ],
+     "target": [
+      0.6,
+      1.2,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      2.3,
+      9.5
+     ],
+     "target": [
+      0,
+      1.9,
+      -4
+     ]
+    }
+   },
+   "props": [
+    {
+     "kind": "church",
+     "pos": [
+      0,
+      0,
+      -4.5
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "sarabhai",
+     "pos": [
+      0.85,
+      1.2
+     ],
+     "face": "shocked",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "So the bishop",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      4.8
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   },
+   "props": [
+    {
+     "kind": "church",
+     "pos": [
+      0,
+      0,
+      -5
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "bishop",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "smile",
+     "pose": "raise"
+    },
+    {
+     "id": "fisher1",
+     "pos": [
+      0.45,
+      0
+     ],
+     "face": "neutral",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "the fishermen agreed",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      7.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      6.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "props": [
+    {
+     "kind": "church",
+     "pos": [
+      0,
+      0,
+      -5
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "fisher1",
+     "pos": [
+      -0.85,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      -0.3
+     ],
+     "face": "smug",
+     "pose": "shrug"
+    },
+    {
+     "id": "fisher2",
+     "pos": [
+      0.85,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer",
+     "cues": [
+      {
+       "at": "give",
+       "sprite": "heart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "The prayer hall became",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.25,
+      4.6
+     ],
+     "target": [
+      0,
+      1.0,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.25,
+      4.0
+     ]
+    },
+    "ease": "slow"
+   },
+   "props": [
+    {
+     "kind": "table",
+     "pos": [
+      0.2,
+      0,
+      -1.6
+     ]
+    },
+    {
+     "kind": "pew",
+     "pos": [
+      -3.8,
+      0,
+      -2.5
+     ],
+     "rot": 90
+    },
+    {
+     "kind": "pew",
+     "pos": [
+      3.8,
+      0,
+      -2.5
+     ],
+     "rot": -90
+    },
+    {
+     "kind": "crate",
+     "pos": [
+      1.6,
+      0,
+      -2.6
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "kalam",
+     "pos": [
+      -0.7,
+      -0.6
+     ],
+     "face": "focused",
+     "pose": "carry",
+     "item": "nosecone",
+     "cues": [
+      {
+       "at": "lab.",
+       "sprite": "sparkle"
+      }
+     ]
+    },
+    {
+     "id": "sarabhai",
+     "pos": [
+      0.75,
+      -0.4
+     ],
+     "face": "smile",
+     "pose": "point",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "The priest's house",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0.2,
+      1.5,
+      3.4
+     ],
+     "target": [
+      0,
+      1.0,
+      -1.5
+     ]
+    },
+    "to": {
+     "pos": [
+      0.2,
+      1.45,
+      2.9
+     ]
+    },
+    "ease": "slow"
+   },
+   "props": [
+    {
+     "kind": "table",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ]
+    },
+    {
+     "kind": "radio",
+     "pos": [
+      -0.3,
+      0.82,
+      -1.0
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "sarabhai",
+     "pos": [
+      0.55,
+      -1.8
+     ],
+     "face": "focused",
+     "pose": "point",
+     "flip": true
+    },
+    {
+     "id": "kalam",
+     "pos": [
+      -0.6,
+      -1.7
+     ],
+     "face": "neutral",
+     "pose": "think",
+     "cues": [
+      {
+       "at": "control.",
+       "face": "grin",
+       "pose": "salute"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "And the rocket parts?",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.25,
+      3.0
+     ],
+     "target": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.28,
+      2.6
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "worried",
+     "pose": "think",
+     "cues": [
+      {
+       "at": "parts?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "They came by bicycle.",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.4
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "kalam",
+     "pos": [
+      -1.0,
+      -0.15
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "move": {
+      "to": [
+       0.35,
+       -0.15
+      ],
+      "frames": 50
+     }
+    },
+    {
+     "id": "bike",
+     "card": "bicycle_rocket",
+     "pos": [
+      -0.6,
+      0.15
+     ],
+     "scale": 0.85,
+     "move": {
+      "to": [
+       0.75,
+       0.15
+      ],
+      "frames": 50
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "bicycle.",
+     "file": "bell.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "And bullock cart.",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.5,
+      1.4,
+      6.0
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "cart",
+     "card": "oxcart",
+     "pos": [
+      -1.0,
+      0
+     ],
+     "move": {
+      "to": [
+       0.4,
+       0
+      ],
+      "frames": 50
+     }
+    },
+    {
+     "id": "fisher2",
+     "pos": [
+      -0.4,
+      -0.6
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "move": {
+      "to": [
+       1.0,
+       -0.6
+      ],
+      "frames": 50
+     }
+    }
+   ]
+  },
+  {
+   "at": "You see,",
+   "type": "board",
+   "fx": [
+    "flash"
+   ],
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "globe",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "cues": {
+     "equator": "magnetic equator"
+    },
+    "labels": [
+     "magnetic equator",
+     "Thumba"
+    ]
+   }
+  },
+  {
+   "at": "A perfect spot",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "globe",
+    "zoom": [
+     1.5,
+     1.7
+    ],
+    "focus": [
+     640,
+     900
+    ],
+    "cues": {
+     "pin": "perfect"
+    },
+    "labels": [
+     "magnetic equator",
+     "Thumba"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "perfect",
+     "file": "pop.wav"
+    }
+   ]
+  },
+  {
+   "at": "On November 21st",
+   "world": "coast",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      2.6,
+      1.3,
+      5.2
+     ],
+     "target": [
+      0,
+      1.5,
+      -2
+     ]
+    },
+    "to": {
+     "pos": [
+      2.2,
+      1.2,
+      4.5
+     ]
+    },
+    "ease": "slow"
+   },
+   "props": [
+    {
+     "kind": "launcher",
+     "pos": [
+      0,
+      0,
+      -2
+     ]
+    },
+    {
+     "kind": "rocket",
+     "pos": [
+      0,
+      0.2,
+      -2
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "kalam",
+     "pos": [
+      0.2,
+      0.25
+     ],
+     "face": "worried",
+     "pose": "idle"
+    },
+    {
+     "id": "sarabhai",
+     "pos": [
+      1.25,
+      -0.15
+     ],
+     "face": "focused",
+     "pose": "arms_crossed"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "21st,",
+     "file": "tick.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "the little rocket roared",
+   "world": "coast",
+   "light": "dusk",
+   "fx": [
+    "speedlines"
+   ],
+   "cam": {
+    "from": {
+     "pos": [
+      0.9,
+      0.35,
+      3.2
+     ],
+     "target": [
+      0,
+      2.0,
+      -2
+     ]
+    },
+    "to": {
+     "pos": [
+      0.9,
+      0.4,
+      3.6
+     ],
+     "target": [
+      0,
+      4.5,
+      -2
+     ]
+    },
+    "ease": "slow",
+    "shakeAt": "roared"
+   },
+   "props": [
+    {
+     "kind": "launcher",
+     "pos": [
+      0,
+      0,
+      -2
+     ]
+    },
+    {
+     "kind": "rocket",
+     "pos": [
+      0,
+      0.2,
+      -2
+     ],
+     "launchAt": "roared"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "roared",
+     "file": "boom.wav",
+     "volume": 0.9
+    }
+   ]
+  },
+  {
+   "at": "into the sky.",
+   "world": "coast",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.7,
+      4.6
+     ],
+     "target": [
+      0,
+      1.7,
+      -1
+     ]
+    }
+   },
+   "props": [
+    {
+     "kind": "rocket",
+     "pos": [
+      0.8,
+      0.2,
+      -7
+     ],
+     "launchAt": "roared"
+    },
+    {
+     "kind": "launcher",
+     "pos": [
+      0.8,
+      0,
+      -7
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "kalam",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "sarabhai",
+     "pos": [
+      0.45,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sky.",
+     "file": "cheer.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "A young engineer",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "kalam",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "cues": [
+      {
+       "at": "Abdul Kalam.",
+       "face": "grin",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Sixty years later",
+   "world": "space",
+   "light": "space",
+   "fx": [
+    "flash"
+   ],
+   "cam": {
+    "from": {
+     "pos": [
+      0.3,
+      0.6,
+      3.4
+     ],
+     "target": [
+      0,
+      0.2,
+      -1.5
+     ]
+    },
+    "to": {
+     "pos": [
+      0.2,
+      0.5,
+      2.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "props": [
+    {
+     "kind": "moon",
+     "pos": [
+      0,
+      -3.2,
+      -1.5
+     ],
+     "scale": 3
+    },
+    {
+     "kind": "lander",
+     "pos": [
+      -0.2,
+      -0.22,
+      -1.5
+     ]
+    },
+    {
+     "kind": "earth",
+     "pos": [
+      -5,
+      3.5,
+      -18
+     ],
+     "scale": 1.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "flag",
+     "card": "flag_india",
+     "pos": [
+      0.45,
+      -1.3
+     ],
+     "y": -0.22,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "at": "First in the world.",
+   "world": "space",
+   "light": "space",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      7
+     ],
+     "target": [
+      0,
+      0.2,
+      -5
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      0,
+      6
+     ]
+    },
+    "ease": "slow"
+   },
+   "props": [
+    {
+     "kind": "earth",
+     "pos": [
+      1.4,
+      1.6,
+      -7
+     ],
+     "scale": 2.3
+    },
+    {
+     "kind": "moon",
+     "pos": [
+      -1.2,
+      -1.4,
+      -3
+     ],
+     "scale": 1.0
+    }
+   ],
+   "sparkles": [
+    0,
+    0.3,
+    -2
+   ],
+   "sfx": [
+    {
+     "at": "First",
+     "file": "sparkle.wav"
+    }
+   ]
+  },
+  {
+   "at": "Okay.",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      4.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.4,
+      0
+     ],
+     "face": "smug",
+     "pose": "arms_crossed",
+     "cues": [
+      {
+       "at": "cycle worked.",
+       "face": "smile",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "id": "bike",
+     "card": "bicycle_rocket",
+     "pos": [
+      0.55,
+      -0.3
+     ],
+     "scale": 0.75
+    }
+   ]
+  },
+  {
+   "at": "And that church?",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.3,
+      6.5
+     ],
+     "target": [
+      0,
+      1.6,
+      -4
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.8,
+      10.5
+     ],
+     "target": [
+      0,
+      2.0,
+      -4
+     ]
+    },
+    "ease": "slow"
+   },
+   "props": [
+    {
+     "kind": "church",
+     "pos": [
+      0,
+      0,
+      -5
+     ]
+    },
+    {
+     "kind": "rocket",
+     "pos": [
+      1.9,
+      0,
+      -2.5
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "kalam",
+     "pos": [
+      -0.55,
+      2.0
+     ],
+     "face": "smile",
+     "pose": "hold"
+    },
+    {
+     "id": "bike",
+     "card": "bicycle_rocket",
+     "pos": [
+      0.15,
+      2.3
+     ],
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "at": "museum",
+     "file": "ding.wav",
+     "volume": 0.5
+    }
+   ]
+  }
+ ]
+}

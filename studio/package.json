@@ -1,0 +1,32 @@
+{
+  "name": "lowpoly-shorts-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "voice": "bash scripts/voice.sh",
+    "stills": "node scripts/stills.mjs",
+    "render": "node scripts/render.mjs",
+    "make": "bash scripts/make.sh",
+    "typecheck": "tsc --noEmit",
+    "audio": ".venv/bin/python scripts/gen_audio.py"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.549",
+    "three": "0.187.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/three": "^0.187.0",
+    "typescript": "^5.7.0"
+  }
+}

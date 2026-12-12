@@ -1,0 +1,1150 @@
+{
+ "slug": "mumbai-dabbawalas",
+ "title": "200,000 lunches. No computer.",
+ "music": "busy",
+ "voices": {
+  "N": {
+   "voice": "en-IN-PrabhatNeural",
+   "rate": "+22%"
+  },
+  "M": {
+   "voice": "en-IN-PrabhatNeural",
+   "rate": "+18%",
+   "pitch": "-10Hz"
+  }
+ },
+ "cast": {
+  "dabba": {
+   "hat": "topi",
+   "mustache": true,
+   "outfit": "kurta",
+   "top": "#fafafa",
+   "bottom": "#eeeeee"
+  },
+  "dabba2": {
+   "hat": "topi",
+   "outfit": "kurta",
+   "top": "#fafafa",
+   "bottom": "#eeeeee"
+  },
+  "mocker": {
+   "hair": "short",
+   "glasses": true,
+   "outfit": "shirt",
+   "top": "#90caf9",
+   "bottom": "#263238",
+   "tie": "#c62828"
+  },
+  "mother": {
+   "hair": "bun",
+   "bindi": true,
+   "outfit": "saree",
+   "top": "#ad1457",
+   "bottom": "#f9a825",
+   "accent": "#43a047"
+  },
+  "clerk": {
+   "hair": "side",
+   "outfit": "shirt",
+   "top": "#fff59d",
+   "bottom": "#37474f"
+  },
+  "prince": {
+   "hair": "short",
+   "hairColor": "#9e9e9e",
+   "outfit": "suit",
+   "top": "#1a237e",
+   "bottom": "#1a237e",
+   "tie": "#b71c1c"
+  }
+ },
+ "shots": [
+  {
+   "at": "Every day in Mumbai,",
+   "world": "station",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      3,
+      3.5,
+      9
+     ],
+     "target": [
+      0,
+      1,
+      -2
+     ]
+    },
+    "to": {
+     "pos": [
+      1.5,
+      2.6,
+      7
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      -1.2,
+      1.2
+     ],
+     "face": "focused",
+     "pose": "carry",
+     "item": "tiffin"
+    },
+    {
+     "id": "dabba2",
+     "pos": [
+      1.0,
+      1.5
+     ],
+     "face": "focused",
+     "pose": "carry",
+     "item": "tiffin"
+    }
+   ],
+   "props": [
+    {
+     "kind": "train",
+     "pos": [
+      2,
+      0,
+      0
+     ],
+     "speed": 0.06
+    }
+   ],
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "at": "Without a single app.",
+   "world": "station",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      3.9
+     ],
+     "target": [
+      0,
+      1.25,
+      1.4
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      3.4
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      0,
+      1.4
+     ],
+     "face": "smug",
+     "pose": "arms_crossed",
+     "cues": [
+      {
+       "at": "app.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "No GPS?",
+   "world": "city",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "tracking?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "They'll lose",
+   "world": "city",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    },
+    {
+     "id": "dabba",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "neutral",
+     "pose": "arms_crossed",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "Meet the dabbawalas.",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      7.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      6.2
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      -0.85,
+      0
+     ],
+     "face": "grin",
+     "pose": "salute"
+    },
+    {
+     "id": "dabba2",
+     "pos": [
+      0,
+      -0.2
+     ],
+     "face": "smile",
+     "pose": "carry",
+     "item": "tiffin"
+    },
+    {
+     "id": "dabba",
+     "pos": [
+      0.85,
+      0
+     ],
+     "face": "grin",
+     "pose": "raise",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "In the morning,",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.1,
+      3.0
+     ],
+     "target": [
+      0,
+      1.0,
+      -1.2
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mother",
+     "pos": [
+      -0.2,
+      -1.2
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "tiffin",
+     "cues": [
+      {
+       "at": "tiffin.",
+       "sprite": "heart"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "table",
+     "pos": [
+      0.6,
+      0,
+      -2.4
+     ]
+    },
+    {
+     "kind": "tiffin",
+     "pos": [
+      0.5,
+      0.82,
+      -2.4
+     ]
+    },
+    {
+     "kind": "tiffin",
+     "pos": [
+      0.9,
+      0.82,
+      -2.3
+     ],
+     "color": "#1e88e5"
+    }
+   ]
+  },
+  {
+   "at": "A dabbawala picks",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.4
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      -1.0,
+      -0.15
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "move": {
+      "to": [
+       0.4,
+       -0.15
+      ],
+      "frames": 50
+     }
+    },
+    {
+     "id": "bicycle_tiffins-0.6",
+     "card": "bicycle_tiffins",
+     "pos": [
+      -0.6,
+      0.15
+     ],
+     "scale": 0.85,
+     "move": {
+      "to": [
+       0.8,
+       0.15
+      ],
+      "frames": 50
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "bicycle,",
+     "file": "bell.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "and races to the station.",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.5,
+      0.45,
+      3.0
+     ],
+     "target": [
+      0,
+      0.7,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      -0.3,
+      0.5,
+      2.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "dabba2",
+     "pos": [
+      -0.3,
+      -0.5
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "move": {
+      "to": [
+       0.5,
+       -0.8
+      ],
+      "frames": 40
+     }
+    },
+    {
+     "id": "bicycle_tiffins0.1",
+     "card": "bicycle_tiffins",
+     "pos": [
+      0.1,
+      -0.3
+     ],
+     "scale": 0.85,
+     "move": {
+      "to": [
+       0.9,
+       -0.6
+      ],
+      "frames": 40
+     }
+    }
+   ],
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "at": "Hundreds of tiffins",
+   "world": "station",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      -4,
+      1.6,
+      7
+     ],
+     "target": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      -3,
+      1.5,
+      6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      -1.2,
+      1.4
+     ],
+     "face": "grin",
+     "pose": "raise"
+    }
+   ],
+   "props": [
+    {
+     "kind": "train",
+     "pos": [
+      -3,
+      0,
+      0
+     ],
+     "speed": 0.08
+    }
+   ],
+   "sfx": [
+    {
+     "at": "train",
+     "file": "horn.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "Then they're sorted,",
+   "world": "station",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.6,
+      7.199999999999999
+     ],
+     "target": [
+      0,
+      1.5,
+      1.6
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      -0.85,
+      1.6
+     ],
+     "face": "focused",
+     "pose": "carry",
+     "item": "tiffin"
+    },
+    {
+     "id": "dabba2",
+     "pos": [
+      0,
+      1.4
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "tiffin"
+    },
+    {
+     "id": "dabba",
+     "pos": [
+      0.85,
+      1.6
+     ],
+     "face": "smile",
+     "pose": "carry",
+     "item": "tiffin",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "kind": "tiffin",
+     "pos": [
+      -0.4,
+      0.6,
+      2.4
+     ]
+    },
+    {
+     "kind": "tiffin",
+     "pos": [
+      -0.2,
+      0.6,
+      2.5
+     ],
+     "color": "#43a047"
+    },
+    {
+     "kind": "tiffin",
+     "pos": [
+      0.3,
+      0.6,
+      2.4
+     ],
+     "color": "#1e88e5"
+    },
+    {
+     "kind": "tiffin",
+     "pos": [
+      0.5,
+      0.6,
+      2.5
+     ],
+     "color": "#fdd835"
+    }
+   ]
+  },
+  {
+   "at": "and delivered to offices",
+   "world": "city",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "item": "tiffin"
+    },
+    {
+     "id": "clerk",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer",
+     "flip": true,
+     "cues": [
+      {
+       "at": "lunch.",
+       "sprite": "heart"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lunch.",
+     "file": "ding.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "Many dabbawalas",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "dabba2",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "at": "So how do they",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "worried",
+     "pose": "think",
+     "cues": [
+      {
+       "at": "lost?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "You see,",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "grid",
+    "title": "every tiffin has a code",
+    "values": [
+     24,
+     4
+    ],
+    "colors": [
+     "#e53935",
+     "#1e88e5",
+     "#43a047",
+     "#fdd835",
+     "#8e24aa",
+     "#fb8c00"
+    ],
+    "cues": {
+     "fill": "every"
+    }
+   },
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "at": "A colour for",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "split",
+    "labels": [
+     "COLOUR",
+     "= home station",
+     "NUMBER + LETTERS",
+     "= office, building, floor"
+    ],
+    "colors": [
+     "#e53935",
+     "#1e88e5"
+    ],
+    "cues": {
+     "right": "A number"
+    }
+   }
+  },
+  {
+   "at": "One box can",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "route",
+    "points": [
+     [
+      180,
+      1550
+     ],
+     [
+      380,
+      1150
+     ],
+     [
+      700,
+      1000
+     ],
+     [
+      880,
+      520
+     ]
+    ],
+    "labels": [
+     "home",
+     "station",
+     "city",
+     "desk"
+    ],
+    "colors": [
+     "#e53935",
+     "#ffffff",
+     "#ffffff",
+     "#ffffff",
+     "#fdd835"
+    ],
+    "cues": {
+     "draw": "change"
+    },
+    "bg": "#f1d9a8"
+   },
+   "sfx": [
+    {
+     "at": "time.",
+     "file": "ding.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "The system started",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.4
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.8000000000000003
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "carry",
+     "item": "tiffin"
+    }
+   ],
+   "fx": [
+    "vignette"
+   ]
+  },
+  {
+   "at": "In 2003,",
+   "world": "city",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "prince",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "smile",
+     "pose": "point"
+    },
+    {
+     "id": "dabba",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "grin",
+     "pose": "salute",
+     "flip": true,
+     "cues": [
+      {
+       "at": "work.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Two dabbawalas",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      7.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      -0.85,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "prince",
+     "pos": [
+      0,
+      -0.2
+     ],
+     "face": "grin",
+     "pose": "raise"
+    },
+    {
+     "id": "dabba2",
+     "pos": [
+      0.85,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer",
+     "flip": true
+    }
+   ],
+   "sparkles": [
+    0,
+    1.6,
+    -0.5
+   ],
+   "sfx": [
+    {
+     "at": "wedding.",
+     "file": "cheer.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "Okay, fine.",
+   "world": "city",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smug",
+     "pose": "arms_crossed",
+     "cues": [
+      {
+       "at": "my lunch",
+       "face": "smile",
+       "pose": "hold",
+       "item": "tiffin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Sure.",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "dabba",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "smug",
+     "pose": "arms_crossed"
+    },
+    {
+     "id": "mother",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "tiffin",
+     "flip": true,
+     "showAt": "someone"
+    }
+   ]
+  }
+ ]
+}
