@@ -15,6 +15,17 @@ npm run audio            # writes public/music/*.wav and public/sfx/*.wav
 
 You also need ffmpeg on PATH.
 
+**Kokoro voice (local, free, Apache-2.0):** run this once if you want it.
+
+```bash
+uv pip install --python .venv --index-url https://download.pytorch.org/whl/cpu torch   # CPU build is plenty: ~2.5x realtime
+uv pip install --python .venv kokoro soundfile \
+  "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl"
+# plus espeak-ng (apt install espeak-ng / Windows: the espeak-ng .msi from its GitHub releases)
+```
+
+The model (~330 MB) downloads from Hugging Face on first use.
+
 **Windows / Lenovo LOQ (RTX GPU):** the default GL backend is `angle`, which uses the GPU, so leave it alone. On a CPU-only Linux box, set `REMOTION_GL=swangle`. With a Windows venv the python path is `.venv\Scripts\python.exe`, and `scripts/voice.sh` handles that when run from Git Bash. For `npm run audio`, run `.venv\Scripts\python scripts\gen_audio.py` instead.
 
 ## Make a video
@@ -33,6 +44,21 @@ Or run the steps one at a time:
 | Final render | `npm run render -- <slug>` | `out/<slug>.mp4` (h264 CRF 18, AAC, loudnorm −14 LUFS / −1.5 dBTP) |
 
 On a CPU-only box, a render takes about 5–6 minutes per video. On the LOQ it should be much faster.
+
+## Voices
+
+Pick an engine per speaker in `story.json → voices`:
+
+```jsonc
+"voices": {
+  "N": { "engine": "kokoro", "voice": "hm_omega", "speed": 1.3 },   // local Kokoro
+  "M": { "voice": "en-IN-NeerjaExpressiveNeural", "rate": "+16%" }  // edge-tts (the default engine)
+}
+```
+
+- **Kokoro voice ids:** `am_`/`af_` are US male/female (am_michael, am_fenrir, af_heart…), `bm_`/`bf_` are UK (bm_george, bf_emma…), and `hm_`/`hf_` are Hindi voices (hm_omega, hm_psi, hf_alpha, hf_beta). The script always runs Hindi voices through the English pipeline, so they speak English with their own accent.
+- **Speed:** tune `speed` until `voice.py` reports about 3.4–3.5 words/s. It applies at most a 1.18× tempo boost on top, and Kokoro's own speed sounds more natural than that boost.
+- Audio is cached per line in `.tts-cache/`, so editing one line re-voices only that line.
 
 ## How a story works: "the voice is the clock"
 
@@ -103,11 +129,11 @@ src/world/             low-poly kit, 3D props, worlds and light presets
 src/scene/             camera rig, billboard cards, actors, 2D boards
 src/overlay/           captions (Poppins 800, 1–2 words), fx overlays
 src/Short.tsx          per-shot sequencing, VO, ducked music, SFX
-scripts/               voice.py (edge-tts), gen_audio.py, stills.mjs, render.mjs
+scripts/               voice.py (Kokoro / edge-tts), gen_audio.py, stills.mjs, render.mjs
 ```
 
 ## Licences and notes
 
 - **Remotion** is free for individuals and companies of up to 3 people. Bigger teams need a company licence ([remotion.dev/license](https://www.remotion.dev/docs/license/faq)).
-- **edge-tts** uses Microsoft Edge's online read-aloud voices. It's fine for personal projects and experiments, but for a monetised channel, check the terms or switch `voice.py` to a TTS you have a licence for.
+- **Kokoro** is Apache-2.0, so commercial use is fine. **edge-tts** uses Microsoft Edge's online read-aloud voices, which are fine for experiments but a grey area for a monetised channel. Prefer Kokoro or a paid API there.
 - Behind a TLS-inspecting proxy, `voice.py` uses `SSL_CERT_FILE` if set (or the cloud CA bundle if present).

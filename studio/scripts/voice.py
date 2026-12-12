@@ -1,18 +1,20 @@
-"""script.md -> per-line edge-tts audio (narrator + character voices) -> vo.wav + words.json.
+"""script.md -> per-line TTS audio (narrator + character voices) -> vo.wav + words.json.
 
 script.md format, one spoken line per row:  N: text   /   M: text   (speaker keys map to story.json "voices")
-Word timings come straight from edge-tts WordBoundary events, so no Whisper pass is needed.
+Engines (per voice, "engine" key):
+  kokoro  local Kokoro-82M (Apache-2.0), e.g. {"engine": "kokoro", "voice": "am_michael", "speed": 1.1}
+  edge    Microsoft Edge online voices (default), e.g. {"voice": "en-IN-PrabhatNeural", "rate": "+22%"}
+Both report word timings directly, so no Whisper pass is needed.
 Usage: python scripts/voice.py public/stories/<slug>
 """
 import asyncio, hashlib, json, os, re, ssl, subprocess, sys, time, wave
 import numpy as np
-import edge_tts
-import edge_tts.communicate as _c
 
-# Behind a TLS-inspecting proxy (cloud sessions) point edge-tts at the proxy CA; harmless elsewhere.
+# Behind a TLS-inspecting proxy (cloud sessions) trust the proxy CA; harmless elsewhere.
 _ca = os.environ.get("SSL_CERT_FILE") or ("/root/.ccr/ca-bundle.crt" if os.path.exists("/root/.ccr/ca-bundle.crt") else None)
 if _ca:
-    _c.SSL_CTX = ssl.create_default_context(cafile=_ca)
+    os.environ.setdefault("SSL_CERT_FILE", _ca)
+    os.environ.setdefault("REQUESTS_CA_BUNDLE", _ca)
 
 SR = 48000
 GAP = 0.14          # silence between lines (s)
@@ -22,6 +24,10 @@ TARGET_WPS = 3.5
 
 
 async def synth(text, voice, rate, pitch):
+    import edge_tts
+    import edge_tts.communicate as _c
+    if _ca:
+        _c.SSL_CTX = ssl.create_default_context(cafile=_ca)
     c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
     audio = bytearray()
     bounds = []
@@ -52,6 +58,68 @@ def synth_cached(cache_dir, text, voice, rate, pitch):
     open(mp3p, "wb").write(mp3)
     json.dump(bounds, open(jp, "w"))
     return mp3, bounds
+
+
+_KOKORO = {}
+
+
+def kokoro_cached(cache_dir, text, voice, speed):
+    """Local Kokoro-82M. Returns (pcm float32 @ SR, [(token, start, end)]) with per-token timings."""
+    key = hashlib.sha1(json.dumps(["kokoro", text, voice, speed]).encode()).hexdigest()[:16]
+    wp, jp = os.path.join(cache_dir, key + ".k.npy"), os.path.join(cache_dir, key + ".k.json")
+    if os.path.exists(wp) and os.path.exists(jp):
+        return np.load(wp), [tuple(b) for b in json.load(open(jp))]
+    from kokoro import KPipeline
+    lang = voice[0]  # a=American, b=British, h=Hindi... (voice ids start with the language letter)
+    lang = lang if lang in "ab" else "a"  # English G2P for any voice: an hf_/hm_ voice then speaks English with its own accent
+    if lang not in _KOKORO:
+        _KOKORO[lang] = KPipeline(lang_code=lang, repo_id="hexgrad/Kokoro-82M")
+    chunks, bounds, offset = [], [], 0.0
+    for r in _KOKORO[lang](text, voice=voice, speed=speed):
+        a = r.audio.numpy().astype(np.float32)
+        for tk in r.tokens or []:
+            if tk.start_ts is not None and tk.end_ts is not None and norm(tk.text):
+                bounds.append((tk.text, offset + tk.start_ts, offset + tk.end_ts))
+        chunks.append(a)
+        offset += len(a) / 24000
+    a24 = np.concatenate(chunks)
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ac", "1", "-ar", "24000", "-i", "pipe:0", "-ar", str(SR), "-f", "f32le", "pipe:1"],
+                         input=a24.tobytes(), capture_output=True, check=True).stdout
+    pcm = np.frombuffer(pcm, dtype=np.float32).copy()
+    os.makedirs(cache_dir, exist_ok=True)
+    np.save(wp, pcm)
+    json.dump(bounds, open(jp, "w"))
+    return pcm, bounds
+
+
+def align_chars(tokens, bounds):
+    """Map engine tokens onto script tokens by character position (engines split "you'll", "₹80", "low-poly" differently)."""
+    flat, owner = "", []
+    for i, t in enumerate(tokens):
+        n = norm(t)
+        flat += n
+        owner += [i] * len(n)
+    spans = [[None, None] for _ in tokens]
+    cur = 0
+    for text, s, e in bounds:
+        n = norm(text)
+        pos = flat.find(n, cur, cur + len(n) + 40) if n else -1
+        if pos < 0:
+            continue
+        for i in {owner[pos], owner[pos + len(n) - 1]}:
+            sp = spans[i]
+            sp[0] = s if sp[0] is None else min(sp[0], s)
+            sp[1] = e if sp[1] is None else max(sp[1], e)
+        cur = pos + len(n)
+    out, last = [], 0.0
+    for i, t in enumerate(tokens):  # tokens the engine skipped (e.g. "—") get a short slot after the previous word
+        s, e = spans[i]
+        if s is None:
+            nxt = next((spans[j][0] for j in range(i + 1, len(tokens)) if spans[j][0] is not None), last + 0.15)
+            s, e = last, max(last + 0.05, min(nxt, last + 0.15))
+        out.append([t, s, e])
+        last = e
+    return out
 
 
 def mp3_to_pcm(mp3: bytes):
@@ -137,10 +205,16 @@ def main(story_dir):
     prev = None
     for li, (spk, text) in enumerate(lines):
         v = voices[spk]
-        mp3, bounds = synth_cached(os.path.join(story_dir, ".tts-cache"), text, v["voice"], v.get("rate", "+0%"), v.get("pitch", "+0Hz"))
-        audio = mp3_to_pcm(mp3)
+        cache = os.path.join(story_dir, ".tts-cache")
+        if v.get("engine", "edge") == "kokoro":
+            audio, bounds = kokoro_cached(cache, text, v["voice"], float(v.get("speed", 1.0)))
+            mapped = align_chars(text.split(), bounds)
+        else:
+            mp3, bounds = synth_cached(cache, text, v["voice"], v.get("rate", "+0%"), v.get("pitch", "+0Hz"))
+            audio = mp3_to_pcm(mp3)
+            mapped = align(text.split(), bounds) if bounds else []
         if not bounds:
-            sys.exit(f"edge-tts returned no word boundaries for line {li + 1}")
+            sys.exit(f"TTS returned no word timings for line {li + 1}")
         start = max(0.0, bounds[0][1] - 0.04)
         end = min(len(audio) / SR, bounds[-1][2] + 0.12)
         clip = audio[int(start * SR):int(end * SR)]
@@ -148,7 +222,7 @@ def main(story_dir):
             gap = GAP + (SPEAKER_GAP if spk != prev else 0)
             pcm.append(np.zeros(int(gap * SR), np.float32))
             t += gap
-        rel = [[w, s - start, e - start] for w, s, e in align(text.split(), bounds)]
+        rel = [[w, s - start, e - start] for w, s, e in mapped]
         clip, rel = tighten(clip, rel)
         for w, s, e in rel:
             words.append({"text": w, "start": round(t + s, 3), "end": round(t + e, 3), "speaker": spk, "line": li})
