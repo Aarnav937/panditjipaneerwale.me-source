@@ -1,4 +1,4 @@
-// One still per shot (12 frames after the cut, so camera bursts have settled) + a contact sheet for QA.
+// One still per shot (~14 frames after the cut, so camera bursts have settled; STILL_AT=end for end-of-shot) + a contact sheet for QA.
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -15,7 +15,8 @@ const dir = path.join(root, 'stills', slug);
 fs.mkdirSync(dir, {recursive: true});
 for (const s of shots) {
   if (only && !only.includes(s.index + 1)) continue;
-  const frame = Math.min(s.endFrame - 1, s.startFrame + Math.min(14, Math.floor((s.endFrame - s.startFrame) * 0.6)));
+  // STILL_AT=end -> last frames of the shot (boards fully drawn, cues fired)
+  const frame = process.env.STILL_AT === 'end' ? s.endFrame - 3 : Math.min(s.endFrame - 1, s.startFrame + Math.min(14, Math.floor((s.endFrame - s.startFrame) * 0.6)));
   const out = path.join(dir, `shot-${String(s.index + 1).padStart(2, '0')}.jpg`);
   await renderStill({serveUrl, composition, inputProps, frame, output: out, imageFormat: 'jpeg', jpegQuality: 85, scale: 0.5, chromiumOptions: {gl}});
   console.log(`shot ${s.index + 1} @${frame} "${s.at}" -> ${path.relative(root, out)}`);

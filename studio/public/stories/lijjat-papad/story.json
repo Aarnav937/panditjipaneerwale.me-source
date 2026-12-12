@@ -767,71 +767,6 @@
   },
   {
    "at": "You see,",
-   "type": "board",
-   "cam": {
-    "from": {
-     "pos": [
-      0,
-      0,
-      1
-     ],
-     "target": [
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   "board": {
-    "kind": "route",
-    "points": [
-     [
-      540,
-      520
-     ],
-     [
-      200,
-      1300
-     ],
-     [
-      540,
-      1450
-     ],
-     [
-      880,
-      1300
-     ],
-     [
-      540,
-      520
-     ]
-    ],
-    "labels": [
-     "dough centre",
-     "home",
-     "home",
-     "home",
-     ""
-    ],
-    "colors": [
-     "#e65100",
-     "#fdd835",
-     "#ffffff",
-     "#ffffff",
-     "#ffffff",
-     "#fdd835"
-    ],
-    "cues": {
-     "draw": "Women"
-    },
-    "bg": "#f6e2b3"
-   },
-   "fx": [
-    "flash"
-   ]
-  },
-  {
-   "at": "so every papad",
    "world": "interior",
    "light": "interior",
    "cam": {
@@ -883,6 +818,71 @@
       -2.4
      ]
     }
+   ]
+  },
+  {
+   "at": "Women take",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "route",
+    "points": [
+     [
+      540,
+      330
+     ],
+     [
+      190,
+      980
+     ],
+     [
+      540,
+      1130
+     ],
+     [
+      890,
+      980
+     ],
+     [
+      540,
+      330
+     ]
+    ],
+    "labels": [
+     "dough centre",
+     "home",
+     "home",
+     "home",
+     ""
+    ],
+    "colors": [
+     "#e65100",
+     "#fdd835",
+     "#ffffff",
+     "#ffffff",
+     "#ffffff",
+     "#fdd835"
+    ],
+    "cues": {
+     "draw": "Women"
+    },
+    "bg": "#f6e2b3"
+   },
+   "fx": [
+    "flash"
    ]
   },
   {

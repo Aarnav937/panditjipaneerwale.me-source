@@ -78,12 +78,12 @@ export const Board: React.FC<{shot: Shot; words: Word[]}> = ({shot, words}) => {
     const right = prog(frame, cf('right'), 14);
     content = (
       <>
-        <rect x={70} y={340} width={940} height={560} rx={30} fill="#fff8e7" stroke={INK} strokeWidth={10} />
-        <rect x={70} y={1020} width={940} height={560} rx={30} fill="#fff8e7" stroke={INK} strokeWidth={10} opacity={right} />
-        <text x={540} y={640} textAnchor="middle" fontSize={84} style={labelStyle} fill={b.colors?.[0] ?? '#e53935'}>{b.labels?.[0]}</text>
-        <text x={540} y={760} textAnchor="middle" fontSize={56} style={labelStyle} fill={INK}>{b.labels?.[1]}</text>
-        <text x={540} y={1320} textAnchor="middle" fontSize={84} style={labelStyle} fill={b.colors?.[1] ?? '#43a047'} opacity={right}>{b.labels?.[2]}</text>
-        <text x={540} y={1440} textAnchor="middle" fontSize={56} style={labelStyle} fill={INK} opacity={right}>{b.labels?.[3]}</text>
+        <rect x={70} y={210} width={940} height={480} rx={30} fill="#fff8e7" stroke={INK} strokeWidth={10} />
+        <rect x={70} y={730} width={940} height={480} rx={30} fill="#fff8e7" stroke={INK} strokeWidth={10} opacity={right} />
+        <text x={540} y={445} textAnchor="middle" fontSize={84} style={labelStyle} fill={b.colors?.[0] ?? '#e53935'}>{b.labels?.[0]}</text>
+        <text x={540} y={555} textAnchor="middle" fontSize={56} style={labelStyle} fill={INK}>{b.labels?.[1]}</text>
+        <text x={540} y={965} textAnchor="middle" fontSize={84} style={labelStyle} fill={b.colors?.[1] ?? '#43a047'} opacity={right}>{b.labels?.[2]}</text>
+        <text x={540} y={1075} textAnchor="middle" fontSize={56} style={labelStyle} fill={INK} opacity={right}>{b.labels?.[3]}</text>
       </>
     );
   } else if (b.kind === 'grid') {
@@ -93,13 +93,17 @@ export const Board: React.FC<{shot: Shot; words: Word[]}> = ({shot, words}) => {
     const start = cf('fill') ?? shot.startFrame;
     const items = [];
     const cell = 900 / cols;
+    // keep the last row above the caption band (~y 1240)
+    const rows = Math.ceil(n / cols);
+    const step = rows > 1 ? Math.min(cell * 0.9, 660 / (rows - 1)) : cell * 0.9;
+    const k = step / (cell * 0.9);
     for (let i = 0; i < n; i++) {
       const c = i % cols;
       const r = Math.floor(i / cols);
       const appear = interpolate(frame, [start + i * 0.8, start + i * 0.8 + 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
       const col = (b.colors ?? ['#e53935', '#1e88e5', '#43a047', '#fdd835'])[i % (b.colors?.length ?? 4)];
       items.push(
-        <g key={i} transform={`translate(${90 + c * cell + cell / 2}, ${520 + r * cell * 0.9}) scale(${appear})`}>
+        <g key={i} transform={`translate(${540 + (c - (cols - 1) / 2) * cell * k}, ${520 + r * step}) scale(${appear * k})`}>
           <rect x={-cell * 0.32} y={-cell * 0.3} width={cell * 0.64} height={cell * 0.6} rx={14} fill="#cfd8dc" stroke={INK} strokeWidth={6} />
           <circle r={cell * 0.12} fill={col} stroke={INK} strokeWidth={4} />
         </g>,
