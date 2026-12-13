@@ -1,0 +1,1331 @@
+{
+ "slug": "one-voter-booth",
+ "title": "A polling booth in lion country for one voter",
+ "music": "busy",
+ "voices": {
+  "N": {
+   "engine": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.3
+  },
+  "M": {
+   "engine": "kokoro",
+   "voice": "am_puck",
+   "speed": 1.25
+  }
+ },
+ "cast": {
+  "priest": {
+   "hair": "bald_tufts",
+   "outfit": "robe",
+   "top": "#ff9800",
+   "bottom": "#fb8c00",
+   "accent": "#e65100"
+  },
+  "priest2": {
+   "hair": "long",
+   "mustache": true,
+   "outfit": "robe",
+   "top": "#ffa726",
+   "bottom": "#ff9800",
+   "accent": "#bf360c"
+  },
+  "officer": {
+   "hair": "side",
+   "glasses": true,
+   "outfit": "shirt",
+   "top": "#ffffff",
+   "bottom": "#37474f"
+  },
+  "officer2": {
+   "hair": "bun",
+   "bindi": true,
+   "outfit": "saree",
+   "top": "#81d4fa",
+   "bottom": "#283593",
+   "accent": "#ffffff"
+  },
+  "guard": {
+   "hat": "cap",
+   "mustache": true,
+   "outfit": "shirt",
+   "top": "#8d7b4a",
+   "bottom": "#6d5f3a"
+  },
+  "mocker": {
+   "hair": "short",
+   "outfit": "shirt",
+   "top": "#ce93d8",
+   "bottom": "#4e342e"
+  }
+ },
+ "shots": [
+  {
+   "at": "In India,",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.3,
+      6.8
+     ],
+     "target": [
+      0,
+      1.0,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.3,
+      5.8
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "sign-0.85",
+     "card": "sign",
+     "pos": [
+      -0.85,
+      -1.5
+     ],
+     "scale": 0.8,
+     "label": "POLLING\nBOOTH"
+    },
+    {
+     "id": "evm0.75",
+     "card": "evm",
+     "pos": [
+      0.75,
+      0.2
+     ],
+     "scale": 1.0
+    },
+    {
+     "id": "officer",
+     "pos": [
+      0.05,
+      0
+     ],
+     "face": "smile",
+     "pose": "point"
+    }
+   ],
+   "props": [
+    {
+     "kind": "hut",
+     "pos": [
+      0.3,
+      0,
+      -2.6
+     ],
+     "rot": -8,
+     "color": "#e0c39a"
+    }
+   ],
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "at": "for just one voter.",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "priest",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "idle",
+     "cues": [
+      {
+       "at": "one",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "One voter?",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "voter?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Just give him",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    },
+    {
+     "id": "officer",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "focused",
+     "pose": "arms_crossed",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "This is the Gir forest",
+   "world": "forest",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      -3,
+      5,
+      14
+     ],
+     "target": [
+      0,
+      0.5,
+      -6
+     ]
+    },
+    "to": {
+     "pos": [
+      1,
+      3.6,
+      11.5
+     ]
+    },
+    "ease": "slow"
+   }
+  },
+  {
+   "at": "The only place on Earth",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      6.5
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      5.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "lion-0.8",
+     "card": "lion",
+     "pos": [
+      -0.8,
+      -0.3
+     ],
+     "scale": 1.0
+    },
+    {
+     "id": "lion1.0",
+     "card": "lion",
+     "pos": [
+      1.0,
+      0.4
+     ],
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lions",
+     "file": "boom.wav",
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Deep inside,",
+   "world": "forest",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.6
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.9999999999999996
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "priest",
+     "pos": [
+      -0.3,
+      0
+     ],
+     "face": "smile",
+     "pose": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "hut",
+     "pos": [
+      0.3,
+      0,
+      -2.6
+     ],
+     "rot": -8,
+     "color": "#e0c39a"
+    }
+   ]
+  },
+  {
+   "at": "lived a priest",
+   "world": "forest",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "priest",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "grin",
+     "pose": "raise",
+     "cues": [
+      {
+       "at": "Darshandas.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "He was the only voter",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.4,
+      8.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "priest",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "neutral",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "only",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "But India's Election Commission",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      4.0
+     ],
+     "target": [
+      0,
+      0.9,
+      -1
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "officer",
+     "pos": [
+      -0.45,
+      -1
+     ],
+     "face": "focused",
+     "pose": "point"
+    },
+    {
+     "id": "sign0.6",
+     "card": "sign",
+     "pos": [
+      0.6,
+      -2.4
+     ],
+     "scale": 0.85,
+     "label": "RULE:\n2 KM MAX"
+    }
+   ]
+  },
+  {
+   "at": "No voter should",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "route",
+    "points": [
+     [
+      220,
+      1050
+     ],
+     [
+      460,
+      760
+     ],
+     [
+      700,
+      420
+     ]
+    ],
+    "labels": [
+     "voter",
+     "",
+     "booth"
+    ],
+    "colors": [
+     "#1e88e5",
+     "#ffffff",
+     "#ffffff",
+     "#43a047"
+    ],
+    "cues": {
+     "draw": "travel"
+    },
+    "bg": "#e9f0d9"
+   }
+  },
+  {
+   "at": "So every election,",
+   "world": "forest",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.2,
+      7.5
+     ],
+     "target": [
+      0,
+      0.9,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.2,
+      6.5
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "officer",
+     "pos": [
+      -0.9,
+      -3
+     ],
+     "face": "focused",
+     "pose": "idle",
+     "move": {
+      "to": [
+       -0.9,
+       0
+      ],
+      "at": "team",
+      "frames": 40
+     }
+    },
+    {
+     "id": "officer2",
+     "pos": [
+      0,
+      -3.5
+     ],
+     "face": "smile",
+     "pose": "idle",
+     "move": {
+      "to": [
+       0,
+       0.3
+      ],
+      "at": "team",
+      "frames": 44
+     }
+    },
+    {
+     "id": "guard",
+     "pos": [
+      0.9,
+      -3
+     ],
+     "face": "focused",
+     "pose": "hips",
+     "move": {
+      "to": [
+       0.9,
+       0
+      ],
+      "at": "team",
+      "frames": 40
+     }
+    }
+   ]
+  },
+  {
+   "at": "with a voting machine",
+   "world": "forest",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.4
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "officer2",
+     "pos": [
+      -0.5,
+      0
+     ],
+     "face": "grin",
+     "pose": "point"
+    },
+    {
+     "id": "evm0.15",
+     "card": "evm",
+     "pos": [
+      0.15,
+      0.4
+     ],
+     "scale": 0.9
+    },
+    {
+     "id": "guard",
+     "pos": [
+      0.8,
+      0
+     ],
+     "face": "focused",
+     "pose": "arms_crossed",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "For one guy?",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "guy?",
+       "sprite": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "In lion country?",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.6
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.6,
+      0
+     ],
+     "face": "worried",
+     "pose": "idle",
+     "cues": [
+      {
+       "at": "lion",
+       "face": "shocked",
+       "sprite": "sweat"
+      }
+     ]
+    },
+    {
+     "id": "lion0.7",
+     "card": "lion",
+     "pos": [
+      0.7,
+      -0.4
+     ],
+     "scale": 1.0,
+     "flip": true,
+     "showAt": "lion"
+    }
+   ]
+  },
+  {
+   "at": "Yes. Lions",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.6
+     ],
+     "target": [
+      0,
+      0.7,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      5.0
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "lion0.35",
+     "card": "lion",
+     "pos": [
+      0.35,
+      -0.4
+     ],
+     "scale": 0.8
+    },
+    {
+     "id": "guard",
+     "pos": [
+      -0.55,
+      0.4
+     ],
+     "face": "worried",
+     "pose": "idle",
+     "cues": [
+      {
+       "at": "watch.",
+       "sprite": "sweat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "They set up the booth,",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.3,
+      8.6
+     ],
+     "target": [
+      0,
+      0.9,
+      -1
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "sign-1.0",
+     "card": "sign",
+     "pos": [
+      -1.0,
+      -1.5
+     ],
+     "scale": 0.8,
+     "label": "POLLING\nBOOTH"
+    },
+    {
+     "id": "evm0.35",
+     "card": "evm",
+     "pos": [
+      0.35,
+      0.2
+     ],
+     "scale": 1.0
+    },
+    {
+     "id": "officer",
+     "pos": [
+      -0.4,
+      0
+     ],
+     "face": "smile",
+     "pose": "idle"
+    },
+    {
+     "id": "priest",
+     "pos": [
+      2.6,
+      0.4
+     ],
+     "face": "smile",
+     "pose": "idle",
+     "flip": true,
+     "move": {
+      "to": [
+       1.05,
+       0.4
+      ],
+      "at": "arrives,",
+      "frames": 24
+     },
+     "cues": [
+      {
+       "at": "votes.",
+       "pose": "point",
+       "face": "grin",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "hut",
+     "pos": [
+      0.3,
+      0,
+      -2.6
+     ],
+     "rot": -8,
+     "color": "#e0c39a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "votes.",
+     "file": "ding.wav",
+     "volume": 0.6
+    }
+   ]
+  },
+  {
+   "at": "That's it?",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "vote?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Yes. Every vote",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "officer",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "raise",
+     "cues": [
+      {
+       "at": "same.",
+       "sprite": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Booth closed?",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "officer",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smug",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "Nope.",
+       "sprite": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "The rules say",
+   "world": "forest",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.4
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "officer",
+     "pos": [
+      -0.5,
+      0
+     ],
+     "face": "neutral",
+     "pose": "arms_crossed",
+     "cues": [
+      {
+       "at": "case.",
+       "sprite": "zzz"
+      }
+     ]
+    },
+    {
+     "id": "guard",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "neutral",
+     "pose": "idle",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": "day,",
+     "file": "tick.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "Bharatdas voted",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.3
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.6999999999999997
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "priest",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "salute"
+    }
+   ]
+  },
+  {
+   "at": "Then a new priest",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "priest2",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "raise",
+     "cues": [
+      {
+       "at": "place.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "And the booth?",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.4,
+      7.5
+     ],
+     "target": [
+      0,
+      1.0,
+      -1.5
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.3,
+      6.5
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "sign-0.85",
+     "card": "sign",
+     "pos": [
+      -0.85,
+      -1.5
+     ],
+     "scale": 0.8,
+     "label": "POLLING\nBOOTH"
+    },
+    {
+     "id": "evm0.75",
+     "card": "evm",
+     "pos": [
+      0.75,
+      0.2
+     ],
+     "scale": 1.0
+    }
+   ],
+   "props": [
+    {
+     "kind": "hut",
+     "pos": [
+      0.3,
+      0,
+      -2.6
+     ],
+     "rot": -8,
+     "color": "#e0c39a"
+    }
+   ],
+   "sparkles": [
+    0,
+    1.6,
+    -1
+   ]
+  },
+  {
+   "at": "Hundred percent turnout.",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "title",
+    "title": "100% TURNOUT",
+    "bg": "#ffd54f"
+   },
+   "sfx": [
+    {
+     "at": "Hundred",
+     "file": "cheer.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "Okay, okay.",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "salute",
+     "cues": [
+      {
+       "at": "Respect.",
+       "sprite": "heart"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

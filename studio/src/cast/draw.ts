@@ -7,7 +7,7 @@ export type Face =
 export type Pose =
   | 'idle' | 'point' | 'raise' | 'cheer' | 'carry' | 'salute' | 'hips'
   | 'think' | 'shrug' | 'arms_crossed' | 'hold' | 'write';
-export type Item = 'none' | 'nosecone' | 'tiffin' | 'milkcan' | 'papad' | 'chalk' | 'book' | 'pad' | 'cards' | 'rollingpin';
+export type Item = 'none' | 'nosecone' | 'tiffin' | 'milkcan' | 'papad' | 'chalk' | 'book' | 'pad' | 'cards' | 'rollingpin' | 'hammer' | 'sapling' | 'dropper' | 'ballot';
 
 export interface Look {
   skin?: string;
@@ -534,6 +534,32 @@ function drawItem(ctx: CanvasRenderingContext2D, item: Item, hands: P[]) {
   } else if (item === 'rollingpin') {
     const [x, y] = hands[1];
     path(ctx, [[x - 120, y + 10], [x + 30, y + 10]]); stroke(ctx, 30); path(ctx, [[x - 120, y + 10], [x + 30, y + 10]]); stroke(ctx, 20, '#c8a26b');
+  } else if (item === 'hammer') {
+    const [x, y] = hands[1];
+    path(ctx, [[x, y + 10], [x + 30, y - 120]]); stroke(ctx, 26); path(ctx, [[x, y + 10], [x + 30, y - 120]]); stroke(ctx, 16, '#a1683a');
+    ctx.save(); ctx.translate(x + 32, y - 128); ctx.rotate(0.22);
+    roundRect(ctx, -52, -26, 104, 52, 8); fillStroke(ctx, '#78909c', 7);
+    ctx.restore();
+    const [lx, ly] = hands[0];
+    path(ctx, [[lx + 4, ly + 20], [lx - 10, ly - 60]]); stroke(ctx, 18); path(ctx, [[lx + 4, ly + 20], [lx - 10, ly - 60]]); stroke(ctx, 10, '#b0bec5');
+  } else if (item === 'sapling') {
+    const [x, y] = hands[1];
+    roundRect(ctx, x - 34, y - 30, 68, 60, 10); fillStroke(ctx, '#8d6e63', 6);
+    path(ctx, [[x, y - 30], [x, y - 120]]); stroke(ctx, 8, '#558b2f');
+    for (const [dx, dy, a] of [[-26, -80, -0.6], [26, -100, 0.6], [-20, -125, -0.4], [18, -140, 0.4]]) {
+      ctx.save(); ctx.translate(x + dx, y + dy); ctx.rotate(a); ellipse(ctx, 0, 0, 30, 13); fillStroke(ctx, '#7cb342', 5); ctx.restore();
+    }
+  } else if (item === 'dropper') {
+    const [x, y] = hands[1];
+    roundRect(ctx, x - 20, y - 70, 40, 76, 10); fillStroke(ctx, '#e3f2fd', 6);
+    roundRect(ctx, x - 20, y - 40, 40, 46, 10); fillStroke(ctx, '#ec407a', 6);
+    path(ctx, [[x - 8, y - 70], [x - 4, y - 104], [x + 4, y - 104], [x + 8, y - 70]], true); fillStroke(ctx, '#fafafa', 5);
+  } else if (item === 'ballot') {
+    const [x, y] = hands[1];
+    ctx.save(); ctx.translate(x, y - 40); ctx.rotate(-0.12);
+    roundRect(ctx, -46, -62, 92, 124, 6); fillStroke(ctx, '#ffffff', 6);
+    path(ctx, [[-22, 0], [-6, 20], [26, -24]]); stroke(ctx, 9, '#1e88e5');
+    ctx.restore();
   } else if (item === 'pad') {
     const [x, y] = hands[1];
     roundRect(ctx, x - 50, y - 70, 100, 70, 8);
@@ -573,6 +599,11 @@ export const PROP_CARDS: Record<string, {w: number; h: number; height: number}> 
   buffalo: {w: 800, h: 560, height: 1.25},
   blackboard: {w: 1000, h: 700, height: 1.9},
   sign: {w: 700, h: 420, height: 1.0},
+  elephant: {w: 1000, h: 760, height: 2.3},
+  snake: {w: 800, h: 300, height: 0.32},
+  lion: {w: 900, h: 600, height: 1.2},
+  tiger: {w: 900, h: 600, height: 1.15},
+  evm: {w: 600, h: 520, height: 0.95},
 };
 
 function wheel(ctx: CanvasRenderingContext2D, x: number, y: number, r: number) {
@@ -710,6 +741,66 @@ export function propTexture(kind: string, label?: string) {
       (label ?? '').split('\n').forEach((l, i) => ctx.fillText(l, 500, 170 + i * 110));
       path(ctx, [[200, 620], [180, 690]]); stroke(ctx, 14);
       path(ctx, [[800, 620], [820, 690]]); stroke(ctx, 14);
+      return;
+    }
+    if (kind === 'elephant') {
+      const g = '#90a4ae';
+      for (const x of [300, 390, 640, 730]) { roundRect(ctx, x - 40, 420, 80, 300, 30); fillStroke(ctx, shade(g, 0.86), 8); }
+      ellipse(ctx, 530, 380, 330, 210); fillStroke(ctx, g, 9);
+      path(ctx, [[855, 330], [930, 420], [910, 440]]); stroke(ctx, 10);
+      circle(ctx, 250, 300, 160); fillStroke(ctx, g, 9);
+      ellipse(ctx, 330, 300, 110, 140); fillStroke(ctx, shade(g, 1.12), 8);
+      ctx.beginPath(); ctx.moveTo(140, 360); ctx.quadraticCurveTo(80, 520, 140, 640); ctx.lineCap = 'round'; ctx.lineWidth = 78; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(140, 360); ctx.quadraticCurveTo(80, 520, 140, 640); ctx.lineWidth = 62; ctx.strokeStyle = g; ctx.stroke();
+      path(ctx, [[180, 400], [130, 470]]); stroke(ctx, 26); path(ctx, [[180, 400], [130, 470]]); stroke(ctx, 16, '#fffde7');
+      circle(ctx, 200, 260, 16); ctx.fillStyle = INK; ctx.fill();
+      return;
+    }
+    if (kind === 'snake') {
+      ctx.beginPath(); ctx.moveTo(60, 200);
+      for (let x = 60; x <= 700; x += 20) ctx.lineTo(x, 200 + Math.sin(x / 70) * 50);
+      ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.lineWidth = 64; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 48; ctx.strokeStyle = '#7cb342'; ctx.stroke();
+      ellipse(ctx, 730, 200 + Math.sin(700 / 70) * 50, 60, 40); fillStroke(ctx, '#7cb342', 8);
+      circle(ctx, 750, 185 + Math.sin(700 / 70) * 50, 9); ctx.fillStyle = INK; ctx.fill();
+      return;
+    }
+    if (kind === 'lion') {
+      const body = '#e0a84a';
+      for (const x of [300, 360, 640, 700]) { roundRect(ctx, x - 30, 340, 60, 220, 24); fillStroke(ctx, shade(body, 0.88), 8); }
+      ellipse(ctx, 520, 330, 260, 130); fillStroke(ctx, body, 9);
+      ctx.beginPath(); ctx.moveTo(770, 320); ctx.quadraticCurveTo(870, 300, 860, 200); stroke(ctx, 14);
+      circle(ctx, 860, 190, 26); fillStroke(ctx, '#8d5524', 6);
+      for (let i = 0; i < 14; i++) { const a = (i / 14) * Math.PI * 2; circle(ctx, 230 + Math.cos(a) * 125, 250 + Math.sin(a) * 125, 62); fillStroke(ctx, '#8d5524', 8); }
+      circle(ctx, 230, 250, 130); ctx.fillStyle = '#8d5524'; ctx.fill();
+      circle(ctx, 230, 260, 100); fillStroke(ctx, body, 8);
+      circle(ctx, 195, 240, 11); ctx.fillStyle = INK; ctx.fill(); circle(ctx, 265, 240, 11); ctx.fill();
+      path(ctx, [[215, 285], [245, 285], [230, 305]], true); ctx.fill();
+      return;
+    }
+    if (kind === 'tiger') {
+      const body = '#f08a24';
+      for (const x of [300, 360, 640, 700]) { roundRect(ctx, x - 30, 340, 60, 220, 24); fillStroke(ctx, shade(body, 0.9), 8); }
+      ellipse(ctx, 520, 330, 260, 125); fillStroke(ctx, body, 9);
+      ctx.save(); ellipse(ctx, 520, 330, 252, 117); ctx.clip();
+      for (const x of [360, 430, 500, 570, 640, 710]) { path(ctx, [[x, 200], [x + 24, 280], [x - 6, 330]]); stroke(ctx, 18); }
+      ctx.restore();
+      ctx.beginPath(); ctx.moveTo(770, 320); ctx.quadraticCurveTo(870, 300, 860, 190); stroke(ctx, 22); ctx.beginPath(); ctx.moveTo(770, 320); ctx.quadraticCurveTo(870, 300, 860, 190); stroke(ctx, 12, body);
+      for (const dx of [-70, 70]) { circle(ctx, 230 + dx, 160, 34); fillStroke(ctx, body, 8); }
+      circle(ctx, 230, 250, 110); fillStroke(ctx, body, 9);
+      for (const [a, b] of [[[150, 220], [190, 235]], [[310, 220], [270, 235]], [[205, 160], [215, 195]], [[255, 160], [245, 195]]]) { path(ctx, [a as P, b as P]); stroke(ctx, 12); }
+      ellipse(ctx, 230, 295, 62, 42); fillStroke(ctx, '#fff8ee', 6);
+      circle(ctx, 195, 245, 11); ctx.fillStyle = INK; ctx.fill(); circle(ctx, 265, 245, 11); ctx.fill();
+      path(ctx, [[215, 280], [245, 280], [230, 298]], true); ctx.fill();
+      return;
+    }
+    if (kind === 'evm') {
+      path(ctx, [[120, 400], [100, 510]]); stroke(ctx, 16); path(ctx, [[480, 400], [500, 510]]); stroke(ctx, 16);
+      roundRect(ctx, 40, 40, 520, 380, 26); fillStroke(ctx, '#eceff1', 9);
+      for (let i = 0; i < 4; i++) {
+        roundRect(ctx, 80, 80 + i * 82, 300, 60, 8); fillStroke(ctx, '#ffffff', 5);
+        circle(ctx, 450, 110 + i * 82, 26); fillStroke(ctx, '#1e88e5', 6);
+        circle(ctx, 120, 110 + i * 82, 14); ctx.fillStyle = ['#e53935', '#43a047', '#fb8c00', '#8e24aa'][i]; ctx.fill();
+      }
       return;
     }
     if (kind === 'sign') {

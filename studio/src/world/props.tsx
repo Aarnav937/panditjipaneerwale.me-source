@@ -15,6 +15,7 @@ export interface PropSpec {
   seed?: string;
   label?: string;
   speed?: number;
+  growFrame?: number; // scale in from 0 at this (global) frame
 }
 
 const box = (w: number, h: number, d: number) => geo(`box${w},${h},${d}`, () => new THREE.BoxGeometry(w, h, d));
@@ -193,15 +194,15 @@ export const Earth: React.FC = () => {
   return <mesh geometry={g} material={mat('#ffffff', {vertexColors: true})} />;
 };
 
-export const Moon: React.FC = () => {
+export const Moon: React.FC<{color?: string; crater?: string}> = ({color = '#c7c7c7', crater = '#9e9e9e'}) => {
   const g = geo('moon', () => jitter(new THREE.IcosahedronGeometry(1, 2), 0.06, 'moon'));
   return (
     <group>
-      <mesh geometry={g} material={mat('#c7c7c7')} receiveShadow />
+      <mesh geometry={g} material={mat(color)} receiveShadow />
       {[[0.3, 0.9, 0.2, 0.18], [-0.5, 0.75, 0.3, 0.14], [0.6, 0.5, -0.5, 0.2], [-0.2, 0.6, 0.75, 0.12]].map(([x, y, z, r], i) => {
         const v = new THREE.Vector3(x, y, z).normalize();
         const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), v);
-        return <mesh key={i} geometry={cyl(r, r * 0.8, 0.04, 8)} material={mat('#9e9e9e')} position={v.multiplyScalar(0.99).toArray()} quaternion={q} />;
+        return <mesh key={i} geometry={cyl(r, r * 0.8, 0.04, 8)} material={mat(crater)} position={v.multiplyScalar(0.99).toArray()} quaternion={q} />;
       })}
     </group>
   );
@@ -337,6 +338,29 @@ export const Papads: React.FC<{seed?: string; n?: number}> = ({seed = 'pp', n = 
   </group>
 );
 
+export const Orbiter: React.FC<{frame: number}> = ({frame}) => (
+  <group rotation={[0.2, 0.35 + Math.sin(frame / 40) * 0.15, 0.1]}>
+    <M g={box(0.5, 0.5, 0.5)} c="#e8b923" />
+    <M g={box(0.9, 0.42, 0.03)} c="#1e4fa3" p={[0.75, 0, 0]} />
+    <M g={box(0.9, 0.42, 0.03)} c="#1e4fa3" p={[-0.75, 0, 0]} />
+    <M g={cyl(0.32, 0.06, 0.12, 10)} c="#f5f5f5" p={[0, 0.34, 0]} />
+    <M g={cyl(0.02, 0.02, 0.3, 5)} c="#9e9e9e" p={[0, 0.5, 0]} />
+  </group>
+);
+
+export const Mountain: React.FC<{seed: string; color?: string}> = ({seed, color = '#8d7b68'}) => {
+  const g = geo('mtn' + seed, () => {
+    const b = new THREE.IcosahedronGeometry(1, 1);
+    b.scale(1.6, 1.1, 1.2);
+    const j = jitter(b, 0.28, seed);
+    const pos = j.attributes.position as THREE.BufferAttribute;
+    for (let i = 0; i < pos.count; i++) pos.setY(i, Math.max(-0.2, pos.getY(i)));
+    j.computeVertexNormals();
+    return j;
+  });
+  return <mesh geometry={g} material={mat(color)} position={[0, 0.9, 0]} castShadow receiveShadow />;
+};
+
 export const Crate: React.FC = () => <M g={box(0.6, 0.45, 0.45)} c="#a1683a" p={[0, 0.23, 0]} />;
 
 export const Prop: React.FC<PropSpec> = (p) => {
@@ -354,6 +378,9 @@ export const Prop: React.FC<PropSpec> = (p) => {
   else if (k === 'launcher') el = <Launcher />;
   else if (k === 'earth') el = <Earth />;
   else if (k === 'moon') el = <Moon />;
+  else if (k === 'mars') el = <Moon color={p.color ?? '#c8552b'} crater="#9a3d1c" />;
+  else if (k === 'orbiter') el = <Orbiter frame={p.frame} />;
+  else if (k === 'mountain') el = <Mountain seed={seed} color={p.color} />;
   else if (k === 'lander') el = <Lander />;
   else if (k === 'table') el = <Table />;
   else if (k === 'radio') el = <Radio />;
@@ -367,8 +394,13 @@ export const Prop: React.FC<PropSpec> = (p) => {
   else if (k === 'papads') el = <Papads seed={seed} />;
   else if (k === 'crate') el = <Crate />;
   else throw new Error(`Unknown prop kind "${k}"`);
+  let grow = 1;
+  if (p.growFrame !== undefined) {
+    const t = Math.min(1, Math.max(0, (p.frame - p.growFrame) / 12));
+    grow = t <= 0 ? 0.0001 : 1 + 2.2 * Math.pow(t - 1, 3) + 1.2 * Math.pow(t - 1, 2); // easeOutBack
+  }
   return (
-    <group position={p.pos} rotation={[0, ((p.rot ?? 0) * Math.PI) / 180, 0]} scale={p.scale ?? 1}>
+    <group position={p.pos} rotation={[0, ((p.rot ?? 0) * Math.PI) / 180, 0]} scale={(p.scale ?? 1) * grow}>
       {el}
     </group>
   );

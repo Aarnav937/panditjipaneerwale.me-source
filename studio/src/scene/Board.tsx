@@ -129,7 +129,15 @@ export const Board: React.FC<{shot: Shot; words: Word[]}> = ({shot, words}) => {
           return (
             <g key={i}>
               <rect x={190 + i * bw} y={1500 - h} width={bw * 0.7} height={h} rx={16} fill={b.colors?.[i] ?? '#43a047'} stroke={INK} strokeWidth={8} />
-              <text x={190 + i * bw + bw * 0.35} y={1590} textAnchor="middle" fontSize={50} style={labelStyle} fill={INK}>{b.labels?.[i]}</text>
+              {(() => {
+                // "name: value" -> two lines; shrink to fit the bar's slot
+                const lines = (b.labels?.[i] ?? '').split(/:\s*|\n/).filter(Boolean);
+                const longest = Math.max(1, ...lines.map((l) => l.length));
+                const fs = Math.min(50, (bw * 0.98) / (longest * 0.56));
+                return lines.map((l, k) => (
+                  <text key={k} x={190 + i * bw + bw * 0.35} y={1575 + k * fs * 1.2} textAnchor="middle" fontSize={fs} style={labelStyle} fill={INK}>{l}</text>
+                ));
+              })()}
             </g>
           );
         })}

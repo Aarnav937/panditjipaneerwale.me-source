@@ -1,0 +1,1321 @@
+{
+ "duration": 54.171,
+ "words": [
+  {
+   "text": "In",
+   "start": 0.092,
+   "end": 0.183,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "2009,",
+   "start": 0.183,
+   "end": 1.03,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "India",
+   "start": 1.122,
+   "end": 1.397,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "had",
+   "start": 1.397,
+   "end": 1.58,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "more",
+   "start": 1.58,
+   "end": 1.786,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "polio",
+   "start": 1.786,
+   "end": 2.106,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "cases",
+   "start": 2.106,
+   "end": 2.541,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "than",
+   "start": 2.541,
+   "end": 2.679,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "any",
+   "start": 2.679,
+   "end": 2.85,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "other",
+   "start": 2.85,
+   "end": 2.999,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "country",
+   "start": 2.999,
+   "end": 3.285,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "on",
+   "start": 3.285,
+   "end": 3.377,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "Earth.",
+   "start": 3.377,
+   "end": 3.755,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "Polio?",
+   "start": 4.231,
+   "end": 4.528,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "In",
+   "start": 4.574,
+   "end": 4.677,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "India?",
+   "start": 4.677,
+   "end": 4.986,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "It'll",
+   "start": 5.078,
+   "end": 5.238,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "never",
+   "start": 5.238,
+   "end": 5.41,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "go",
+   "start": 5.41,
+   "end": 5.559,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "away!",
+   "start": 5.559,
+   "end": 6.039,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "Experts",
+   "start": 6.516,
+   "end": 6.882,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "called",
+   "start": 6.882,
+   "end": 7.111,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "India",
+   "start": 7.111,
+   "end": 7.375,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "the",
+   "start": 7.375,
+   "end": 7.454,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "hardest",
+   "start": 7.454,
+   "end": 7.798,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "place",
+   "start": 7.798,
+   "end": 8.05,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "to",
+   "start": 8.05,
+   "end": 8.141,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "beat",
+   "start": 8.141,
+   "end": 8.324,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "it.",
+   "start": 8.324,
+   "end": 8.622,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "Too",
+   "start": 8.714,
+   "end": 8.817,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "many",
+   "start": 8.817,
+   "end": 9.011,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "people.",
+   "start": 9.011,
+   "end": 9.446,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "Too",
+   "start": 9.538,
+   "end": 9.664,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "many",
+   "start": 9.664,
+   "end": 9.858,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "babies",
+   "start": 9.858,
+   "end": 10.156,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "born",
+   "start": 10.156,
+   "end": 10.408,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "every",
+   "start": 10.408,
+   "end": 10.649,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "day.",
+   "start": 10.649,
+   "end": 11.049,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "That",
+   "start": 11.323,
+   "end": 11.473,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "year,",
+   "start": 11.473,
+   "end": 11.713,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "seven",
+   "start": 11.781,
+   "end": 12.01,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "hundred",
+   "start": 12.01,
+   "end": 12.354,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "and",
+   "start": 12.354,
+   "end": 12.468,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "forty",
+   "start": 12.468,
+   "end": 12.72,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "one",
+   "start": 12.72,
+   "end": 12.926,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "children",
+   "start": 12.926,
+   "end": 13.281,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "were",
+   "start": 13.281,
+   "end": 13.384,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "paralysed.",
+   "start": 13.384,
+   "end": 14.094,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "The",
+   "start": 14.368,
+   "end": 14.437,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "fix",
+   "start": 14.437,
+   "end": 14.678,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "was",
+   "start": 14.678,
+   "end": 14.78,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "simple.",
+   "start": 14.78,
+   "end": 15.238,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "Two",
+   "start": 15.33,
+   "end": 15.513,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "drops",
+   "start": 15.513,
+   "end": 15.754,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "of",
+   "start": 15.754,
+   "end": 15.834,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "vaccine,",
+   "start": 15.834,
+   "end": 16.337,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "in",
+   "start": 16.406,
+   "end": 16.52,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "every",
+   "start": 16.52,
+   "end": 16.795,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "child's",
+   "start": 16.795,
+   "end": 17.116,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "mouth.",
+   "start": 17.116,
+   "end": 17.574,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "The",
+   "start": 17.665,
+   "end": 17.757,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "hard",
+   "start": 17.757,
+   "end": 17.986,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "part",
+   "start": 17.986,
+   "end": 18.204,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "was",
+   "start": 18.204,
+   "end": 18.329,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "finding",
+   "start": 18.329,
+   "end": 18.65,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "every",
+   "start": 18.65,
+   "end": 18.936,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "single",
+   "start": 18.936,
+   "end": 19.245,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "child.",
+   "start": 19.245,
+   "end": 19.726,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "So",
+   "start": 20.0,
+   "end": 20.138,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "India",
+   "start": 20.138,
+   "end": 20.412,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "built",
+   "start": 20.412,
+   "end": 20.607,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "an",
+   "start": 20.607,
+   "end": 20.687,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "army.",
+   "start": 20.687,
+   "end": 21.145,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "About",
+   "start": 21.237,
+   "end": 21.466,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "two",
+   "start": 21.466,
+   "end": 21.649,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "point",
+   "start": 21.649,
+   "end": 21.878,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "three",
+   "start": 21.878,
+   "end": 22.084,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "million",
+   "start": 22.084,
+   "end": 22.381,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "vaccinators.",
+   "start": 22.381,
+   "end": 23.16,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "They",
+   "start": 23.434,
+   "end": 23.549,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "went",
+   "start": 23.549,
+   "end": 23.709,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "door",
+   "start": 23.709,
+   "end": 23.881,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "to",
+   "start": 23.881,
+   "end": 23.961,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "door.",
+   "start": 23.961,
+   "end": 24.373,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "They",
+   "start": 24.465,
+   "end": 24.602,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "waited",
+   "start": 24.602,
+   "end": 24.82,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "at",
+   "start": 24.82,
+   "end": 24.9,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "train",
+   "start": 24.9,
+   "end": 25.118,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "stations,",
+   "start": 25.118,
+   "end": 25.564,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "bus",
+   "start": 25.632,
+   "end": 25.804,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "stops,",
+   "start": 25.804,
+   "end": 26.113,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "even",
+   "start": 26.148,
+   "end": 26.331,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "on",
+   "start": 26.331,
+   "end": 26.456,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "boats.",
+   "start": 26.456,
+   "end": 26.914,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "Every",
+   "start": 27.189,
+   "end": 27.441,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "child",
+   "start": 27.441,
+   "end": 27.705,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "who",
+   "start": 27.705,
+   "end": 27.796,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "got",
+   "start": 27.796,
+   "end": 27.934,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "the",
+   "start": 27.934,
+   "end": 28.013,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "drops",
+   "start": 28.013,
+   "end": 28.323,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "had",
+   "start": 28.323,
+   "end": 28.414,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "a",
+   "start": 28.414,
+   "end": 28.471,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "finger",
+   "start": 28.471,
+   "end": 28.769,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "marked",
+   "start": 28.769,
+   "end": 29.01,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "with",
+   "start": 29.01,
+   "end": 29.135,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "ink,",
+   "start": 29.135,
+   "end": 29.501,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "so",
+   "start": 29.593,
+   "end": 29.753,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "no",
+   "start": 29.753,
+   "end": 29.903,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "one",
+   "start": 29.903,
+   "end": 30.017,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "got",
+   "start": 30.017,
+   "end": 30.165,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "missed.",
+   "start": 30.165,
+   "end": 30.6,
+   "speaker": "N",
+   "line": 7
+  },
+  {
+   "text": "When",
+   "start": 30.875,
+   "end": 30.99,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "families",
+   "start": 30.99,
+   "end": 31.322,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "were",
+   "start": 31.322,
+   "end": 31.425,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "scared,",
+   "start": 31.425,
+   "end": 31.768,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "the",
+   "start": 31.803,
+   "end": 31.882,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "teams",
+   "start": 31.882,
+   "end": 32.157,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "came",
+   "start": 32.157,
+   "end": 32.329,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "back.",
+   "start": 32.329,
+   "end": 32.729,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "Again",
+   "start": 32.821,
+   "end": 33.062,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "and",
+   "start": 33.062,
+   "end": 33.153,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "again.",
+   "start": 33.153,
+   "end": 33.645,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "In",
+   "start": 33.92,
+   "end": 34.012,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "just",
+   "start": 34.012,
+   "end": 34.195,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "five",
+   "start": 34.195,
+   "end": 34.413,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "days,",
+   "start": 34.413,
+   "end": 34.836,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "they",
+   "start": 34.904,
+   "end": 35.019,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "could",
+   "start": 35.019,
+   "end": 35.122,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "reach",
+   "start": 35.122,
+   "end": 35.317,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "one",
+   "start": 35.317,
+   "end": 35.477,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "hundred",
+   "start": 35.477,
+   "end": 35.82,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "and",
+   "start": 35.82,
+   "end": 35.935,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "seventy",
+   "start": 35.935,
+   "end": 36.187,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "two",
+   "start": 36.187,
+   "end": 36.37,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "million",
+   "start": 36.37,
+   "end": 36.667,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "children.",
+   "start": 36.667,
+   "end": 37.217,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "Even",
+   "start": 37.491,
+   "end": 37.72,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Amitabh",
+   "start": 37.72,
+   "end": 38.064,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Bachchan",
+   "start": 38.064,
+   "end": 38.384,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "joined,",
+   "start": 38.384,
+   "end": 38.728,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "telling",
+   "start": 38.796,
+   "end": 39.094,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "parents:",
+   "start": 39.094,
+   "end": 39.644,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "two",
+   "start": 39.735,
+   "end": 39.895,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "drops,",
+   "start": 39.895,
+   "end": 40.216,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "every",
+   "start": 40.251,
+   "end": 40.491,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "time.",
+   "start": 40.491,
+   "end": 40.949,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Then,",
+   "start": 41.223,
+   "end": 41.429,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "on",
+   "start": 41.464,
+   "end": 41.567,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "January",
+   "start": 41.567,
+   "end": 41.956,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "13th,",
+   "start": 41.956,
+   "end": 42.437,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "2011,",
+   "start": 42.505,
+   "end": 43.146,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "a",
+   "start": 43.215,
+   "end": 43.307,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "little",
+   "start": 43.307,
+   "end": 43.513,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "girl",
+   "start": 43.513,
+   "end": 43.731,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "in",
+   "start": 43.731,
+   "end": 43.81,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Howrah",
+   "start": 43.81,
+   "end": 44.062,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "got",
+   "start": 44.062,
+   "end": 44.222,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "polio.",
+   "start": 44.222,
+   "end": 44.818,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "She",
+   "start": 44.921,
+   "end": 45.036,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "was",
+   "start": 45.036,
+   "end": 45.127,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 45.127,
+   "end": 45.207,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "last",
+   "start": 45.207,
+   "end": 45.471,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "one.",
+   "start": 45.471,
+   "end": 45.848,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Three",
+   "start": 46.123,
+   "end": 46.306,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "years",
+   "start": 46.306,
+   "end": 46.569,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "with",
+   "start": 46.569,
+   "end": 46.718,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "no",
+   "start": 46.718,
+   "end": 46.878,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "new",
+   "start": 46.878,
+   "end": 46.993,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "cases.",
+   "start": 46.993,
+   "end": 47.634,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "And",
+   "start": 47.691,
+   "end": 47.806,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "in",
+   "start": 47.806,
+   "end": 47.885,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "2014,",
+   "start": 47.885,
+   "end": 48.664,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "India",
+   "start": 48.755,
+   "end": 49.019,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "was",
+   "start": 49.019,
+   "end": 49.122,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "declared",
+   "start": 49.122,
+   "end": 49.488,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "polio",
+   "start": 49.488,
+   "end": 49.831,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "free.",
+   "start": 49.831,
+   "end": 50.266,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "Wait.",
+   "start": 50.743,
+   "end": 50.903,
+   "speaker": "M",
+   "line": 13
+  },
+  {
+   "text": "Seven",
+   "start": 50.949,
+   "end": 51.144,
+   "speaker": "M",
+   "line": 13
+  },
+  {
+   "text": "hundred",
+   "start": 51.144,
+   "end": 51.35,
+   "speaker": "M",
+   "line": 13
+  },
+  {
+   "text": "to",
+   "start": 51.35,
+   "end": 51.452,
+   "speaker": "M",
+   "line": 13
+  },
+  {
+   "text": "zero?",
+   "start": 51.452,
+   "end": 51.956,
+   "speaker": "M",
+   "line": 13
+  },
+  {
+   "text": "Zero.",
+   "start": 52.432,
+   "end": 52.73,
+   "speaker": "N",
+   "line": 14
+  },
+  {
+   "text": "Two",
+   "start": 52.799,
+   "end": 52.982,
+   "speaker": "N",
+   "line": 14
+  },
+  {
+   "text": "drops",
+   "start": 52.982,
+   "end": 53.223,
+   "speaker": "N",
+   "line": 14
+  },
+  {
+   "text": "at",
+   "start": 53.223,
+   "end": 53.291,
+   "speaker": "N",
+   "line": 14
+  },
+  {
+   "text": "a",
+   "start": 53.291,
+   "end": 53.348,
+   "speaker": "N",
+   "line": 14
+  },
+  {
+   "text": "time.",
+   "start": 53.348,
+   "end": 53.806,
+   "speaker": "N",
+   "line": 14
+  }
+ ]
+}

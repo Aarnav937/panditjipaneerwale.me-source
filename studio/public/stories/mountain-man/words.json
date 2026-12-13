@@ -1,0 +1,1356 @@
+{
+ "duration": 55.618,
+ "words": [
+  {
+   "text": "In",
+   "start": 0.095,
+   "end": 0.155,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "1960,",
+   "start": 0.155,
+   "end": 0.951,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "a",
+   "start": 1.022,
+   "end": 1.117,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "poor",
+   "start": 1.117,
+   "end": 1.355,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "labourer",
+   "start": 1.355,
+   "end": 1.711,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "picked",
+   "start": 1.711,
+   "end": 1.913,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "up",
+   "start": 1.913,
+   "end": 2.008,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "a",
+   "start": 2.008,
+   "end": 2.068,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "hammer",
+   "start": 2.068,
+   "end": 2.377,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "to",
+   "start": 2.377,
+   "end": 2.46,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "break",
+   "start": 2.46,
+   "end": 2.651,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "a",
+   "start": 2.651,
+   "end": 2.71,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "mountain.",
+   "start": 2.71,
+   "end": 3.304,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "Alone.",
+   "start": 3.434,
+   "end": 4.017,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "A",
+   "start": 4.512,
+   "end": 4.559,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "mountain?",
+   "start": 4.559,
+   "end": 4.868,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "With",
+   "start": 4.903,
+   "end": 5.022,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "a",
+   "start": 5.022,
+   "end": 5.082,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "hammer?",
+   "start": 5.082,
+   "end": 5.391,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "Brother,",
+   "start": 5.462,
+   "end": 5.676,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "go",
+   "start": 5.713,
+   "end": 5.867,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "home!",
+   "start": 5.867,
+   "end": 6.437,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "This",
+   "start": 6.931,
+   "end": 7.098,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "is",
+   "start": 7.098,
+   "end": 7.241,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "Gehlaur,",
+   "start": 7.241,
+   "end": 7.645,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "a",
+   "start": 7.716,
+   "end": 7.811,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "village",
+   "start": 7.811,
+   "end": 8.085,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "in",
+   "start": 8.085,
+   "end": 8.156,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "Bihar.",
+   "start": 8.156,
+   "end": 8.714,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "A",
+   "start": 8.833,
+   "end": 8.928,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "rocky",
+   "start": 8.928,
+   "end": 9.213,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "hill",
+   "start": 9.213,
+   "end": 9.451,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "cut",
+   "start": 9.451,
+   "end": 9.606,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "it",
+   "start": 9.606,
+   "end": 9.677,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "off",
+   "start": 9.677,
+   "end": 9.82,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "from",
+   "start": 9.82,
+   "end": 9.939,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "the",
+   "start": 9.939,
+   "end": 10.022,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "nearest",
+   "start": 10.022,
+   "end": 10.331,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "town.",
+   "start": 10.331,
+   "end": 10.806,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "The",
+   "start": 11.091,
+   "end": 11.186,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "road",
+   "start": 11.186,
+   "end": 11.46,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "went",
+   "start": 11.46,
+   "end": 11.614,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "all",
+   "start": 11.614,
+   "end": 11.769,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "the",
+   "start": 11.769,
+   "end": 11.852,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "way",
+   "start": 11.852,
+   "end": 12.018,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "around",
+   "start": 12.018,
+   "end": 12.304,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "it.",
+   "start": 12.304,
+   "end": 12.541,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "Fifty",
+   "start": 12.636,
+   "end": 12.922,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "five",
+   "start": 12.922,
+   "end": 13.183,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "kilometres.",
+   "start": 13.183,
+   "end": 13.896,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "In",
+   "start": 14.181,
+   "end": 14.241,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "1959,",
+   "start": 14.241,
+   "end": 15.109,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "Dashrath",
+   "start": 15.18,
+   "end": 15.56,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "Manjhi's",
+   "start": 15.56,
+   "end": 15.941,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "wife,",
+   "start": 15.941,
+   "end": 16.178,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "Falguni,",
+   "start": 16.226,
+   "end": 16.701,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "fell",
+   "start": 16.796,
+   "end": 16.975,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "on",
+   "start": 16.975,
+   "end": 17.07,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "that",
+   "start": 17.07,
+   "end": 17.224,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "mountain",
+   "start": 17.224,
+   "end": 17.533,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "path.",
+   "start": 17.533,
+   "end": 18.08,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "She",
+   "start": 18.175,
+   "end": 18.282,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "was",
+   "start": 18.282,
+   "end": 18.413,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "badly",
+   "start": 18.413,
+   "end": 18.769,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "hurt,",
+   "start": 18.769,
+   "end": 19.031,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "and",
+   "start": 19.067,
+   "end": 19.173,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "she",
+   "start": 19.173,
+   "end": 19.316,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "died.",
+   "start": 19.316,
+   "end": 19.791,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "Dashrath",
+   "start": 20.077,
+   "end": 20.469,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "made",
+   "start": 20.469,
+   "end": 20.588,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "a",
+   "start": 20.588,
+   "end": 20.647,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "promise.",
+   "start": 20.647,
+   "end": 21.17,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "No",
+   "start": 21.265,
+   "end": 21.42,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "one",
+   "start": 21.42,
+   "end": 21.539,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "else",
+   "start": 21.539,
+   "end": 21.705,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "would",
+   "start": 21.705,
+   "end": 21.836,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "suffer",
+   "start": 21.836,
+   "end": 22.109,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "like",
+   "start": 22.109,
+   "end": 22.276,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "this.",
+   "start": 22.276,
+   "end": 22.644,
+   "speaker": "N",
+   "line": 5
+  },
+  {
+   "text": "So",
+   "start": 22.929,
+   "end": 23.048,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "every",
+   "start": 23.048,
+   "end": 23.333,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "day,",
+   "start": 23.333,
+   "end": 23.713,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "he",
+   "start": 23.809,
+   "end": 23.904,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "went",
+   "start": 23.904,
+   "end": 24.059,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "to",
+   "start": 24.059,
+   "end": 24.13,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "the",
+   "start": 24.13,
+   "end": 24.213,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "hill",
+   "start": 24.213,
+   "end": 24.415,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "with",
+   "start": 24.415,
+   "end": 24.51,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "a",
+   "start": 24.51,
+   "end": 24.569,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "hammer",
+   "start": 24.569,
+   "end": 24.926,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "and",
+   "start": 24.926,
+   "end": 25.033,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "a",
+   "start": 25.033,
+   "end": 25.092,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "chisel.",
+   "start": 25.092,
+   "end": 25.639,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "He's",
+   "start": 26.133,
+   "end": 26.3,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "mad.",
+   "start": 26.3,
+   "end": 26.514,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "Totally",
+   "start": 26.561,
+   "end": 26.87,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "mad.",
+   "start": 26.87,
+   "end": 27.393,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "The",
+   "start": 27.888,
+   "end": 27.959,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "village",
+   "start": 27.959,
+   "end": 28.244,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "laughed.",
+   "start": 28.244,
+   "end": 28.648,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "He",
+   "start": 28.708,
+   "end": 28.815,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "kept",
+   "start": 28.815,
+   "end": 28.97,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "hitting",
+   "start": 28.97,
+   "end": 29.16,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "the",
+   "start": 29.16,
+   "end": 29.242,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "rock.",
+   "start": 29.242,
+   "end": 29.623,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "Day",
+   "start": 29.694,
+   "end": 29.873,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "after",
+   "start": 29.873,
+   "end": 30.111,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "day.",
+   "start": 30.111,
+   "end": 30.407,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "Year",
+   "start": 30.491,
+   "end": 30.716,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "after",
+   "start": 30.716,
+   "end": 30.978,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "year.",
+   "start": 30.978,
+   "end": 31.406,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "No",
+   "start": 31.691,
+   "end": 31.822,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "money.",
+   "start": 31.822,
+   "end": 32.071,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "No",
+   "start": 32.142,
+   "end": 32.274,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "machines.",
+   "start": 32.274,
+   "end": 32.689,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "No",
+   "start": 32.737,
+   "end": 32.903,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "help.",
+   "start": 32.903,
+   "end": 33.26,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "Just",
+   "start": 33.355,
+   "end": 33.545,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "one",
+   "start": 33.545,
+   "end": 33.676,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "man",
+   "start": 33.676,
+   "end": 33.866,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "and",
+   "start": 33.866,
+   "end": 33.961,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "a",
+   "start": 33.961,
+   "end": 34.02,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "hammer.",
+   "start": 34.02,
+   "end": 34.496,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "Twenty",
+   "start": 34.781,
+   "end": 35.043,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "two",
+   "start": 35.043,
+   "end": 35.221,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "years",
+   "start": 35.221,
+   "end": 35.423,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "later,",
+   "start": 35.423,
+   "end": 35.827,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "in",
+   "start": 35.922,
+   "end": 36.006,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "1982,",
+   "start": 36.006,
+   "end": 36.754,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "he",
+   "start": 36.802,
+   "end": 36.885,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "was",
+   "start": 36.885,
+   "end": 37.015,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "done.",
+   "start": 37.015,
+   "end": 37.467,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "A",
+   "start": 37.752,
+   "end": 37.8,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "path",
+   "start": 37.8,
+   "end": 38.061,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "one",
+   "start": 38.061,
+   "end": 38.228,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "hundred",
+   "start": 38.228,
+   "end": 38.561,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "and",
+   "start": 38.561,
+   "end": 38.679,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "ten",
+   "start": 38.679,
+   "end": 38.858,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "metres",
+   "start": 38.858,
+   "end": 39.107,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "long,",
+   "start": 39.107,
+   "end": 39.511,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "and",
+   "start": 39.583,
+   "end": 39.702,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "nine",
+   "start": 39.702,
+   "end": 39.88,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "metres",
+   "start": 39.88,
+   "end": 40.177,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "wide,",
+   "start": 40.177,
+   "end": 40.629,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "cut",
+   "start": 40.724,
+   "end": 40.914,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "straight",
+   "start": 40.914,
+   "end": 41.175,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "through",
+   "start": 41.175,
+   "end": 41.283,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 41.283,
+   "end": 41.365,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "hill.",
+   "start": 41.365,
+   "end": 41.793,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Fifty",
+   "start": 42.079,
+   "end": 42.34,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "five",
+   "start": 42.34,
+   "end": 42.578,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "kilometres",
+   "start": 42.578,
+   "end": 43.101,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "became",
+   "start": 43.101,
+   "end": 43.41,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "fifteen.",
+   "start": 43.41,
+   "end": 44.004,
+   "speaker": "N",
+   "line": 12
+  },
+  {
+   "text": "Today,",
+   "start": 44.289,
+   "end": 44.598,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "people",
+   "start": 44.646,
+   "end": 44.931,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "call",
+   "start": 44.931,
+   "end": 45.134,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "him",
+   "start": 45.134,
+   "end": 45.276,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "the",
+   "start": 45.276,
+   "end": 45.359,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "Mountain",
+   "start": 45.359,
+   "end": 45.657,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "Man.",
+   "start": 45.657,
+   "end": 46.143,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "India",
+   "start": 46.238,
+   "end": 46.619,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "even",
+   "start": 46.619,
+   "end": 46.904,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "printed",
+   "start": 46.904,
+   "end": 47.225,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "a",
+   "start": 47.225,
+   "end": 47.284,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "stamp",
+   "start": 47.284,
+   "end": 47.606,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "with",
+   "start": 47.606,
+   "end": 47.701,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "his",
+   "start": 47.701,
+   "end": 47.855,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "face.",
+   "start": 47.855,
+   "end": 48.425,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "And",
+   "start": 48.485,
+   "end": 48.604,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "in",
+   "start": 48.604,
+   "end": 48.687,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "2015,",
+   "start": 48.687,
+   "end": 49.471,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "Bollywood",
+   "start": 49.566,
+   "end": 49.935,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "made",
+   "start": 49.935,
+   "end": 50.078,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "a",
+   "start": 50.078,
+   "end": 50.149,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "whole",
+   "start": 50.149,
+   "end": 50.374,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "movie",
+   "start": 50.374,
+   "end": 50.625,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "about",
+   "start": 50.625,
+   "end": 50.838,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "him.",
+   "start": 50.838,
+   "end": 51.23,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "Okay,",
+   "start": 51.725,
+   "end": 51.939,
+   "speaker": "M",
+   "line": 14
+  },
+  {
+   "text": "okay.",
+   "start": 51.975,
+   "end": 52.248,
+   "speaker": "M",
+   "line": 14
+  },
+  {
+   "text": "Can",
+   "start": 52.284,
+   "end": 52.403,
+   "speaker": "M",
+   "line": 14
+  },
+  {
+   "text": "you",
+   "start": 52.403,
+   "end": 52.485,
+   "speaker": "M",
+   "line": 14
+  },
+  {
+   "text": "fix",
+   "start": 52.485,
+   "end": 52.664,
+   "speaker": "M",
+   "line": 14
+  },
+  {
+   "text": "my",
+   "start": 52.664,
+   "end": 52.794,
+   "speaker": "M",
+   "line": 14
+  },
+  {
+   "text": "road",
+   "start": 52.794,
+   "end": 52.997,
+   "speaker": "M",
+   "line": 14
+  },
+  {
+   "text": "next?",
+   "start": 52.997,
+   "end": 53.531,
+   "speaker": "M",
+   "line": 14
+  },
+  {
+   "text": "He",
+   "start": 54.026,
+   "end": 54.109,
+   "speaker": "N",
+   "line": 15
+  },
+  {
+   "text": "would",
+   "start": 54.109,
+   "end": 54.216,
+   "speaker": "N",
+   "line": 15
+  },
+  {
+   "text": "have.",
+   "start": 54.216,
+   "end": 54.525,
+   "speaker": "N",
+   "line": 15
+  },
+  {
+   "text": "With",
+   "start": 54.561,
+   "end": 54.68,
+   "speaker": "N",
+   "line": 15
+  },
+  {
+   "text": "a",
+   "start": 54.68,
+   "end": 54.739,
+   "speaker": "N",
+   "line": 15
+  },
+  {
+   "text": "hammer.",
+   "start": 54.739,
+   "end": 55.238,
+   "speaker": "N",
+   "line": 15
+  }
+ ]
+}

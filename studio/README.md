@@ -97,16 +97,17 @@ M: A rocket? On a cycle? Next you'll launch it from a church!
 
 ### Vocabulary
 
-- **Worlds:** `coast`, `village`, `city`, `station`, `rooftop`, `interior`, `space`.
+- **Worlds:** `coast`, `village`, `city`, `station` (stand actors on the platform: `"y": 0.6`, z ≈ 1.4), `rooftop`, `interior`, `space`, `forest`, `river` (sandbar), `hills`.
 - **Lights:** `noon`, `golden`, `dusk`, `night`, `interior`, `space`.
 - **Faces:** neutral, smile, grin, angry, shocked, sad, smug, focused, laugh, shout, worried.
 - **Poses:** idle, point, raise, cheer, carry, salute, hips, think, shrug, arms_crossed, hold, write.
-- **Items in hand:** nosecone, tiffin, milkcan, papad, chalk, book, pad, cards, rollingpin.
-- **Prop cards (flat):** bicycle, bicycle_rocket, bicycle_tiffins, oxcart, flag_india, cow, buffalo, blackboard (`label` = text), sign.
-- **3D props:** Palm, Tree, Hut, House, Church, Boat, Rock, Rocket (`launchAt`), Launcher, Earth, Moon, Lander, Stars, Table, Radio, Pew, MilkCan, Tiffin, Train (`speed`), Platform, Factory, Computer, Papads, Crate.
+- **Items in hand:** nosecone, tiffin, milkcan, papad, chalk, book, pad, cards, rollingpin, hammer, sapling, dropper, ballot.
+- **Prop cards (flat):** bicycle, bicycle_rocket, bicycle_tiffins, oxcart, flag_india, cow, buffalo, elephant, tiger, lion, snake, evm (voting machine), blackboard (`label` = text), sign (`label`; put it ~1.5 behind the actors so its text clears the captions).
+- **3D props:** Palm, Tree, Hut, House, Church, Boat, Rock, Mountain, Rocket (`launchAt`), Launcher, Earth, Moon, Mars, Orbiter, Lander, Stars, Table, Radio, Pew, MilkCan, Tiffin, Train (`speed`), Platform, Factory, Computer, Papads, Crate. Any prop can pop in on a phrase with `growAt`, e.g. trees growing.
 - **Sprites:** `!` `?` sparkle zzz sweat heart idea.
 - **Actor motion:** `move: { to: [x,z], at: "phrase", frames: 20 }`. To pop in on a phrase, use `showAt: "phrase"`.
 - **Camera:** `ease` is `burst` (fast snap then drift, the house style) or `slow`. You can also set `dutch` (degrees of roll) and `shakeAt: "phrase"`.
+- **Board bar labels:** `"name: value"` becomes two lines and shrinks to fit.
 - **Boards (2D cutaways):** `"board": { "kind": "globe | route | split | grid | bars | title", … }`. For `bars` the cues are `b0` / `b1` / `b2`; for `route` it's `draw`; for `split` it's `right`; for `grid` it's `fill`; for `globe` it's `equator` and `pin`.
 - **fx:** speedlines, flash, vignette, lens.
 - **Automatic SFX:** a whoosh on burst cuts, and a pop or sparkle on sprites and pop-ins. Explicit `sfx` files: pop, whoosh, thud, sparkle, boom, ding, horn, bell, cheer, tick.

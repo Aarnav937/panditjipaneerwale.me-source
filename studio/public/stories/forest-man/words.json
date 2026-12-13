@@ -1,0 +1,1265 @@
+{
+ "duration": 51.861,
+ "words": [
+  {
+   "text": "In",
+   "start": 0.087,
+   "end": 0.163,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "1979,",
+   "start": 0.163,
+   "end": 1.066,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "a",
+   "start": 1.131,
+   "end": 1.218,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "young",
+   "start": 1.218,
+   "end": 1.414,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "man",
+   "start": 1.414,
+   "end": 1.631,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "started",
+   "start": 1.631,
+   "end": 1.892,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "planting",
+   "start": 1.892,
+   "end": 2.24,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "trees",
+   "start": 2.24,
+   "end": 2.534,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "on",
+   "start": 2.534,
+   "end": 2.621,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "an",
+   "start": 2.621,
+   "end": 2.697,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "empty",
+   "start": 2.697,
+   "end": 2.958,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "sandbar.",
+   "start": 2.958,
+   "end": 3.545,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "By",
+   "start": 3.654,
+   "end": 3.795,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "himself.",
+   "start": 3.795,
+   "end": 4.372,
+   "speaker": "N",
+   "line": 0
+  },
+  {
+   "text": "Trees?",
+   "start": 4.824,
+   "end": 5.02,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "On",
+   "start": 5.053,
+   "end": 5.194,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "sand?",
+   "start": 5.194,
+   "end": 5.412,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "Nothing",
+   "start": 5.455,
+   "end": 5.716,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "grows",
+   "start": 5.716,
+   "end": 5.977,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "there!",
+   "start": 5.977,
+   "end": 6.347,
+   "speaker": "M",
+   "line": 1
+  },
+  {
+   "text": "This",
+   "start": 6.799,
+   "end": 6.952,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "is",
+   "start": 6.952,
+   "end": 7.05,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "a",
+   "start": 7.05,
+   "end": 7.115,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "sandbar",
+   "start": 7.115,
+   "end": 7.55,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "in",
+   "start": 7.55,
+   "end": 7.616,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "the",
+   "start": 7.616,
+   "end": 7.691,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "Brahmaputra",
+   "start": 7.691,
+   "end": 8.192,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "river,",
+   "start": 8.192,
+   "end": 8.518,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "in",
+   "start": 8.583,
+   "end": 8.66,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "Assam.",
+   "start": 8.66,
+   "end": 9.17,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "Every",
+   "start": 9.279,
+   "end": 9.551,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "flood",
+   "start": 9.551,
+   "end": 9.769,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "was",
+   "start": 9.769,
+   "end": 9.866,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "eating",
+   "start": 9.866,
+   "end": 10.095,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "the",
+   "start": 10.095,
+   "end": 10.171,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "land.",
+   "start": 10.171,
+   "end": 10.606,
+   "speaker": "N",
+   "line": 2
+  },
+  {
+   "text": "After",
+   "start": 10.867,
+   "end": 11.084,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "one",
+   "start": 11.084,
+   "end": 11.258,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "big",
+   "start": 11.258,
+   "end": 11.454,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "flood,",
+   "start": 11.454,
+   "end": 11.846,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "Jadav",
+   "start": 11.933,
+   "end": 12.194,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "Payeng",
+   "start": 12.194,
+   "end": 12.498,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "found",
+   "start": 12.498,
+   "end": 12.738,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "lots",
+   "start": 12.738,
+   "end": 12.945,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "of",
+   "start": 12.945,
+   "end": 13.02,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "snakes",
+   "start": 13.02,
+   "end": 13.347,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "lying",
+   "start": 13.347,
+   "end": 13.586,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "dead",
+   "start": 13.586,
+   "end": 13.728,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "on",
+   "start": 13.728,
+   "end": 13.815,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "the",
+   "start": 13.815,
+   "end": 13.89,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "sand.",
+   "start": 13.89,
+   "end": 14.412,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "There",
+   "start": 14.499,
+   "end": 14.619,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "were",
+   "start": 14.619,
+   "end": 14.717,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "no",
+   "start": 14.717,
+   "end": 14.869,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "trees",
+   "start": 14.869,
+   "end": 15.152,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "to",
+   "start": 15.152,
+   "end": 15.228,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "give",
+   "start": 15.228,
+   "end": 15.337,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "them",
+   "start": 15.337,
+   "end": 15.478,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "shade.",
+   "start": 15.478,
+   "end": 15.935,
+   "speaker": "N",
+   "line": 3
+  },
+  {
+   "text": "So",
+   "start": 16.196,
+   "end": 16.273,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "he",
+   "start": 16.273,
+   "end": 16.348,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "planted",
+   "start": 16.348,
+   "end": 16.674,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "twenty",
+   "start": 16.674,
+   "end": 16.935,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "bamboo",
+   "start": 16.935,
+   "end": 17.284,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "seedlings.",
+   "start": 17.284,
+   "end": 17.827,
+   "speaker": "N",
+   "line": 4
+  },
+  {
+   "text": "Twenty",
+   "start": 18.28,
+   "end": 18.519,
+   "speaker": "M",
+   "line": 5
+  },
+  {
+   "text": "sticks.",
+   "start": 18.519,
+   "end": 18.802,
+   "speaker": "M",
+   "line": 5
+  },
+  {
+   "text": "Wow.",
+   "start": 18.845,
+   "end": 19.019,
+   "speaker": "M",
+   "line": 5
+  },
+  {
+   "text": "Big",
+   "start": 19.063,
+   "end": 19.237,
+   "speaker": "M",
+   "line": 5
+  },
+  {
+   "text": "forest.",
+   "start": 19.237,
+   "end": 19.737,
+   "speaker": "M",
+   "line": 5
+  },
+  {
+   "text": "He",
+   "start": 20.189,
+   "end": 20.266,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "didn't",
+   "start": 20.266,
+   "end": 20.45,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "stop.",
+   "start": 20.45,
+   "end": 20.907,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "Every",
+   "start": 20.994,
+   "end": 21.223,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "day,",
+   "start": 21.223,
+   "end": 21.364,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "he",
+   "start": 21.397,
+   "end": 21.473,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "carried",
+   "start": 21.473,
+   "end": 21.756,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "water",
+   "start": 21.756,
+   "end": 22.006,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "and",
+   "start": 22.006,
+   "end": 22.104,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "planted",
+   "start": 22.104,
+   "end": 22.43,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "more.",
+   "start": 22.43,
+   "end": 22.669,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "For",
+   "start": 22.734,
+   "end": 22.865,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "years.",
+   "start": 22.865,
+   "end": 23.3,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "Then",
+   "start": 23.365,
+   "end": 23.517,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "decades.",
+   "start": 23.517,
+   "end": 24.083,
+   "speaker": "N",
+   "line": 6
+  },
+  {
+   "text": "Decades?",
+   "start": 24.535,
+   "end": 24.905,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "I",
+   "start": 24.938,
+   "end": 25.014,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "can't",
+   "start": 25.014,
+   "end": 25.199,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "even",
+   "start": 25.199,
+   "end": 25.34,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "keep",
+   "start": 25.34,
+   "end": 25.482,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "a",
+   "start": 25.482,
+   "end": 25.536,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "houseplant",
+   "start": 25.536,
+   "end": 25.917,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "alive.",
+   "start": 25.917,
+   "end": 26.406,
+   "speaker": "M",
+   "line": 7
+  },
+  {
+   "text": "The",
+   "start": 26.858,
+   "end": 26.924,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "government",
+   "start": 26.924,
+   "end": 27.293,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "didn't",
+   "start": 27.293,
+   "end": 27.479,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "even",
+   "start": 27.479,
+   "end": 27.707,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "know",
+   "start": 27.707,
+   "end": 27.881,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "his",
+   "start": 27.881,
+   "end": 28.033,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "forest",
+   "start": 28.033,
+   "end": 28.337,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "existed.",
+   "start": 28.337,
+   "end": 29.034,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "Officials",
+   "start": 29.142,
+   "end": 29.512,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "only",
+   "start": 29.512,
+   "end": 29.773,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "found",
+   "start": 29.773,
+   "end": 30.002,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "it",
+   "start": 30.002,
+   "end": 30.078,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "in",
+   "start": 30.078,
+   "end": 30.208,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "2008,",
+   "start": 30.208,
+   "end": 30.991,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "while",
+   "start": 31.046,
+   "end": 31.165,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "chasing",
+   "start": 31.165,
+   "end": 31.448,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "a",
+   "start": 31.448,
+   "end": 31.513,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "herd",
+   "start": 31.513,
+   "end": 31.742,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "of",
+   "start": 31.742,
+   "end": 31.807,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "over",
+   "start": 31.807,
+   "end": 31.981,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "a",
+   "start": 31.981,
+   "end": 32.035,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "hundred",
+   "start": 32.035,
+   "end": 32.286,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "elephants.",
+   "start": 32.286,
+   "end": 32.862,
+   "speaker": "N",
+   "line": 8
+  },
+  {
+   "text": "Today,",
+   "start": 33.123,
+   "end": 33.449,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "his",
+   "start": 33.514,
+   "end": 33.667,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "forest",
+   "start": 33.667,
+   "end": 33.993,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "covers",
+   "start": 33.993,
+   "end": 34.319,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "about",
+   "start": 34.319,
+   "end": 34.515,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "one",
+   "start": 34.515,
+   "end": 34.657,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "thousand",
+   "start": 34.657,
+   "end": 34.906,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "three",
+   "start": 34.906,
+   "end": 35.102,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "hundred",
+   "start": 35.102,
+   "end": 35.428,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "and",
+   "start": 35.428,
+   "end": 35.537,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "sixty",
+   "start": 35.537,
+   "end": 35.82,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "acres.",
+   "start": 35.82,
+   "end": 36.385,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "That's",
+   "start": 36.472,
+   "end": 36.712,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "bigger",
+   "start": 36.712,
+   "end": 36.962,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "than",
+   "start": 36.962,
+   "end": 37.103,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "Central",
+   "start": 37.103,
+   "end": 37.364,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "Park",
+   "start": 37.364,
+   "end": 37.625,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "in",
+   "start": 37.625,
+   "end": 37.702,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "New",
+   "start": 37.702,
+   "end": 37.799,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "York.",
+   "start": 37.799,
+   "end": 38.213,
+   "speaker": "N",
+   "line": 9
+  },
+  {
+   "text": "And",
+   "start": 38.474,
+   "end": 38.572,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "the",
+   "start": 38.572,
+   "end": 38.669,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "animals",
+   "start": 38.669,
+   "end": 39.039,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "came",
+   "start": 39.039,
+   "end": 39.213,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "back.",
+   "start": 39.213,
+   "end": 39.648,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Bengal",
+   "start": 39.735,
+   "end": 40.083,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "tigers.",
+   "start": 40.083,
+   "end": 40.54,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Rhinos.",
+   "start": 40.638,
+   "end": 41.149,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "Deer.",
+   "start": 41.226,
+   "end": 41.693,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "And",
+   "start": 41.769,
+   "end": 41.878,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "a",
+   "start": 41.878,
+   "end": 41.932,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "herd",
+   "start": 41.932,
+   "end": 42.139,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "of",
+   "start": 42.139,
+   "end": 42.204,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "around",
+   "start": 42.204,
+   "end": 42.4,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "a",
+   "start": 42.4,
+   "end": 42.454,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "hundred",
+   "start": 42.454,
+   "end": 42.693,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "elephants",
+   "start": 42.693,
+   "end": 43.041,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "visits",
+   "start": 43.041,
+   "end": 43.346,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "every",
+   "start": 43.346,
+   "end": 43.607,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "year.",
+   "start": 43.607,
+   "end": 43.998,
+   "speaker": "N",
+   "line": 10
+  },
+  {
+   "text": "People",
+   "start": 44.259,
+   "end": 44.52,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "call",
+   "start": 44.52,
+   "end": 44.706,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "him",
+   "start": 44.706,
+   "end": 44.836,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 44.836,
+   "end": 44.923,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Forest",
+   "start": 44.923,
+   "end": 45.228,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Man",
+   "start": 45.228,
+   "end": 45.402,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "of",
+   "start": 45.402,
+   "end": 45.477,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "India.",
+   "start": 45.477,
+   "end": 45.999,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "In",
+   "start": 46.108,
+   "end": 46.195,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "2015,",
+   "start": 46.195,
+   "end": 46.913,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "he",
+   "start": 46.978,
+   "end": 47.087,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "received",
+   "start": 47.087,
+   "end": 47.403,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 47.403,
+   "end": 47.479,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Padma",
+   "start": 47.479,
+   "end": 47.783,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Shri.",
+   "start": 47.783,
+   "end": 48.218,
+   "speaker": "N",
+   "line": 11
+  },
+  {
+   "text": "Okay.",
+   "start": 48.671,
+   "end": 48.91,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "Maybe",
+   "start": 48.943,
+   "end": 49.171,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "sand",
+   "start": 49.171,
+   "end": 49.378,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "can",
+   "start": 49.378,
+   "end": 49.465,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "grow",
+   "start": 49.465,
+   "end": 49.628,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "trees.",
+   "start": 49.628,
+   "end": 50.171,
+   "speaker": "M",
+   "line": 12
+  },
+  {
+   "text": "Not",
+   "start": 50.624,
+   "end": 50.776,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "sand.",
+   "start": 50.776,
+   "end": 51.059,
+   "speaker": "N",
+   "line": 13
+  },
+  {
+   "text": "Him.",
+   "start": 51.102,
+   "end": 51.516,
+   "speaker": "N",
+   "line": 13
+  }
+ ]
+}

@@ -1,0 +1,1357 @@
+{
+ "slug": "forest-man",
+ "title": "One man planted a forest bigger than Central Park",
+ "music": "cheerful",
+ "voices": {
+  "N": {
+   "engine": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.3
+  },
+  "M": {
+   "engine": "kokoro",
+   "voice": "am_fenrir",
+   "speed": 1.25
+  }
+ },
+ "cast": {
+  "jadav": {
+   "hat": "gamcha",
+   "mustache": true,
+   "outfit": "kurta",
+   "top": "#c5e1a5",
+   "bottom": "#ffffff"
+  },
+  "mocker": {
+   "hair": "short",
+   "glasses": true,
+   "outfit": "shirt",
+   "top": "#ffcc80",
+   "bottom": "#5d4037"
+  },
+  "officer": {
+   "hair": "side",
+   "glasses": true,
+   "mustache": true,
+   "outfit": "shirt",
+   "top": "#8d7b4a",
+   "bottom": "#6d5f3a"
+  },
+  "officer2": {
+   "hat": "cap",
+   "outfit": "shirt",
+   "top": "#8d7b4a",
+   "bottom": "#6d5f3a"
+  }
+ },
+ "shots": [
+  {
+   "at": "In 1979,",
+   "world": "river",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.4,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0.3,
+      1.0,
+      4.4
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "sapling"
+    }
+   ],
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "at": "By himself.",
+   "world": "river",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "sapling",
+     "cues": [
+      {
+       "at": "himself.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Trees?",
+   "world": "river",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "Trees?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Nothing grows there!",
+   "world": "river",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    },
+    {
+     "id": "jadav",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "focused",
+     "pose": "arms_crossed",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "This is a sandbar",
+   "world": "river",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      -2,
+      6,
+      12
+     ],
+     "target": [
+      0,
+      0,
+      -3
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      4.5,
+      10
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ]
+  },
+  {
+   "at": "Every flood",
+   "world": "river",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "worried",
+     "pose": "think",
+     "cues": [
+      {
+       "at": "eating",
+       "sprite": "sweat"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    "vignette"
+   ]
+  },
+  {
+   "at": "After one big flood,",
+   "world": "river",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      4.6
+     ],
+     "target": [
+      0,
+      0.5,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      4.0
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      -0.6
+     ],
+     "face": "worried",
+     "pose": "idle",
+     "cues": [
+      {
+       "at": "snakes",
+       "face": "shocked",
+       "sprite": "!"
+      }
+     ]
+    },
+    {
+     "id": "snake-0.7",
+     "card": "snake",
+     "pos": [
+      -0.7,
+      0.6
+     ],
+     "scale": 1.0
+    },
+    {
+     "id": "snake0.7",
+     "card": "snake",
+     "pos": [
+      0.7,
+      0.9
+     ],
+     "scale": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "There were no trees",
+   "world": "river",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "sad",
+     "pose": "idle",
+     "cues": [
+      {
+       "at": "shade.",
+       "sprite": "sweat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "So he planted",
+   "world": "river",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.2,
+      5.6
+     ],
+     "target": [
+      0,
+      0.7,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.2,
+      4.8
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0.3
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "sapling"
+    }
+   ],
+   "props": [
+    {
+     "kind": "tree",
+     "pos": [
+      -1.6,
+      0,
+      -1.2
+     ],
+     "scale": 0.45,
+     "seed": "s0",
+     "growAt": "twenty"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      -0.6,
+      0,
+      -2.0
+     ],
+     "scale": 0.45,
+     "seed": "s1",
+     "growAt": "bamboo"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      0.9,
+      0,
+      -1.6
+     ],
+     "scale": 0.45,
+     "seed": "s2",
+     "growAt": "bamboo"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      1.8,
+      0,
+      -0.8
+     ],
+     "scale": 0.45,
+     "seed": "s3",
+     "growAt": "seedlings."
+    }
+   ]
+  },
+  {
+   "at": "Twenty sticks.",
+   "world": "river",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smug",
+     "pose": "arms_crossed"
+    }
+   ]
+  },
+  {
+   "at": "Wow.",
+   "world": "river",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    },
+    {
+     "id": "jadav",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "smug",
+     "pose": "hips",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "He didn't stop.",
+   "world": "river",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "sapling"
+    }
+   ]
+  },
+  {
+   "at": "Every day, he carried water",
+   "world": "river",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      2.0,
+      7.0
+     ],
+     "target": [
+      0,
+      0.8,
+      -1.5
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.8,
+      6.2
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0.5
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "sapling"
+    }
+   ],
+   "props": [
+    {
+     "kind": "tree",
+     "pos": [
+      -2.2,
+      0,
+      -1.5
+     ],
+     "scale": 0.7,
+     "seed": "t0",
+     "growAt": "carried"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      -1.0,
+      0,
+      -2.6
+     ],
+     "scale": 0.7,
+     "seed": "t1",
+     "growAt": "water"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      0.8,
+      0,
+      -2.2
+     ],
+     "scale": 0.7,
+     "seed": "t2",
+     "growAt": "planted"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      2.2,
+      0,
+      -1.2
+     ],
+     "scale": 0.7,
+     "seed": "t3",
+     "growAt": "more."
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      -3.2,
+      0,
+      -3.0
+     ],
+     "scale": 0.7,
+     "seed": "t4",
+     "growAt": "more."
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      3.0,
+      0,
+      -2.8
+     ],
+     "scale": 0.7,
+     "seed": "t5",
+     "growAt": "more."
+    }
+   ]
+  },
+  {
+   "at": "For years.",
+   "world": "river",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      2.6,
+      9.0
+     ],
+     "target": [
+      0,
+      1.0,
+      -2
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0.8
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "tree",
+     "pos": [
+      -2.2,
+      0,
+      -1.5
+     ],
+     "scale": 1.0,
+     "seed": "y0"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      -1.0,
+      0,
+      -2.6
+     ],
+     "scale": 1.0,
+     "seed": "y1"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      0.8,
+      0,
+      -2.2
+     ],
+     "scale": 1.0,
+     "seed": "y2"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      2.2,
+      0,
+      -1.2
+     ],
+     "scale": 1.0,
+     "seed": "y3"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      -3.2,
+      0,
+      -3.0
+     ],
+     "scale": 1.0,
+     "seed": "y4"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      3.0,
+      0,
+      -2.8
+     ],
+     "scale": 1.0,
+     "seed": "y5"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      -4.5,
+      0,
+      -1
+     ],
+     "scale": 1.0,
+     "seed": "y6"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      4.6,
+      0,
+      -1.4
+     ],
+     "scale": 1.0,
+     "seed": "y7"
+    },
+    {
+     "kind": "tree",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "scale": 1.0,
+     "seed": "y8"
+    }
+   ]
+  },
+  {
+   "at": "Then decades.",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      -3,
+      6,
+      14
+     ],
+     "target": [
+      0,
+      1,
+      -5
+     ]
+    },
+    "to": {
+     "pos": [
+      1,
+      4.5,
+      11
+     ]
+    },
+    "ease": "slow"
+   },
+   "sparkles": [
+    0,
+    3,
+    -4
+   ]
+  },
+  {
+   "at": "Decades? I can't",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "alive.",
+       "face": "sad",
+       "sprite": "sweat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "The government",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      4.0
+     ],
+     "target": [
+      0,
+      0.9,
+      -1
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "officer",
+     "pos": [
+      -0.45,
+      -1
+     ],
+     "face": "shocked",
+     "pose": "idle",
+     "cues": [
+      {
+       "at": "existed.",
+       "sprite": "?"
+      }
+     ]
+    },
+    {
+     "id": "officer2",
+     "pos": [
+      0.5,
+      -1
+     ],
+     "face": "worried",
+     "pose": "think",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "Officials only found it",
+   "world": "forest",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.4,
+      9.0
+     ],
+     "target": [
+      0,
+      1.1,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.4,
+      8.0
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "elephant-1.2",
+     "card": "elephant",
+     "pos": [
+      -1.2,
+      -1.8
+     ],
+     "scale": 1.0
+    },
+    {
+     "id": "officer",
+     "pos": [
+      0.9,
+      0.6
+     ],
+     "face": "shocked",
+     "pose": "idle",
+     "flip": true,
+     "cues": [
+      {
+       "at": "elephants.",
+       "sprite": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Today, his forest covers",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "bars",
+    "values": [
+     1360,
+     843
+    ],
+    "labels": [
+     "his forest: 1,360",
+     "Central Park: 843"
+    ],
+    "title": "acres",
+    "colors": [
+     "#43a047",
+     "#90a4ae"
+    ],
+    "cues": {
+     "b0": "thousand",
+     "b1": "Central"
+    }
+   }
+  },
+  {
+   "at": "And the animals came back.",
+   "world": "forest",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.2,
+      7.0
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.2,
+      6.2
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      -0.8,
+      0.4
+     ],
+     "face": "grin",
+     "pose": "point",
+     "cues": [
+      {
+       "at": "tigers.",
+       "sprite": "!"
+      }
+     ]
+    },
+    {
+     "id": "tiger0.7",
+     "card": "tiger",
+     "pos": [
+      0.7,
+      -0.2
+     ],
+     "scale": 1.0,
+     "flip": true,
+     "showAt": "tigers."
+    }
+   ]
+  },
+  {
+   "at": "And a herd",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.5,
+      9.5
+     ],
+     "target": [
+      0,
+      1.2,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.5,
+      8.5
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "elephant-1.3",
+     "card": "elephant",
+     "pos": [
+      -1.3,
+      -1.6
+     ],
+     "scale": 1.0
+    },
+    {
+     "id": "elephant1.4",
+     "card": "elephant",
+     "pos": [
+      1.4,
+      -2.2
+     ],
+     "scale": 0.85,
+     "flip": true
+    },
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0.8
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "elephants",
+     "file": "horn.wav",
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "at": "People call him",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.3
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.6999999999999997
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smile",
+     "pose": "salute",
+     "cues": [
+      {
+       "at": "India.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "at": "India.",
+     "file": "sparkle.wav"
+    }
+   ]
+  },
+  {
+   "at": "In 2015,",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "grin",
+     "pose": "raise",
+     "cues": [
+      {
+       "at": "Shri.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Padma",
+     "file": "ding.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "Okay.",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "smile",
+     "pose": "shrug"
+    },
+    {
+     "id": "jadav",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "smug",
+     "pose": "hips",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "Not sand.",
+   "world": "forest",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "jadav",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smug",
+     "pose": "hold",
+     "item": "sapling",
+     "cues": [
+      {
+       "at": "Him.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -37,6 +37,7 @@ const prop = z.object({
   scale: z.number().optional(),
   color: z.string().optional(),
   launchAt: z.string().optional(),
+  growAt: z.string().optional(),
   speed: z.number().optional(),
   seed: z.string().optional(),
 });

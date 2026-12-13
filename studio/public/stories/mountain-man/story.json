@@ -1,0 +1,1431 @@
+{
+ "slug": "mountain-man",
+ "title": "He cut through a mountain with a hammer",
+ "music": "wonder",
+ "voices": {
+  "N": {
+   "engine": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.3
+  },
+  "M": {
+   "engine": "kokoro",
+   "voice": "am_puck",
+   "speed": 1.25
+  }
+ },
+ "cast": {
+  "manjhi": {
+   "hat": "gamcha",
+   "mustache": true,
+   "outfit": "lungi",
+   "top": "#f5f5f5",
+   "bottom": "#e0e0e0",
+   "accent": "#795548"
+  },
+  "falguni": {
+   "hair": "bun",
+   "bindi": true,
+   "outfit": "saree",
+   "top": "#ff8a65",
+   "bottom": "#7b1fa2",
+   "accent": "#ffd54f"
+  },
+  "mocker": {
+   "hat": "topi",
+   "mustache": true,
+   "outfit": "kurta",
+   "top": "#fff59d",
+   "bottom": "#ffffff"
+  },
+  "v2": {
+   "hair": "bald_tufts",
+   "outfit": "lungi",
+   "top": "#90caf9",
+   "bottom": "#1565c0",
+   "accent": "#0d47a1"
+  },
+  "v3": {
+   "hair": "bun",
+   "outfit": "saree",
+   "top": "#a5d6a7",
+   "bottom": "#00838f",
+   "accent": "#ffffff"
+  }
+ },
+ "shots": [
+  {
+   "at": "In 1960,",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.6,
+      0.9,
+      4.6
+     ],
+     "target": [
+      0,
+      1.1,
+      -2
+     ]
+    },
+    "to": {
+     "pos": [
+      0.5,
+      0.9,
+      3.9
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "hammer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      0,
+      0,
+      -3.2
+     ],
+     "scale": 1.7,
+     "seed": "m1"
+    }
+   ],
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "at": "Alone.",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "hammer",
+     "cues": [
+      {
+       "at": "Alone.",
+       "sprite": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "A mountain?",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "mountain?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Brother, go home!",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    },
+    {
+     "id": "manjhi",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "focused",
+     "pose": "arms_crossed",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "This is Gehlaur,",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      -1,
+      2.6,
+      10
+     ],
+     "target": [
+      0,
+      1.0,
+      -4
+     ]
+    },
+    "to": {
+     "pos": [
+      0.5,
+      2.2,
+      8.5
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "v2",
+     "pos": [
+      -0.6,
+      0.6
+     ],
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "id": "v3",
+     "pos": [
+      0.6,
+      0.4
+     ],
+     "face": "neutral",
+     "pose": "idle",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "A rocky hill",
+   "world": "hills",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.2,
+      8.5
+     ],
+     "target": [
+      0,
+      1.6,
+      -3
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.3,
+      7.2
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "v2",
+     "pos": [
+      -0.7,
+      0.5
+     ],
+     "face": "worried",
+     "pose": "think"
+    },
+    {
+     "id": "v3",
+     "pos": [
+      0.7,
+      0.4
+     ],
+     "face": "sad",
+     "pose": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      0,
+      0,
+      -3.5
+     ],
+     "scale": 2.6,
+     "seed": "m2"
+    }
+   ]
+  },
+  {
+   "at": "The road went",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "route",
+    "points": [
+     [
+      200,
+      1050
+     ],
+     [
+      130,
+      560
+     ],
+     [
+      540,
+      300
+     ],
+     [
+      950,
+      560
+     ],
+     [
+      880,
+      1050
+     ]
+    ],
+    "labels": [
+     "village",
+     "",
+     "",
+     "",
+     "town"
+    ],
+    "colors": [
+     "#e53935",
+     "#fdd835",
+     "#ffffff",
+     "#ffffff",
+     "#ffffff",
+     "#43a047"
+    ],
+    "cues": {
+     "draw": "around"
+    },
+    "bg": "#f3dfb4"
+   }
+  },
+  {
+   "at": "In 1959,",
+   "world": "hills",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.4
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.8000000000000003
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "falguni",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "worried",
+     "pose": "hold",
+     "cues": [
+      {
+       "at": "fell",
+       "face": "shocked",
+       "sprite": "!"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      -2.2,
+      0,
+      -2.5
+     ],
+     "scale": 1.4,
+     "seed": "m3"
+    }
+   ],
+   "fx": [
+    "vignette"
+   ]
+  },
+  {
+   "at": "She was badly hurt,",
+   "world": "hills",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "worried",
+     "pose": "idle",
+     "cues": [
+      {
+       "at": "died.",
+       "face": "sad",
+       "sprite": "sweat"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    "vignette"
+   ]
+  },
+  {
+   "at": "Dashrath made a promise.",
+   "world": "hills",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "angry",
+     "pose": "raise",
+     "cues": [
+      {
+       "at": "promise.",
+       "sprite": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "No one else",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "hammer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "scale": 1.8,
+     "seed": "m4"
+    }
+   ]
+  },
+  {
+   "at": "So every day,",
+   "world": "hills",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      -1.2,
+      1.0,
+      3.2
+     ],
+     "target": [
+      0.2,
+      1.0,
+      -0.8
+     ]
+    },
+    "to": {
+     "pos": [
+      -1.0,
+      1.0,
+      2.7
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "hammer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      1.6,
+      0,
+      -1.6
+     ],
+     "scale": 1.5,
+     "seed": "m5"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hammer",
+     "file": "thud.wav",
+     "volume": 0.6
+    },
+    {
+     "at": "chisel.",
+     "file": "thud.wav",
+     "volume": 0.6
+    }
+   ]
+  },
+  {
+   "at": "He's mad.",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "at": "Totally mad.",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.4
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.5,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    },
+    {
+     "id": "v2",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "laugh",
+     "pose": "hips",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "The village laughed.",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      7.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      6.4
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "v2",
+     "pos": [
+      -0.9,
+      0
+     ],
+     "face": "laugh",
+     "pose": "point"
+    },
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      -0.3
+     ],
+     "face": "laugh",
+     "pose": "hips"
+    },
+    {
+     "id": "v3",
+     "pos": [
+      0.9,
+      0
+     ],
+     "face": "smug",
+     "pose": "arms_crossed",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "He kept hitting",
+   "world": "hills",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      -1.0,
+      1.2,
+      3.0
+     ],
+     "target": [
+      0.2,
+      1.0,
+      -0.8
+     ]
+    },
+    "dutch": 4
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "hammer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      1.6,
+      0,
+      -1.6
+     ],
+     "scale": 1.5,
+     "seed": "m5"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rock.",
+     "file": "thud.wav",
+     "volume": 0.6
+    },
+    {
+     "at": "Day",
+     "file": "thud.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "Year after year.",
+   "world": "hills",
+   "light": "night",
+   "cam": {
+    "from": {
+     "pos": [
+      1.0,
+      1.2,
+      3.0
+     ],
+     "target": [
+      -0.2,
+      1.0,
+      -0.8
+     ]
+    },
+    "dutch": -4
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "worried",
+     "pose": "hold",
+     "item": "hammer",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      -1.6,
+      0,
+      -1.6
+     ],
+     "scale": 1.5,
+     "seed": "m6"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Year",
+     "file": "thud.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "No money.",
+   "world": "hills",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.4
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "focused",
+     "pose": "hold",
+     "item": "hammer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      1.8,
+      0,
+      -2.2
+     ],
+     "scale": 1.5,
+     "seed": "m7"
+    }
+   ],
+   "fx": [
+    "vignette"
+   ]
+  },
+  {
+   "at": "Just one man",
+   "world": "hills",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "angry",
+     "pose": "hold",
+     "item": "hammer",
+     "cues": [
+      {
+       "at": "hammer.",
+       "sprite": "!"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hammer.",
+     "file": "thud.wav",
+     "volume": 0.6
+    }
+   ]
+  },
+  {
+   "at": "Twenty two years later,",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.1,
+      4.6
+     ],
+     "target": [
+      0,
+      1.0,
+      -2
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.1,
+      3.9
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      -1.4
+     ],
+     "face": "grin",
+     "pose": "cheer",
+     "cues": [
+      {
+       "at": "done.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      -2.9,
+      0,
+      -2.2
+     ],
+     "scale": 1.9,
+     "seed": "gl"
+    },
+    {
+     "kind": "mountain",
+     "pos": [
+      2.9,
+      0,
+      -2.4
+     ],
+     "scale": 1.9,
+     "seed": "gr"
+    }
+   ],
+   "sparkles": [
+    0,
+    1.8,
+    -1.4
+   ],
+   "sfx": [
+    {
+     "at": "done.",
+     "file": "cheer.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "A path",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "split",
+    "labels": [
+     "110 metres",
+     "long",
+     "9 metres",
+     "wide"
+    ],
+    "colors": [
+     "#e53935",
+     "#1e88e5"
+    ],
+    "cues": {
+     "right": "nine"
+    }
+   }
+  },
+  {
+   "at": "Fifty five kilometres became",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "bars",
+    "values": [
+     55,
+     15
+    ],
+    "labels": [
+     "before: 55 km",
+     "after: 15 km"
+    ],
+    "title": "trip to the town",
+    "colors": [
+     "#e53935",
+     "#43a047"
+    ],
+    "cues": {
+     "b0": "Fifty",
+     "b1": "fifteen."
+    }
+   }
+  },
+  {
+   "at": "Today, people call him",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      3.0000000000000004
+     ],
+     "target": [
+      0,
+      0.9,
+      -1.4
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      2.4000000000000004
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      -1.4
+     ],
+     "face": "smile",
+     "pose": "salute",
+     "cues": [
+      {
+       "at": "Man.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "mountain",
+     "pos": [
+      -2.9,
+      0,
+      -2.2
+     ],
+     "scale": 1.9,
+     "seed": "gl"
+    },
+    {
+     "kind": "mountain",
+     "pos": [
+      2.9,
+      0,
+      -2.4
+     ],
+     "scale": 1.9,
+     "seed": "gr"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Man.",
+     "file": "sparkle.wav"
+    }
+   ]
+  },
+  {
+   "at": "India even printed",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "grin",
+     "pose": "idle",
+     "cues": [
+      {
+       "at": "stamp",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "at": "stamp",
+     "file": "ding.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "And in 2015,",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "sign0.6",
+     "card": "sign",
+     "pos": [
+      0.6,
+      -1.4
+     ],
+     "scale": 0.85,
+     "label": "NOW\nSHOWING",
+     "showAt": "movie"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "movie",
+     "file": "ding.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "Okay, okay.",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "smile",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "next?",
+       "sprite": "?"
+      }
+     ]
+    },
+    {
+     "id": "manjhi",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "smug",
+     "pose": "hips",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "He would have.",
+   "world": "hills",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "manjhi",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smug",
+     "pose": "hold",
+     "item": "hammer"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hammer.",
+     "file": "thud.wav",
+     "volume": 0.6
+    }
+   ]
+  }
+ ]
+}

@@ -180,7 +180,7 @@ export const Scene: React.FC<{shot: Shot; story: Story; words: Word[]}> = ({shot
       <Lighting name={light} />
       <World name={shot.world ?? 'coast'} frame={frame} />
       {(shot.props ?? []).map((p, i) => (
-        <Prop key={i} {...p} frame={frame} launchFrame={p.launchAt ? cueFrame(words, p.launchAt, 0, FPS) : undefined} />
+        <Prop key={i} {...p} frame={frame} launchFrame={p.launchAt ? cueFrame(words, p.launchAt, 0, FPS) : undefined} growFrame={p.growAt ? cueFrame(words, p.growAt, shot.startWord, FPS) : undefined} />
       ))}
       {(shot.actors ?? []).map((a, i) => (
         <Actor key={i} a={a} story={story} shot={shot} words={words} frame={frame} camPos={cam.pos} tint={tint} />

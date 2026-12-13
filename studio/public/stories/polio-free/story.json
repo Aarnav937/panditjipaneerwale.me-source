@@ -1,0 +1,1275 @@
+{
+ "slug": "polio-free",
+ "title": "How India beat polio, two drops at a time",
+ "music": "tense",
+ "voices": {
+  "N": {
+   "engine": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.3
+  },
+  "M": {
+   "engine": "kokoro",
+   "voice": "am_fenrir",
+   "speed": 1.25
+  }
+ },
+ "cast": {
+  "vac1": {
+   "hair": "bun",
+   "bindi": true,
+   "outfit": "saree",
+   "top": "#ffffff",
+   "bottom": "#1e88e5",
+   "accent": "#fdd835"
+  },
+  "vac2": {
+   "hat": "cap",
+   "outfit": "shirt",
+   "top": "#fff59d",
+   "bottom": "#37474f"
+  },
+  "vac3": {
+   "hair": "long",
+   "outfit": "kurta",
+   "top": "#f48fb1",
+   "bottom": "#ffffff"
+  },
+  "mother": {
+   "hair": "bun",
+   "bindi": true,
+   "outfit": "saree",
+   "top": "#ffab91",
+   "bottom": "#2e7d32",
+   "accent": "#ffeb3b"
+  },
+  "kid": {
+   "hair": "short",
+   "outfit": "shirt",
+   "top": "#ffcc80",
+   "bottom": "#1565c0"
+  },
+  "girl": {
+   "hair": "long",
+   "outfit": "kurta",
+   "top": "#ce93d8",
+   "bottom": "#ffffff"
+  },
+  "doctor": {
+   "hair": "side",
+   "glasses": true,
+   "outfit": "shirt",
+   "top": "#ffffff",
+   "bottom": "#455a64",
+   "tie": "#00897b"
+  },
+  "mocker": {
+   "hair": "swept",
+   "mustache": true,
+   "outfit": "shirt",
+   "top": "#bcaaa4",
+   "bottom": "#3e2723"
+  }
+ },
+ "shots": [
+  {
+   "at": "In 2009,",
+   "world": "city",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.4
+     ],
+     "target": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      4.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "mother",
+     "pos": [
+      -0.4,
+      0
+     ],
+     "face": "worried",
+     "pose": "idle"
+    },
+    {
+     "id": "kid",
+     "pos": [
+      0.4,
+      0.2
+     ],
+     "face": "sad",
+     "pose": "idle",
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "fx": [
+    "speedlines",
+    "vignette"
+   ]
+  },
+  {
+   "at": "more polio cases",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      1.5
+     ],
+     "target": [
+      0,
+      1.25,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      1.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "doctor",
+     "pos": [
+      0,
+      -1
+     ],
+     "face": "worried",
+     "pose": "think",
+     "cues": [
+      {
+       "at": "Earth.",
+       "sprite": "sweat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Polio?",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "India?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "It'll never go away!",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "shout",
+     "pose": "point"
+    },
+    {
+     "id": "doctor",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "sad",
+     "pose": "idle",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "Experts called India",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      3.2
+     ],
+     "target": [
+      0,
+      0.9,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      2.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "doctor",
+     "pos": [
+      0,
+      -1
+     ],
+     "face": "focused",
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "at": "Too many people.",
+   "world": "city",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      -3,
+      5,
+      14
+     ],
+     "target": [
+      0,
+      0.5,
+      -6
+     ]
+    },
+    "to": {
+     "pos": [
+      1,
+      3.6,
+      11.5
+     ]
+    },
+    "ease": "slow"
+   }
+  },
+  {
+   "at": "That year,",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "grid",
+    "values": [
+     60,
+     10
+    ],
+    "title": "741 children paralysed",
+    "colors": [
+     "#e53935",
+     "#ef5350",
+     "#c62828"
+    ],
+    "cues": {
+     "fill": "seven"
+    }
+   }
+  },
+  {
+   "at": "The fix was simple.",
+   "world": "village",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "vac1",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "item": "dropper",
+     "cues": [
+      {
+       "at": "simple.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Two drops of vaccine,",
+   "world": "village",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      4.6
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "vac1",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "dropper"
+    },
+    {
+     "id": "kid",
+     "pos": [
+      0.3,
+      0.2
+     ],
+     "face": "grin",
+     "pose": "idle",
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "mother",
+     "pos": [
+      0.9,
+      -0.2
+     ],
+     "face": "smile",
+     "pose": "idle",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": "mouth.",
+     "file": "pop.wav",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "at": "The hard part",
+   "world": "village",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "vac2",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "worried",
+     "pose": "think",
+     "cues": [
+      {
+       "at": "finding",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "So India built an army.",
+   "world": "village",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.2,
+      8.0
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.2,
+      7.2
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "vac2",
+     "pos": [
+      -1.8,
+      0.3
+     ],
+     "face": "grin",
+     "pose": "salute"
+    },
+    {
+     "id": "vac1",
+     "pos": [
+      -0.9,
+      -0.3
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "item": "dropper"
+    },
+    {
+     "id": "vac3",
+     "pos": [
+      0,
+      0.4
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "vac1",
+     "pos": [
+      0.9,
+      -0.3
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "dropper"
+    },
+    {
+     "id": "vac2",
+     "pos": [
+      1.8,
+      0.3
+     ],
+     "face": "grin",
+     "pose": "salute",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": "army.",
+     "file": "cheer.wav",
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "at": "About two point three million",
+   "world": "village",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      4.3
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.6999999999999997
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "vac3",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "grin",
+     "pose": "raise",
+     "cues": [
+      {
+       "at": "million",
+       "sprite": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "They went door to door.",
+   "world": "village",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      1.0,
+      1.1,
+      5.0
+     ],
+     "target": [
+      -0.8,
+      0.9,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0.8,
+      1.1,
+      4.4
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "vac2",
+     "pos": [
+      1.2,
+      0.4
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "dropper",
+     "move": {
+      "to": [
+       -0.2,
+       -0.4
+      ],
+      "at": "door",
+      "frames": 30
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "hut",
+     "pos": [
+      -1.8,
+      0,
+      -1.6
+     ],
+     "rot": 25
+    }
+   ]
+  },
+  {
+   "at": "They waited at train stations,",
+   "world": "station",
+   "light": "noon",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.9,
+      6.2
+     ],
+     "target": [
+      0,
+      1.5,
+      1.2
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.9,
+      5.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "vac1",
+     "pos": [
+      -0.45,
+      1.3
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "dropper",
+     "y": 0.6
+    },
+    {
+     "id": "girl",
+     "pos": [
+      0.4,
+      1.5
+     ],
+     "face": "smile",
+     "pose": "idle",
+     "scale": 0.62,
+     "flip": true,
+     "y": 0.6
+    }
+   ],
+   "props": [
+    {
+     "kind": "train",
+     "pos": [
+      -3,
+      0,
+      0
+     ],
+     "speed": 0.02
+    }
+   ]
+  },
+  {
+   "at": "even on boats.",
+   "world": "coast",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.4,
+      4.2
+     ],
+     "target": [
+      0,
+      0.8,
+      -1.5
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.3,
+      3.6
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "vac2",
+     "pos": [
+      -0.3,
+      -0.2
+     ],
+     "face": "grin",
+     "pose": "hold",
+     "item": "dropper",
+     "cues": [
+      {
+       "at": "boats.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "boat",
+     "pos": [
+      0.9,
+      0,
+      -1.5
+     ],
+     "rot": -20
+    }
+   ]
+  },
+  {
+   "at": "Every child who got",
+   "world": "village",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      4.6
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "vac3",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "focused",
+     "pose": "point"
+    },
+    {
+     "id": "kid",
+     "pos": [
+      0.35,
+      0.2
+     ],
+     "face": "grin",
+     "pose": "raise",
+     "scale": 0.62,
+     "flip": true,
+     "cues": [
+      {
+       "at": "ink,",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "When families were scared,",
+   "world": "village",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mother",
+     "pos": [
+      -0.45,
+      0
+     ],
+     "face": "worried",
+     "pose": "arms_crossed"
+    },
+    {
+     "id": "vac1",
+     "pos": [
+      0.5,
+      0
+     ],
+     "face": "smile",
+     "pose": "hold",
+     "item": "dropper",
+     "flip": true,
+     "cues": [
+      {
+       "at": "again.",
+       "sprite": "heart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "In just five days,",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "split",
+    "labels": [
+     "2.3 million",
+     "vaccinators",
+     "172 million",
+     "children in 5 days"
+    ],
+    "colors": [
+     "#1e88e5",
+     "#43a047"
+    ],
+    "cues": {
+     "right": "seventy"
+    }
+   }
+  },
+  {
+   "at": "Even Amitabh Bachchan",
+   "world": "village",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.0,
+      5.4
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "sign-0.42",
+     "card": "sign",
+     "pos": [
+      -0.42,
+      -0.4
+     ],
+     "scale": 0.72,
+     "label": "TWO DROPS\nEVERY TIME"
+    },
+    {
+     "id": "mother",
+     "pos": [
+      0.4,
+      0
+     ],
+     "face": "smile",
+     "pose": "point"
+    },
+    {
+     "id": "kid",
+     "pos": [
+      0.95,
+      0.2
+     ],
+     "face": "grin",
+     "pose": "cheer",
+     "scale": 0.62,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "at": "Then, on January",
+   "world": "city",
+   "light": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0.95,
+      3.8
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      3.1999999999999997
+     ]
+    },
+    "ease": "slow"
+   },
+   "actors": [
+    {
+     "id": "girl",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "sad",
+     "pose": "idle",
+     "scale": 0.62
+    }
+   ],
+   "fx": [
+    "vignette"
+   ]
+  },
+  {
+   "at": "She was the last one.",
+   "world": "interior",
+   "light": "interior",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      1.5
+     ],
+     "target": [
+      0,
+      1.25,
+      -1
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      1.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "doctor",
+     "pos": [
+      0,
+      -1
+     ],
+     "face": "shocked",
+     "pose": "idle",
+     "cues": [
+      {
+       "at": "last",
+       "sprite": "!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Three years",
+   "type": "board",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "board": {
+    "kind": "bars",
+    "values": [
+     741,
+     42,
+     1,
+     0
+    ],
+    "labels": [
+     "2009",
+     "2010",
+     "2011",
+     "2012"
+    ],
+    "title": "polio cases in India",
+    "colors": [
+     "#c62828",
+     "#ef6c00",
+     "#fdd835",
+     "#43a047"
+    ],
+    "cues": {
+     "b0": "Three",
+     "b1": "years",
+     "b2": "no",
+     "b3": "cases."
+    }
+   }
+  },
+  {
+   "at": "And in 2014,",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      1.1,
+      7.2
+     ],
+     "target": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "vac1",
+     "pos": [
+      -1.2,
+      0
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "mother",
+     "pos": [
+      -0.4,
+      -0.3
+     ],
+     "face": "grin",
+     "pose": "cheer"
+    },
+    {
+     "id": "kid",
+     "pos": [
+      0.3,
+      0.3
+     ],
+     "face": "laugh",
+     "pose": "cheer",
+     "scale": 0.62
+    },
+    {
+     "id": "flag_india1.1",
+     "card": "flag_india",
+     "pos": [
+      1.1,
+      -0.2
+     ],
+     "scale": 1.0
+    }
+   ],
+   "sparkles": [
+    0,
+    1.6,
+    -0.5
+   ],
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "at": "free.",
+     "file": "cheer.wav",
+     "volume": 0.6
+    }
+   ]
+  },
+  {
+   "at": "Wait.",
+   "world": "city",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "mocker",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "shocked",
+     "pose": "shrug",
+     "cues": [
+      {
+       "at": "zero?",
+       "sprite": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Zero.",
+   "world": "village",
+   "light": "golden",
+   "cam": {
+    "from": {
+     "pos": [
+      0.1,
+      1.32,
+      2.5
+     ],
+     "target": [
+      0,
+      1.25,
+      0.0
+     ]
+    },
+    "to": {
+     "pos": [
+      0.05,
+      1.32,
+      2.0
+     ]
+    }
+   },
+   "actors": [
+    {
+     "id": "vac1",
+     "pos": [
+      0,
+      0
+     ],
+     "face": "smug",
+     "pose": "hold",
+     "item": "dropper",
+     "cues": [
+      {
+       "at": "time.",
+       "sprite": "sparkle"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

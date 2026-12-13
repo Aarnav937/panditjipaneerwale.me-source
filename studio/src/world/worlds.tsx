@@ -118,6 +118,42 @@ export const World: React.FC<{name: string; frame: number}> = ({name, frame}) =>
       </group>
     );
   }
+  if (name === 'forest') {
+    const trees: [number, number][] = [];
+    for (let i = 0; i < 46; i++) {
+      const x = rnd('fx' + i, -16, 16), z = rnd('fz' + i, -18, 4);
+      if (Math.abs(x) < 3.2 && z > -4.5) continue; // keep a clearing for the actors
+      trees.push([x, z]);
+    }
+    return (
+      <group>
+        <Ground color="#7fa34f" seed="forest" />
+        {trees.map(([x, z], i) => <Prop key={i} kind="tree" pos={[x, 0, z]} scale={rnd('fs' + i, 1.1, 1.8)} color={rnd('fc' + i) > 0.5 ? '#3f7f33' : '#4f9d3a'} frame={frame} seed={'ft' + i} />)}
+        {[[2.8, 1.6], [-2.9, 2.0]].map(([x, z], i) => <Prop key={'r' + i} kind="rock" pos={[x, 0, z]} frame={frame} seed={'fr' + i} />)}
+      </group>
+    );
+  }
+  if (name === 'river') {
+    return (
+      <group>
+        <Ground color="#e3cf9e" seed="river" seaEdge={-6} />
+        <Sea frame={frame} />
+        {[[2.6, 1.8], [-3.2, 1.2], [5, -2.5]].map(([x, z], i) => <Prop key={i} kind="rock" pos={[x, 0, z]} color="#bfae8a" frame={frame} seed={'rr' + i} />)}
+      </group>
+    );
+  }
+  if (name === 'hills') {
+    const m: [number, number, number][] = [[-7, -9, 3.2], [6, -10, 3.6], [0, -16, 4.5], [-13, -6, 3], [13, -7, 3.2], [-4, -20, 5], [9, -19, 4.6]];
+    return (
+      <group>
+        <Ground color="#c9a46a" seed="hills" />
+        {m.map(([x, z, sc], i) => <Prop key={i} kind="mountain" pos={[x, 0, z]} scale={sc} frame={frame} seed={'hm' + i} />)}
+        {[[-5, -3], [5.5, -3.5], [-9, 1], [9, 0]].map(([x, z], i) => <Prop key={'t' + i} kind="tree" pos={[x, 0, z]} frame={frame} seed={'ht' + i} />)}
+        <Prop kind="hut" pos={[-6.5, 0, -0.5]} rot={20} frame={frame} />
+        {[[2.6, 2], [-2.6, 2.2]].map(([x, z], i) => <Prop key={'r' + i} kind="rock" pos={[x, 0, z]} frame={frame} seed={'hr' + i} />)}
+      </group>
+    );
+  }
   if (name === 'village') {
     const trees: [number, number][] = [[-5, -4], [5.5, -5], [-8, -8], [8, -9], [-11, -2], [11, -3], [0, -12], [-4, -13], [6, -14], [-14, -9], [14, -8]];
     return (
