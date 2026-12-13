@@ -4,8 +4,13 @@ import {Short} from './Short';
 import type {ShortProps} from './Short';
 import {storySchema} from './types';
 import type {WordsFile} from './types';
+import {Ad} from './ad/Ad';
+import type {AdProps} from './ad/Ad';
+import {adSchema} from './ad/types';
+import type {AdWords} from './ad/types';
 
 export const RemotionRoot: React.FC = () => (
+  <>
   <Composition
     id="Short"
     component={Short}
@@ -24,4 +29,21 @@ export const RemotionRoot: React.FC = () => (
       };
     }}
   />
+
+  <Composition
+    id="Ad"
+    component={Ad}
+    width={1080}
+    height={1920}
+    fps={30}
+    durationInFrames={900}
+    defaultProps={{slug: 'pandit-demo', ad: null, words: null, captions: true, audio: true} as AdProps}
+    calculateMetadata={async ({props}) => {
+      const p = props as AdProps;
+      const ad = adSchema.parse(await (await fetch(staticFile(`ads/${p.slug}/ad.json`))).json());
+      const words = (await (await fetch(staticFile(`ads/${p.slug}/words.json`))).json()) as AdWords;
+      return {durationInFrames: Math.ceil(words.duration * 30), props: {...p, ad, words}};
+    }}
+  />
+  </>
 );

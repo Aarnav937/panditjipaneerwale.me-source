@@ -9,8 +9,17 @@ import {resolveShots} from '../src/engine/cues.js';
 const slug = slugFrom(process.argv[2]);
 const only = process.argv[3] ? process.argv[3].split(',').map(Number) : null;
 const {serveUrl, composition, inputProps} = await prepare(slug);
-const {story, words} = composition.props;
-const shots = resolveShots(story, words.words, composition.fps, composition.durationInFrames);
+const {story, words, ad} = composition.props;
+const fps = composition.fps;
+// Ad composition: shots start on their script line; Short: resolve cue phrases
+const shots = ad
+  ? ad.shots.map((s, i) => {
+      const startFrame = i === 0 ? 0 : Math.round(words.lines[s.line].start * fps);
+      const next = ad.shots[i + 1];
+      const endFrame = next ? Math.round(words.lines[next.line].start * fps) : composition.durationInFrames;
+      return {index: i, startFrame, endFrame, at: `${s.kind} line ${s.line}`};
+    })
+  : resolveShots(story, words.words, fps, composition.durationInFrames);
 const dir = path.join(root, 'stills', slug);
 fs.mkdirSync(dir, {recursive: true});
 for (const s of shots) {

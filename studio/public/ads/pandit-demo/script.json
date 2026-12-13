@@ -1,0 +1,13 @@
+{
+  "voice": {"engine": "chatterbox-hi", "ref": "voices/pandit_ref_male.wav", "seed": 7, "exaggeration": 0.55, "cfg": 0.5, "tempo": 1.0},
+  "lines": [
+    {"hi": "पंडित जी पनीर वाले।", "cap": "Pandit Ji Paneer Wale."},
+    {"hi": "हर सुबह, ताज़ा पनीर।", "cap": "Har subah, taaza paneer."},
+    {"hi": "नरम, मुलायम, और एकदम फ्रेश।", "cap": "Naram, mulayam, aur ekdum fresh."},
+    {"hi": "पालक पनीर हो, या पनीर टिक्का,", "cap": "Palak paneer ho, ya paneer tikka,"},
+    {"hi": "स्वाद बिल्कुल घर जैसा।", "cap": "Swaad bilkul ghar jaisa."},
+    {"hi": "बस व्हाट्सऐप पर ऑर्डर कीजिए,", "cap": "Bas WhatsApp par order kijiye,"},
+    {"hi": "अबू धाबी में फ्री डिलीवरी।", "cap": "Abu Dhabi mein free delivery."},
+    {"hi": "पंडित जी पनीर वाले। ताज़गी का भरोसा।", "cap": "Pandit Ji Paneer Wale. Taazgi ka bharosa."}
+  ]
+}

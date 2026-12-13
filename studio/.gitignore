@@ -11,3 +11,8 @@ public/stories/*/.tts-cache/
 public/music/*.wav
 public/sfx/*.wav
 public/stories/*/vo.wav
+
+# ad pipeline (generated)
+public/ads/*/vo.wav
+public/ads/*/.lines/
+public/music/masala.wav

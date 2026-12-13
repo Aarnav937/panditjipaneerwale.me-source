@@ -1,0 +1,25 @@
+{
+  "music": "music/masala.wav",
+  "musicGain": 0.3,
+  "shots": [
+    {"line": 0, "kind": "depth", "img": "pjp/hd/shop-front.jpg", "depth": "pjp/shop-front.depth.png", "fit": "contain", "bg": "pjp/shop-front-blur.jpg", "top": 0.4,
+     "from": {"c": [0.5, 0.45], "z": 1.12, "o": [0.012, 0.004]}, "to": {"c": [0.5, 0.42], "z": 1.28, "o": [-0.012, 0]}, "focus": 0.6, "tag": "Abu Dhabi, UAE"},
+    {"line": 1, "kind": "product", "label": "Fresh Paneer", "items": [{"src": "pjp/cut/paneer.png", "w": 900, "x": 540, "y": 1150, "tilt": 7}]},
+    {"line": 2, "kind": "depth", "img": "pjp/hd/offers-banner.jpg", "depth": "pjp/offers-banner.depth.png",
+     "from": {"c": [0.09, 0.55], "z": 1.0, "o": [0.02, 0.0]}, "to": {"c": [0.1, 0.55], "z": 1.15, "o": [-0.02, 0.0]}, "focus": 0.7, "dof": 0.5},
+    {"line": 3, "kind": "depth", "img": "pjp/hd/hero-kitchen.jpg", "depth": "pjp/hero-kitchen.depth.png",
+     "from": {"c": [0.66, 0.5], "z": 1.0, "o": [0.02, 0.005]}, "to": {"c": [0.62, 0.52], "z": 1.1, "o": [-0.015, 0]}, "focus": 0.55, "steam": [[740, 760, 1.0]]},
+    {"line": 4, "kind": "depth", "img": "pjp/hd/hero-kitchen.jpg", "depth": "pjp/hero-kitchen.depth.png",
+     "from": {"c": [0.32, 0.72], "z": 1.25, "o": [0.02, 0.01]}, "to": {"c": [0.34, 0.7], "z": 1.45, "o": [-0.01, 0]}, "focus": 0.8, "dof": 0.45},
+    {"line": 5, "kind": "chat", "bg": "pjp/store-interior-blur.jpg", "title": "Pandit Ji Paneer Wale",
+     "messages": [{"me": true, "text": "Namaste! 1 kg paneer aur 2 bottle doodh bhej dijiye", "at": 10}, {"me": false, "text": "Ji zaroor! Order mil gaya. Dhanyavaad", "at": 40}]},
+    {"line": 6, "kind": "product", "label": "Paneer · Doodh · Dahi · Makhan", "items": [
+      {"src": "pjp/cut/milk.png", "w": 250, "x": 230, "y": 1130, "tilt": 4},
+      {"src": "pjp/cut/curd.png", "w": 330, "x": 840, "y": 1110, "delay": 6, "tilt": 4},
+      {"src": "pjp/cut/butter.png", "w": 280, "x": 700, "y": 1200, "delay": 10, "tilt": 5},
+      {"src": "pjp/cut/paneer.png", "w": 480, "x": 400, "y": 1215, "delay": 3, "tilt": 5}]},
+    {"line": 7, "kind": "end", "captions": false, "name": ["Pandit Ji", "Paneer Wale"], "tagline": "Taazgi ka bharosa", "phone": "+971 52 467 6306", "site": "panditjipaneerwale.me",
+     "arabic": ["بانديت جي بانير والي", "اطلب عبر واتساب · توصيل مجاني في أبوظبي"],
+     "items": [{"src": "pjp/cut/paneer.png", "w": 560, "x": 540, "y": 1720, "delay": 26, "tilt": 5}]}
+  ]
+}
