@@ -1,0 +1,287 @@
+{
+ "duration": 20.216,
+ "lines": [
+  {
+   "start": 0.25,
+   "end": 1.851,
+   "match": 0.74
+  },
+  {
+   "start": 2.191,
+   "end": 3.818,
+   "match": 0.95
+  },
+  {
+   "start": 4.158,
+   "end": 7.642,
+   "match": 0.94
+  },
+  {
+   "start": 7.982,
+   "end": 9.85,
+   "match": 1.0
+  },
+  {
+   "start": 10.01,
+   "end": 11.368,
+   "match": 0.82
+  },
+  {
+   "start": 11.708,
+   "end": 13.906,
+   "match": 0.84
+  },
+  {
+   "start": 14.066,
+   "end": 16.752,
+   "match": 0.78
+  },
+  {
+   "start": 17.092,
+   "end": 19.816,
+   "match": 0.85
+  }
+ ],
+ "words": [
+  {
+   "text": "Pandit",
+   "start": 0.26,
+   "end": 0.57,
+   "line": 0
+  },
+  {
+   "text": "Ji",
+   "start": 0.82,
+   "end": 0.978,
+   "line": 0
+  },
+  {
+   "text": "Paneer",
+   "start": 0.978,
+   "end": 1.506,
+   "line": 0
+  },
+  {
+   "text": "Wale.",
+   "start": 1.506,
+   "end": 1.851,
+   "line": 0
+  },
+  {
+   "text": "Har",
+   "start": 2.191,
+   "end": 2.391,
+   "line": 1
+  },
+  {
+   "text": "subah,",
+   "start": 2.386,
+   "end": 2.761,
+   "line": 1
+  },
+  {
+   "text": "taaza",
+   "start": 2.761,
+   "end": 3.448,
+   "line": 1
+  },
+  {
+   "text": "paneer.",
+   "start": 3.448,
+   "end": 3.818,
+   "line": 1
+  },
+  {
+   "text": "Naram,",
+   "start": 4.174,
+   "end": 4.791,
+   "line": 2
+  },
+  {
+   "text": "mulayam,",
+   "start": 4.81,
+   "end": 5.555,
+   "line": 2
+  },
+  {
+   "text": "aur",
+   "start": 5.613,
+   "end": 5.723,
+   "line": 2
+  },
+  {
+   "text": "ekdum",
+   "start": 5.705,
+   "end": 6.101,
+   "line": 2
+  },
+  {
+   "text": "fresh.",
+   "start": 6.101,
+   "end": 6.664,
+   "line": 2
+  },
+  {
+   "text": "Palak",
+   "start": 7.982,
+   "end": 8.299,
+   "line": 3
+  },
+  {
+   "text": "paneer",
+   "start": 8.299,
+   "end": 8.752,
+   "line": 3
+  },
+  {
+   "text": "ho,",
+   "start": 8.752,
+   "end": 9.042,
+   "line": 3
+  },
+  {
+   "text": "ya",
+   "start": 9.042,
+   "end": 9.209,
+   "line": 3
+  },
+  {
+   "text": "paneer",
+   "start": 9.209,
+   "end": 9.505,
+   "line": 3
+  },
+  {
+   "text": "tikka,",
+   "start": 9.495,
+   "end": 9.85,
+   "line": 3
+  },
+  {
+   "text": "Swaad",
+   "start": 10.013,
+   "end": 10.472,
+   "line": 4
+  },
+  {
+   "text": "bilkul",
+   "start": 10.472,
+   "end": 10.875,
+   "line": 4
+  },
+  {
+   "text": "ghar",
+   "start": 10.875,
+   "end": 11.015,
+   "line": 4
+  },
+  {
+   "text": "jaisa.",
+   "start": 11.015,
+   "end": 11.368,
+   "line": 4
+  },
+  {
+   "text": "Bas",
+   "start": 11.743,
+   "end": 12.143,
+   "line": 5
+  },
+  {
+   "text": "WhatsApp",
+   "start": 12.143,
+   "end": 12.858,
+   "line": 5
+  },
+  {
+   "text": "par",
+   "start": 12.858,
+   "end": 13.188,
+   "line": 5
+  },
+  {
+   "text": "order",
+   "start": 13.188,
+   "end": 13.442,
+   "line": 5
+  },
+  {
+   "text": "kijiye,",
+   "start": 13.442,
+   "end": 13.906,
+   "line": 5
+  },
+  {
+   "text": "Abu",
+   "start": 14.066,
+   "end": 14.296,
+   "line": 6
+  },
+  {
+   "text": "Dhabi",
+   "start": 14.186,
+   "end": 14.996,
+   "line": 6
+  },
+  {
+   "text": "mein",
+   "start": 14.886,
+   "end": 15.166,
+   "line": 6
+  },
+  {
+   "text": "free",
+   "start": 15.166,
+   "end": 15.403,
+   "line": 6
+  },
+  {
+   "text": "delivery.",
+   "start": 15.403,
+   "end": 16.058,
+   "line": 6
+  },
+  {
+   "text": "Pandit",
+   "start": 17.092,
+   "end": 17.394,
+   "line": 7
+  },
+  {
+   "text": "Ji",
+   "start": 17.642,
+   "end": 17.909,
+   "line": 7
+  },
+  {
+   "text": "Paneer",
+   "start": 17.909,
+   "end": 18.377,
+   "line": 7
+  },
+  {
+   "text": "Wale.",
+   "start": 18.377,
+   "end": 18.719,
+   "line": 7
+  },
+  {
+   "text": "Taazgi",
+   "start": 18.719,
+   "end": 19.232,
+   "line": 7
+  },
+  {
+   "text": "ka",
+   "start": 19.232,
+   "end": 19.382,
+   "line": 7
+  },
+  {
+   "text": "bharosa.",
+   "start": 19.382,
+   "end": 19.816,
+   "line": 7
+  }
+ ]
+}

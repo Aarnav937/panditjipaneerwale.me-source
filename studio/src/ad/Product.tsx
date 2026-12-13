@@ -21,10 +21,10 @@ export const Studio: React.FC<{dur: number}> = ({dur}) => {
       <div style={{position: 'absolute', left: -300, right: -300, top: 1040, height: 1400, perspective: 900, perspectiveOrigin: '50% 0%'}}>
         <Img
           src={staticFile('pjp/plate-marble.webp')}
-          style={{width: '100%', height: '100%', objectFit: 'cover', transform: 'rotateX(62deg)', transformOrigin: '50% 0%', filter: 'brightness(0.92) sepia(0.25)'}}
+          style={{width: '100%', height: '100%', objectFit: 'cover', transform: 'rotateX(62deg)', transformOrigin: '50% 0%', filter: 'brightness(0.8) sepia(0.4) saturate(1.15)'}}
         />
       </div>
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(30,6,4,0) 52%, rgba(30,6,4,0.15) 56%, rgba(30,6,4,0) 60%, rgba(20,4,2,0.55) 100%)'}} />
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(30,6,4,0) 53%, rgba(40,10,4,0.45) 54.5%, rgba(40,10,4,0.1) 62%, rgba(30,6,3,0.25) 80%, rgba(20,4,2,0.7) 100%)'}} />
     </AbsoluteFill>
   );
 };

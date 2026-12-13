@@ -97,7 +97,7 @@ export function chunk(words: AdWords['words']): Chunk[] {
     cur.push(w);
     const len = cur.map((x) => x.text).join(' ').length;
     const n = words[i + 1];
-    if (/[.,!?;:]$/.test(w.text) || cur.length >= 3 || len >= 13 || (n && n.text.length + len > 16)) flush();
+    if (/[.,!?;:]$/.test(w.text) || cur.length >= 3 || (cur.length >= 2 && len >= 9) || (n && n.text.length + len > 15)) flush();
   }
   flush();
   return out;
