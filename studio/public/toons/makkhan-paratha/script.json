@@ -1,0 +1,65 @@
+{
+ "voices": {
+  "narrator": {
+   "ref": "voices/pandit_ref_male.wav",
+   "seed": 7,
+   "exaggeration": 0.55,
+   "cfg": 0.5
+  },
+  "mom": {
+   "ref": "voices/pandit_ref_female.wav",
+   "seed": 21,
+   "exaggeration": 0.6,
+   "cfg": 0.5
+  },
+  "kid": {
+   "ref": "voices/pandit_ref_female.wav",
+   "seed": 33,
+   "exaggeration": 0.8,
+   "cfg": 0.5,
+   "pitch": 1.22
+  }
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "hi": "संडे की सुबह, और गरम गरम आलू पराठा!",
+   "cap": "Sunday ki subah, aur garam garam aloo paratha!"
+  },
+  {
+   "who": "kid",
+   "hi": "मम्मी, ऊपर से मक्खन!",
+   "cap": "Mummy, upar se makkhan!"
+  },
+  {
+   "who": "narrator",
+   "hi": "और मक्खन आए, पंडित जी के यहाँ से।",
+   "cap": "Aur makkhan aaye, Pandit Ji ke yahan se."
+  },
+  {
+   "who": "narrator",
+   "hi": "ऑर्गेनिक व्हाइट बटर, सफ़ेद मक्खन, देसी स्वाद।",
+   "cap": "Organic white butter, safed makkhan, desi swaad."
+  },
+  {
+   "who": "narrator",
+   "hi": "पराठा हो, टोस्ट हो, या दाल का तड़का।",
+   "cap": "Paratha ho, toast ho, ya daal ka tadka."
+  },
+  {
+   "who": "narrator",
+   "hi": "एक व्हाट्सऐप, और मक्खन सीधा घर तक।",
+   "cap": "Ek WhatsApp, aur makkhan seedha ghar tak."
+  },
+  {
+   "who": "kid",
+   "hi": "वाह! और चाहिए!",
+   "cap": "Waah! Aur chahiye!"
+  },
+  {
+   "who": "narrator",
+   "hi": "पंडित जी पनीर वाले। ताज़गी का भरोसा।",
+   "cap": "Pandit Ji Paneer Wale. Taazgi ka bharosa."
+  }
+ ]
+}

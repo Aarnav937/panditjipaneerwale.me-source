@@ -1,0 +1,65 @@
+{
+ "voices": {
+  "narrator": {
+   "ref": "voices/pandit_ref_male.wav",
+   "seed": 7,
+   "exaggeration": 0.55,
+   "cfg": 0.5
+  },
+  "mom": {
+   "ref": "voices/pandit_ref_female.wav",
+   "seed": 21,
+   "exaggeration": 0.6,
+   "cfg": 0.5
+  },
+  "kid": {
+   "ref": "voices/pandit_ref_female.wav",
+   "seed": 33,
+   "exaggeration": 0.8,
+   "cfg": 0.5,
+   "pitch": 1.22
+  }
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "hi": "त्योहार आ रहा है, और घर में मिठाई की तैयारी!",
+   "cap": "Tyohaar aa raha hai, aur ghar mein mithai ki tayyari!"
+  },
+  {
+   "who": "mom",
+   "hi": "गुलाब जामुन, बर्फी, पेड़ा... सब के लिए खोया चाहिए।",
+   "cap": "Gulab jamun, barfi, peda... sab ke liye khoya chahiye."
+  },
+  {
+   "who": "narrator",
+   "hi": "तो चलिए, पंडित जी के पास।",
+   "cap": "Toh chaliye, Pandit Ji ke paas."
+  },
+  {
+   "who": "narrator",
+   "hi": "ताज़ा खोया मावा, आधा किलो या एक किलो।",
+   "cap": "Taaza khoya mava, aadha kilo ya ek kilo."
+  },
+  {
+   "who": "narrator",
+   "hi": "मिठाई बनाने के लिए, बिल्कुल ताज़ा।",
+   "cap": "Mithai banane ke liye, bilkul taaza."
+  },
+  {
+   "who": "narrator",
+   "hi": "कढ़ाई में खोया, और घर भर में ख़ुशबू।",
+   "cap": "Kadhai mein khoya, aur ghar bhar mein khushboo."
+  },
+  {
+   "who": "kid",
+   "hi": "मम्मी, एक और गुलाब जामुन!",
+   "cap": "Mummy, ek aur gulab jamun!"
+  },
+  {
+   "who": "narrator",
+   "hi": "पंडित जी पनीर वाले। ताज़गी का भरोसा।",
+   "cap": "Pandit Ji Paneer Wale. Taazgi ka bharosa."
+  }
+ ]
+}

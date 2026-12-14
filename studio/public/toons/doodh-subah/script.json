@@ -1,0 +1,70 @@
+{
+ "voices": {
+  "narrator": {
+   "ref": "voices/pandit_ref_male.wav",
+   "seed": 7,
+   "exaggeration": 0.55,
+   "cfg": 0.5
+  },
+  "mom": {
+   "ref": "voices/pandit_ref_female.wav",
+   "seed": 21,
+   "exaggeration": 0.6,
+   "cfg": 0.5
+  },
+  "kid": {
+   "ref": "voices/pandit_ref_female.wav",
+   "seed": 33,
+   "exaggeration": 0.8,
+   "cfg": 0.5,
+   "pitch": 1.22
+  }
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "hi": "सुबह की पहली चाय, और बच्चों का दूध,",
+   "cap": "Subah ki pehli chai, aur bachchon ka doodh,"
+  },
+  {
+   "who": "narrator",
+   "hi": "दोनों के लिए चाहिए अच्छा, ताज़ा दूध।",
+   "cap": "dono ke liye chahiye achha, taaza doodh."
+  },
+  {
+   "who": "mom",
+   "hi": "पंडित जी, एक बोतल ऑर्गेनिक दूध भेज दीजिए!",
+   "cap": "Pandit Ji, ek bottle organic doodh bhej dijiye!"
+  },
+  {
+   "who": "narrator",
+   "hi": "पंडित जी पनीर वाले पर, ऑर्गेनिक फ्रेश मिल्क।",
+   "cap": "Pandit Ji Paneer Wale par, Organic Fresh Milk."
+  },
+  {
+   "who": "narrator",
+   "hi": "डेढ़ लीटर की बोतल, मलाईदार और ताज़ा।",
+   "cap": "Dedh litre ki bottle, malaidaar aur taaza."
+  },
+  {
+   "who": "kid",
+   "hi": "मम्मी, एक ग्लास और!",
+   "cap": "Mummy, ek glass aur!"
+  },
+  {
+   "who": "narrator",
+   "hi": "चाय हो, कॉफ़ी हो, या खीर,",
+   "cap": "Chai ho, coffee ho, ya kheer,"
+  },
+  {
+   "who": "narrator",
+   "hi": "हर दिन का साथी, सीधा घर तक।",
+   "cap": "har din ka saathi, seedha ghar tak."
+  },
+  {
+   "who": "narrator",
+   "hi": "पंडित जी पनीर वाले। ताज़गी का भरोसा।",
+   "cap": "Pandit Ji Paneer Wale. Taazgi ka bharosa."
+  }
+ ]
+}
