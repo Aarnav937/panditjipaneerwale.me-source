@@ -56,7 +56,7 @@ export const FILMS: Record<string, FilmDef> = {
       {from: L(3), Comp: ShopShow, o: MILK},
       {from: L(4), Comp: Hero, o: {src: MILK.src, w: 260, h: 667, labels: ['Organic Fresh Milk', 'Al Dayaa · 1.5 L']}},
       {from: L(5) - 4, Comp: TableKid, o: {item: 'glass'}},
-      {from: L(6), Comp: Montage, o: {src: MILK.src, w: 120, h: 308, items: [{k: 'chai', label: 'Chai'}, {k: 'coffee', label: 'Coffee'}, {k: 'kheer', label: 'Kheer'}]}},
+      {from: L(6), Comp: Montage, o: {src: MILK.src, w: 170, h: 436, items: [{k: 'chai', label: 'Chai'}, {k: 'coffee', label: 'Coffee'}, {k: 'kheer', label: 'Kheer'}]}},
       {from: L(7), Comp: Ride},
     ],
     sfx: (L, w, endAt) => [
@@ -98,7 +98,7 @@ export const FILMS: Record<string, FilmDef> = {
       {from: L(1) - 4, Comp: TableKid, o: {item: 'paratha', plain: true}, steam: () => [[560, 1180, 0.6]]},
       {from: L(2), Comp: ShopShow, o: BUTTER},
       {from: L(3), Comp: Hero, o: {src: BUTTER.src, w: 560, h: 460, labels: ['Organic White Butter', 'Al Dayaa · 250 g']}},
-      {from: L(4), Comp: Montage, o: {src: BUTTER.src, w: 260, h: 214, items: [{k: 'paratha', label: 'Paratha'}, {k: 'toast', label: 'Toast'}, {k: 'dal', label: 'Tadka'}]}},
+      {from: L(4), Comp: Montage, o: {src: BUTTER.src, w: 400, h: 328, items: [{k: 'paratha', label: 'Paratha'}, {k: 'toast', label: 'Toast'}, {k: 'dal', label: 'Tadka'}]}},
       {from: L(5), Comp: Message, o: {kw: /whatsapp|व्हाट्स/, text: 'Pandit Ji, 1 white butter bhej dijiye 🙏'}},
       {from: L(6) - 4, Comp: TableKid, o: {item: 'paratha'}, steam: () => [[560, 1180, 0.6]]},
     ],

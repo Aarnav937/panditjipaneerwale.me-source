@@ -458,19 +458,19 @@ export const Think: SceneFn = ({f, dur, w, g, t, o}) => {
         <Character look={PRIYA} pose={priya} />
       </g>
       <KitchenCounter cam={cam} y={1190} t={t} />
-      <g transform={`translate(720 470) scale(${cloud})`} opacity={cloud}>
+      <g transform={`translate(720 250) scale(${cloud})`} opacity={cloud}>
         {[[-200, 20, 120], [-60, -40, 150], [110, -20, 140], [230, 40, 110], [40, 90, 150], [-150, 110, 110]].map(([x, y, r], i) => (
           <circle key={i} cx={x} cy={y} r={r} fill="#fff" opacity={0.95} />
         ))}
-        {[[-330, 230, 26], [-380, 300, 16]].map(([x, y, r], i) => (
+        {[[-300, 240, 28], [-350, 320, 18]].map(([x, y, r], i) => (
           <circle key={i} cx={x} cy={y} r={r} fill="#fff" opacity={0.95} />
         ))}
         {keys.map((kk, i) => {
           const wf = wordAt(w, kk.re, g / 30);
           const a = wf === null ? 0 : kf(f, [[wf - g, 0], [wf - g + 10, 1]], Easing.out(Easing.back(1.8)));
-          const x = -180 + i * 180;
+          const x = -190 + i * 190;
           return (
-            <g key={i} transform={`translate(${x} 60) scale(${a * 0.8})`} opacity={a}>
+            <g key={i} transform={`translate(${x} 70) scale(${a * 1.15})`} opacity={a}>
               {kk.k === 'jamun' ? <JamunBowl n={3} /> : kk.k === 'barfi' ? <Barfi /> : <Peda />}
             </g>
           );
