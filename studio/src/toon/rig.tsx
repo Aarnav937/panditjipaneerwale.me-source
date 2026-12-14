@@ -108,6 +108,7 @@ const RK = (a: number) => `rotate(${a})`; // knees bend backward
 // ------------------------------------------------------------ the character
 export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; phone?: boolean; ladle?: boolean; children?: React.ReactNode}> = ({look, pose, hold, phone, ladle}) => {
   const p = pose;
+  const uid = React.useId().replace(/[^a-zA-Z0-9]/g, '');
   const D = dims(look); // child proportions: shorter limbs, bigger head ratio
   const {k, hv, T, UA, FA, TH, SH} = D;
   const H = look.child ? 1.12 : 1;
@@ -205,37 +206,68 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
   const turn = Math.max(-1, Math.min(1, p.turn));
   const fx = turn * 15 * k * H;
   const eyeY = -hh * 0.5;
-  const eyeGap = 14 * k * H * (1 - 0.3 * Math.abs(turn));
+  const eyeGap = 18 * k * H * (1 + 0.08 * hv) * (1 - 0.3 * Math.abs(turn));
   const sq = Math.max(0, Math.min(1, (p.smile - 0.45) / 0.5)) * (hv > 0 ? 1 : 0.55) * (1 - p.blink); // smiling eyes
+  // almond eyes: off-white sclera clipped to the lids, brown iris with a catchlight,
+  // lash line, a soft lid crease; smiling pushes the lower lid up (crinkled eyes)
   const eye = (side: number) => {
     const far = side === 1 ? 1 - 0.35 * Math.max(0, turn) : 1 - 0.35 * Math.max(0, -turn);
     const ex = fx + side * eyeGap;
-    const ry = 5.6 * k * H * (1 - p.blink);
+    const o = 1 - p.blink;
+    const ew = 10 * k * H;
+    const uh = 7.2 * k * H * o;
+    const lh = 4.8 * k * H * o * (1 - 0.6 * sq);
+    const oc = -1.4 * k; // outer corner lift
+    const cid = `${uid}-e${side}`;
+    const alm = `M ${-ew} 0 C ${-ew * 0.45} ${-uh * 1.3} ${ew * 0.45} ${-uh * 1.32} ${ew} ${oc} C ${ew * 0.5} ${lh * 1.05} ${-ew * 0.45} ${lh * 1.12} ${-ew} 0 Z`;
+    const top = `M ${-ew - 0.5 * k} ${0.4 * k} C ${-ew * 0.45} ${-uh * 1.3} ${ew * 0.45} ${-uh * 1.32} ${ew + 1.6 * k} ${oc - 0.8 * k}`;
+    const ix = p.look * 2.6 * k * side;
+    const skinLine = tone(look.skin, 0.66);
     return (
-      <g transform={`translate(${ex} ${eyeY}) scale(${far} 1)`}>
-        <ellipse rx={8.5 * k * H} ry={Math.max(0.6, ry)} fill="#fbf7f2" />
-        {p.blink < 0.6 ? (
+      <g transform={`translate(${ex} ${eyeY}) scale(${side * far} 1)`}>
+        {o > 0.12 ? (
           <>
-            <circle cx={p.look * 3 * k} cy={0.5} r={4.4 * k * H} fill="#3a2316" />
-            <circle cx={p.look * 3 * k} cy={0.5} r={2.2 * k * H} fill="#120a06" />
-            <circle cx={p.look * 3 * k - 1.6} cy={-1.4} r={1.3 * k * H} fill="#ffffff" />
+            <clipPath id={cid}>
+              <path d={alm} />
+            </clipPath>
+            <path d={alm} fill="#f1e8de" />
+            <g clipPath={`url(#${cid})`}>
+              <circle cx={ix} cy={0.4 * k} r={5.9 * k * H} fill={`url(#${id}-iris)`} />
+              <circle cx={ix} cy={0.4 * k} r={2.5 * k * H} fill="#0c0604" />
+              <circle cx={ix - 1.7 * k * side} cy={-1.5 * k} r={1.25 * k * H} fill="#fff" opacity={0.95} />
+              <path d={top} stroke="rgba(70,35,20,0.35)" strokeWidth={4.5 * k} fill="none" />
+            </g>
+            <path d={top} stroke="#1f130d" strokeWidth={2.5 * k} fill="none" strokeLinecap="round" />
+            <path d={`M ${-ew * 0.7} ${lh * 0.7} C ${-ew * 0.2} ${lh * 1.12} ${ew * 0.4} ${lh * 1.05} ${ew * 0.92} ${oc * 0.3}`} stroke={skinLine} strokeWidth={1.1 * k} fill="none" opacity={0.55} />
           </>
+        ) : (
+          <path d={`M ${-ew} 0 Q 0 ${3.2 * k} ${ew + 1.4 * k} ${oc}`} stroke="#1f130d" strokeWidth={2.4 * k} fill="none" strokeLinecap="round" />
+        )}
+        {/* lid crease (a little hooded on fuller faces) */}
+        <path d={`M ${-ew * 0.75} ${-uh * 0.95 - 3.2 * k} C ${-ew * 0.2} ${-uh * 1.25 - 4.2 * k} ${ew * 0.45} ${-uh * 1.2 - 4 * k} ${ew * 0.95} ${oc - 2.4 * k}`} stroke={skinLine} strokeWidth={1.2 * k} fill="none" opacity={0.45 + 0.2 * hv} />
+        {sq > 0.15 ? (
+          <path d={`M ${-ew * 0.6} ${lh + 3.4 * k} Q ${ew * 0.1} ${lh + 6 * k} ${ew * 0.85} ${lh + 1.6 * k}`} stroke={skinLine} strokeWidth={1.1 * k} fill="none" opacity={0.35 * sq} />
         ) : null}
-        {sq > 0.02 ? <ellipse cy={ry * (2.25 - 1.0 * sq)} rx={10.5 * k * H} ry={ry * 1.25} fill={tone(look.skin, 0.97)} /> : null}
-        <path d={`M ${-9 * k * H} ${-ry * 0.2} Q 0 ${-ry - 4 * k} ${9 * k * H} ${-ry * 0.2}`} stroke="#2a1a12" strokeWidth={2.2 * k} fill="none" strokeLinecap="round" />
         {look.age && sq > 0.2 ? (
-          <g stroke={tone(look.skin, 0.7)} strokeWidth={1.4} fill="none" opacity={sq}>
-            <path d={`M ${side * 11 * k} ${-1} l ${side * 6 * k} ${-3 * k}`} />
-            <path d={`M ${side * 11 * k} ${2} l ${side * 6 * k} ${2 * k}`} />
+          <g stroke={skinLine} strokeWidth={1 * k} fill="none" opacity={0.38 * sq} strokeLinecap="round">
+            <path d={`M ${ew + 2.4 * k} ${oc - 1 * k} q ${3 * k} ${-1.4 * k} ${5 * k} ${-3.2 * k}`} />
+            <path d={`M ${ew + 2.8 * k} ${oc + 1.6 * k} q ${3.2 * k} ${0.4 * k} ${5.4 * k} ${0.2 * k}`} />
           </g>
         ) : null}
       </g>
     );
   };
+  // tapered brows: full at the inner end, thinning and arching outward
   const brow = (side: number) => {
     const ex = fx + side * eyeGap;
-    const a = p.brow * 10 * side * -1 + side * 4;
-    return <path transform={`translate(${ex} ${eyeY - 12 * k * H - p.brow * 3}) rotate(${a})`} d={`M ${-9 * k} 1 Q 0 ${-3 * k} ${9 * k} 0`} stroke={look.hairStyle === 'helmet' ? '#2a1a12' : tone(look.hair, 0.9)} strokeWidth={4 * k} strokeLinecap="round" fill="none" />;
+    const a = -p.brow * 8 + 2;
+    const col = look.hairStyle === 'helmet' ? '#2a1a12' : tone(look.hair, 1.05);
+    const th = 1 + 0.25 * hv;
+    return (
+      <g transform={`translate(${ex} ${eyeY - 11.5 * k * H - p.brow * 3.2}) scale(${side} 1) rotate(${a})`}>
+        <path d={`M ${-10 * k} ${2 * k * th} C ${-6 * k} ${-2.6 * k * th} ${4 * k} ${-4.4 * k} ${11.5 * k} ${-0.6 * k} C ${4 * k} ${-1.8 * k} ${-5 * k} ${0.2 * k} ${-9.6 * k} ${4.4 * k * th} Z`} fill={col} />
+      </g>
+    );
   };
   const mouthY = -hh * 0.2;
   const mouth = () => {
@@ -251,7 +283,19 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
       );
     }
     const c = p.smile * (6 + 3 * hv) * k;
-    return <path transform={`translate(${fx + turn * 3} ${mouthY})`} d={`M ${-mw} ${-c * 0.3} Q 0 ${c} ${mw} ${-c * 0.3}`} stroke={look.lips ?? tone(look.skin, 0.55)} strokeWidth={3 * k} strokeLinecap="round" fill="none" />;
+    const lc = look.lips ?? tone(look.skin, 0.5);
+    return (
+      <g transform={`translate(${fx + turn * 3} ${mouthY})`}>
+        <path d={`M ${-mw} ${-c * 0.35} Q 0 ${c} ${mw} ${-c * 0.35}`} stroke={lc} strokeWidth={2.8 * k} strokeLinecap="round" fill="none" />
+        {p.smile > 0.3 ? (
+          <g stroke={lc} strokeWidth={1.8 * k} strokeLinecap="round" fill="none" opacity={0.7}>
+            <path d={`M ${-mw} ${-c * 0.35} q ${-2.4 * k} ${-1.2 * k} ${-3.4 * k} ${-2.6 * k}`} />
+            <path d={`M ${mw} ${-c * 0.35} q ${2.4 * k} ${-1.2 * k} ${3.4 * k} ${-2.6 * k}`} />
+          </g>
+        ) : null}
+        <path d={`M ${-mw * 0.5} ${c * 0.75 + 3 * k} Q 0 ${c * 0.75 + 6 * k} ${mw * 0.5} ${c * 0.75 + 3 * k}`} stroke={tone(look.skin, 0.7)} strokeWidth={2 * k} fill="none" opacity={0.5} filter="url(#blur2)" />
+      </g>
+    );
   };
 
   const hairBack =
@@ -279,7 +323,7 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
         return (
           <g>
             <path d={d} fill={look.hair} />
-            <g stroke={tone(look.hair, 1.6)} strokeWidth={2} strokeLinecap="round" fill="none" opacity={0.5}>
+            <g stroke={tone(look.hair, 1.5)} strokeWidth={1.6} strokeLinecap="round" fill="none" opacity={0.3}>
               <path d={`M ${-hwid * 0.2} ${-hh * 0.9} Q ${0} ${-hh * 1.0} ${hwid * 0.22} ${-hh * 0.96}`} />
               <path d={`M ${-hwid * 0.3} ${-hh * 0.82} Q ${-hwid * 0.05} ${-hh * 0.94} ${hwid * 0.1} ${-hh * 0.9}`} />
             </g>
@@ -347,20 +391,22 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
           />
         ) : null}
         {look.glow ? (
-          <g fill="#fff8e6" style={{mixBlendMode: 'screen'}}>
+          <g fill="#fff8e6" style={{mixBlendMode: 'screen'}} filter="url(#blur4)">
             <ellipse cx={fx - hwid * 0.08} cy={-hh * 0.74} rx={hwid * 0.2} ry={hh * 0.06} opacity={0.35} />
             <ellipse cx={fx - hwid * 0.26} cy={-hh * 0.36} rx={hwid * 0.08} ry={hh * 0.05} opacity={0.3} />
           </g>
         ) : null}
         {look.age && p.smile > 0.3 ? (
           <g stroke={tone(look.skin, 0.72)} strokeWidth={1.6} fill="none" opacity={0.45 * Math.min(1, p.smile)}>
-            <path d={`M ${fx - 12 * k} ${-hh * 0.33} Q ${fx - 17 * k} ${-hh * 0.24} ${fx - 14 * k} ${-hh * 0.16}`} />
-            <path d={`M ${fx + 12 * k} ${-hh * 0.33} Q ${fx + 17 * k} ${-hh * 0.24} ${fx + 14 * k} ${-hh * 0.16}`} />
+            <path d={`M ${fx - 11 * k} ${-hh * 0.34} Q ${fx - 16 * k} ${-hh * 0.28} ${fx - 15 * k} ${-hh * 0.22}`} />
+            <path d={`M ${fx + 11 * k} ${-hh * 0.34} Q ${fx + 16 * k} ${-hh * 0.28} ${fx + 15 * k} ${-hh * 0.22}`} />
           </g>
         ) : null}
         {/* cheek warmth */}
-        <ellipse cx={fx + eyeGap * 1.3} cy={-hh * 0.32} rx={9 * k} ry={5 * k} fill="#e07a6a" opacity={0.18} />
-        <ellipse cx={fx - eyeGap * 1.3} cy={-hh * 0.32} rx={9 * k} ry={5 * k} fill="#e07a6a" opacity={0.18 * (1 - Math.max(0, turn))} />
+        <g filter="url(#blur4)">
+          <ellipse cx={fx + eyeGap * 1.35} cy={-hh * 0.3} rx={10 * k} ry={6 * k} fill="#e07a6a" opacity={0.16} />
+          <ellipse cx={fx - eyeGap * 1.35} cy={-hh * 0.3} rx={10 * k} ry={6 * k} fill="#e07a6a" opacity={0.16 * (1 - Math.max(0, turn))} />
+        </g>
         {eye(-1)}
         {eye(1)}
         {brow(-1)}
@@ -374,8 +420,10 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
         ) : null}
         {/* nose */}
         <path d={`M ${fx + turn * 7} ${-hh * 0.42} Q ${fx + turn * 12 + 5 * k} ${-hh * 0.3} ${fx + turn * 7 - 1} ${-hh * 0.29}`} stroke={tone(look.skin, 0.62)} strokeWidth={2.4 * k} fill="none" strokeLinecap="round" />
-        {look.moustache ? (
-          <path opacity={look.trimMoustache ? 0.8 : 1} transform={`translate(${fx + turn * 4} ${-hh * 0.255}) scale(${look.trimMoustache ? 0.9 : 1} ${look.trimMoustache ? 0.55 : 1})`} d={`M ${-15 * k} ${4 * k} C ${-10 * k} ${-5 * k} ${-3 * k} ${-4 * k} 0 ${-1 * k} C ${3 * k} ${-4 * k} ${10 * k} ${-5 * k} ${15 * k} ${4 * k} C ${8 * k} ${1 * k} ${3 * k} ${2 * k} 0 ${2 * k} C ${-3 * k} ${2 * k} ${-8 * k} ${1 * k} ${-15 * k} ${4 * k} Z`} fill={look.moustache} />
+        {look.moustache && look.trimMoustache ? (
+          <path transform={`translate(${fx + turn * 4} ${-hh * 0.265})`} d={`M ${-14 * k} ${3 * k} C ${-9 * k} ${-3 * k} ${-3 * k} ${-3 * k} 0 ${-1 * k} C ${3 * k} ${-3 * k} ${9 * k} ${-3 * k} ${14 * k} ${3 * k} C ${7 * k} ${1 * k} ${3 * k} ${1.5 * k} 0 ${1.5 * k} C ${-3 * k} ${1.5 * k} ${-7 * k} ${1 * k} ${-14 * k} ${3 * k} Z`} fill={look.moustache} opacity={0.45} filter="url(#blur2)" />
+        ) : look.moustache ? (
+          <path opacity={look.trimMoustache ? 0.8 : 1} transform={`translate(${fx + turn * 4} ${-hh * (look.trimMoustache ? 0.27 : 0.255)}) scale(${look.trimMoustache ? 1.05 : 1} ${look.trimMoustache ? 0.5 : 1})`} d={`M ${-15 * k} ${4 * k} C ${-10 * k} ${-5 * k} ${-3 * k} ${-4 * k} 0 ${-1 * k} C ${3 * k} ${-4 * k} ${10 * k} ${-5 * k} ${15 * k} ${4 * k} C ${8 * k} ${1 * k} ${3 * k} ${2 * k} 0 ${2 * k} C ${-3 * k} ${2 * k} ${-8 * k} ${1 * k} ${-15 * k} ${4 * k} Z`} fill={look.moustache} />
         ) : null}
         {mouth()}
         {hairFront()}
@@ -406,6 +454,11 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
           <stop offset="1" stopColor={tone(look.skin, 0.7)} />
         </radialGradient>
         {look.apron ? <Cyl id={`${id}-apron`} c={look.apron} /> : null}
+        <radialGradient id={`${id}-iris`} cx="0.45" cy="0.4" r="0.6">
+          <stop offset="0" stopColor="#7a4a2c" />
+          <stop offset="0.7" stopColor="#3e2414" />
+          <stop offset="1" stopColor="#1e1008" />
+        </radialGradient>
         <radialGradient id={`${id}-tej`}>
           <stop offset="0" stopColor="#fff2c2" stopOpacity="0.75" />
           <stop offset="0.45" stopColor="#ffd77a" stopOpacity="0.3" />

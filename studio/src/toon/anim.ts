@@ -6,7 +6,7 @@ import {REST} from './rig';
 export const PANDIT: Look = {
   id: 'pandit', skin: '#ecbd9c', hair: '#221a17', hairStyle: 'side', top: '#f5c518', topStyle: 'kurta',
   bottom: '#f3f0e8', shoe: '#f4f2ee', sleeves: 'full', moustache: '#3a2b24', trimMoustache: true,
-  heavy: 1, stubble: '#4a3a32', tilak: true, glow: true, age: true, collar: 'band', sandals: true, watch: true, ring: true,
+  heavy: 0.45, stubble: '#4a3a32', tilak: true, glow: true, age: true, collar: 'band', sandals: true, watch: true, ring: true,
 };
 export const PRIYA: Look = {
   id: 'priya', skin: '#d29a72', hair: '#1d1412', hairStyle: 'bun', top: '#1f7a74', topStyle: 'kurti',
