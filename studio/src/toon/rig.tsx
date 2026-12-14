@@ -38,7 +38,7 @@ export interface Look {
   id: string;
   skin: string;
   hair: string;
-  hairStyle: 'short' | 'bun' | 'curly' | 'helmet';
+  hairStyle: 'short' | 'bun' | 'curly' | 'helmet' | 'side';
   top: string; // shirt / kurta colour
   topStyle: 'kurta' | 'kurti' | 'tee' | 'jacket';
   bottom: string;
@@ -50,6 +50,27 @@ export interface Look {
   glasses?: boolean;
   child?: boolean;
   lips?: string;
+  heavy?: number; // 0..1 fuller build: broad shoulders, round belly, round face
+  stubble?: string; // short beard shadow colour
+  tilak?: boolean; // chandan teeka on the forehead
+  glow?: boolean; // warm radiance around the face
+  age?: boolean; // smile lines
+  trimMoustache?: boolean;
+  collar?: 'band'; // mandarin collar with button placket
+  sandals?: boolean;
+  watch?: boolean;
+  ring?: boolean;
+}
+
+/** body proportions (shared by the renderer and the IK) */
+export function dims(look: Look) {
+  const k = look.child ? 0.68 : 1;
+  const hv = look.heavy ?? 0;
+  return {
+    k, hv,
+    T: 178 * k, UA: 108 * k, FA: 100 * k, TH: 158 * k, SH: 150 * k,
+    sw: 116 * k * (1 + 0.14 * hv), ww: 96 * k * (1 + 0.42 * hv), bw: 116 * k * (1 + 0.36 * hv),
+  };
 }
 
 // ------------------------------------------------------------ colour helpers
@@ -87,11 +108,11 @@ const RK = (a: number) => `rotate(${a})`; // knees bend backward
 // ------------------------------------------------------------ the character
 export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; phone?: boolean; ladle?: boolean; children?: React.ReactNode}> = ({look, pose, hold, phone, ladle}) => {
   const p = pose;
-  const k = look.child ? 0.68 : 1; // child proportions: shorter limbs, bigger head ratio
+  const D = dims(look); // child proportions: shorter limbs, bigger head ratio
+  const {k, hv, T, UA, FA, TH, SH} = D;
   const H = look.child ? 1.12 : 1;
-  const T = 178 * k; // torso
-  const UA = 108 * k, FA = 100 * k; // arms
-  const TH = 158 * k, SH = 150 * k; // legs
+  const lw = 1 + 0.32 * hv; // limb girth
+  const aw = 1 + 0.22 * hv;
   const id = look.id;
   const g = (n: string) => `url(#${id}-${n})`;
   const sitDrop = p.sit * (TH * 0.95);
@@ -106,32 +127,47 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
     const sitKnee = knee + p.sit * 88;
     return (
       <g transform={R(sitHip)}>
-        <path d={capsule(TH, 44 * k, 36 * k)} fill={g('legs')} stroke={tone(legCol, 0.5)} strokeOpacity={0.35} strokeWidth={1.5} />
+        <path d={capsule(TH, 44 * k * lw, 36 * k * lw)} fill={g('legs')} stroke={tone(legCol, 0.5)} strokeOpacity={0.35} strokeWidth={1.5} />
         <g transform={`translate(0 ${TH}) ${RK(sitKnee)}`}>
-          <path d={capsule(SH, 35 * k, 27 * k)} fill={g(look.child ? 'skinlimb' : 'legs')} stroke={tone(shinCol, 0.5)} strokeOpacity={0.35} strokeWidth={1.5} />
+          <path d={capsule(SH, 35 * k * lw, 27 * k * lw)} fill={g(look.child ? 'skinlimb' : 'legs')} stroke={tone(shinCol, 0.5)} strokeOpacity={0.35} strokeWidth={1.5} />
           {look.child ? <path d={`M ${-19 * k} 0 L ${19 * k} 0 L ${18 * k} ${-28 * k} L ${-18 * k} ${-28 * k} Z`} fill="none" /> : null}
+          {look.collar === 'band' ? (
+            <g stroke={tone(legCol, 0.78)} strokeWidth={2} fill="none" opacity={0.8}>
+              {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${-13 * lw} ${SH - 34 + i * 9} Q 0 ${SH - 30 + i * 9} ${13 * lw} ${SH - 34 + i * 9}`} />)}
+            </g>
+          ) : null}
           {/* shoe */}
+          {look.sandals ? (
+            <g transform={`translate(0 ${SH + 4 * k})`}>
+              <path d={`M ${-13 * k} ${-12 * k} C ${-16 * k} ${4 * k} ${-12 * k} ${10 * k} 0 ${10 * k} L ${42 * k} ${10 * k} C ${50 * k} ${10 * k} ${50 * k} ${-1 * k} ${38 * k} ${-3 * k} L ${12 * k} ${-12 * k} Z`} fill={tone(look.skin, front ? 1 : 0.85)} />
+              <path d={`M ${-15 * k} ${10 * k} L ${50 * k} ${10 * k} L ${50 * k} ${15 * k} L ${-15 * k} ${15 * k} Z`} fill={front ? '#f4f2ee' : '#d8d5cf'} />
+              <path d={`M ${4 * k} ${-9 * k} L ${30 * k} ${-4 * k} L ${32 * k} ${8 * k} L ${2 * k} ${8 * k} Z`} fill={front ? '#fbfaf7' : '#dedbd5'} stroke="#cfcac2" strokeWidth={1.2} />
+            </g>
+          ) : (
           <g transform={`translate(0 ${SH + 4 * k}) ${R(-(sitKnee - sitHip) * 0.0)}`}>
             <path d={`M ${-14 * k} ${-10 * k} C ${-16 * k} ${6 * k} ${-12 * k} ${12 * k} 0 ${12 * k} L ${44 * k} ${12 * k} C ${52 * k} ${12 * k} ${52 * k} ${-2 * k} ${40 * k} ${-4 * k} L ${14 * k} ${-12 * k} Z`} fill={front ? tone(look.shoe, 1.05) : tone(look.shoe, 0.8)} />
             <path d={`M ${-14 * k} ${8 * k} L ${48 * k} ${8 * k}`} stroke={tone(look.shoe, 0.5)} strokeWidth={3 * k} />
           </g>
+          )}
         </g>
       </g>
     );
   };
 
-  const hand = (open = 1) => (
-    <g>
+  const hand = (front: boolean) => (
+    <g transform={`scale(${aw})`}>
       <path d={`M ${-12 * k} 0 C ${-15 * k} ${14 * k} ${-11 * k} ${30 * k} 0 ${31 * k} C ${11 * k} ${30 * k} ${14 * k} ${14 * k} ${12 * k} 0 Z`} fill={g('skinlimb')} />
-      <path d={`M ${9 * k} ${6 * k} C ${18 * k} ${10 * k} ${18 * k} ${18 * k} ${12 * k} ${22 * k}`} stroke={tone(look.skin, 0.75)} strokeWidth={6 * k * open} strokeLinecap="round" fill="none" />
+      <path d={`M ${9 * k} ${6 * k} C ${18 * k} ${10 * k} ${18 * k} ${18 * k} ${12 * k} ${22 * k}`} stroke={tone(look.skin, 0.75)} strokeWidth={6 * k} strokeLinecap="round" fill="none" />
+      {look.ring && front ? <rect x={-6 * k} y={20 * k} width={10 * k} height={4 * k} rx={2} fill="#e3b341" stroke="#9c7420" strokeWidth={0.8} /> : null}
     </g>
   );
 
   const arm = (sh: number, el: number, front: boolean) => (
     <g transform={R(sh)}>
-      <path d={capsule(UA, 36 * k, 30 * k)} fill={g('arm')} stroke={tone(armCol, 0.5)} strokeOpacity={0.3} strokeWidth={1.5} />
+      <path d={capsule(UA, 36 * k * aw, 30 * k * aw)} fill={g('arm')} stroke={tone(armCol, 0.5)} strokeOpacity={0.3} strokeWidth={1.5} />
       <g transform={`translate(0 ${UA}) ${R(el)}`}>
-        <path d={capsule(FA, 29 * k, 24 * k)} fill={g(look.sleeves === 'full' ? 'arm' : 'skinlimb')} stroke={tone(foreCol, 0.5)} strokeOpacity={0.3} strokeWidth={1.5} />
+        <path d={capsule(FA, 29 * k * aw, 24 * k * aw)} fill={g(look.sleeves === 'full' ? 'arm' : 'skinlimb')} stroke={tone(foreCol, 0.5)} strokeOpacity={0.3} strokeWidth={1.5} />
+        {look.watch && !front ? <rect x={-14 * k * aw} y={FA - 12 * k} width={28 * k * aw} height={11 * k} rx={3} fill="#1d1d20" /> : null}
         <g transform={`translate(0 ${FA - 2 * k})`}>
           {front && hold ? (
             <g transform={`translate(${(hold.dx ?? 0) * k} ${(hold.dy ?? 18) * k}) rotate(${sh + el + p.lean + (hold.rot ?? 0)})`}>
@@ -150,26 +186,27 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
               <rect x={-13} y={-26} width={26} height={50} rx={3} fill="#9fe3c9" />
             </g>
           ) : null}
-          {hand()}
+          {hand(front)}
         </g>
       </g>
     </g>
   );
 
   // ---------------- torso / clothes (origin at hips, y up negative)
-  const sw = 116 * k; // shoulder width
-  const ww = 96 * k; // waist
+  const {sw, ww, bw} = D; // shoulder, waist, belly widths
   const hem = look.topStyle === 'kurta' || look.topStyle === 'kurti' ? 150 * k : look.topStyle === 'jacket' ? 30 * k : 18 * k;
-  const hw = look.topStyle === 'kurta' || look.topStyle === 'kurti' ? 128 * k : 100 * k;
-  const torsoPath = `M ${-sw / 2} ${-T + 10 * k} C ${-sw / 2} ${-T - 6 * k} ${sw / 2} ${-T - 6 * k} ${sw / 2} ${-T + 10 * k} C ${sw / 2 + 4 * k} ${-T * 0.5} ${ww / 2 + 2 * k} ${-T * 0.2} ${ww / 2} 0 L ${hw / 2} ${hem} C ${hw / 4} ${hem + 8 * k} ${-hw / 4} ${hem + 8 * k} ${-hw / 2} ${hem} L ${-ww / 2} 0 C ${-ww / 2 - 2 * k} ${-T * 0.2} ${-sw / 2 - 4 * k} ${-T * 0.5} ${-sw / 2} ${-T + 10 * k} Z`;
+  const hw = (look.topStyle === 'kurta' || look.topStyle === 'kurti' ? 128 * k : 100 * k) * (1 + 0.3 * hv);
+  const heavyTorso = `M ${-sw / 2} ${-T + 10 * k} C ${-sw / 2} ${-T - 8 * k} ${sw / 2} ${-T - 8 * k} ${sw / 2} ${-T + 10 * k} C ${sw / 2 + 8 * k} ${-T * 0.62} ${bw / 2 + 2 * k} ${-T * 0.5} ${bw / 2} ${-T * 0.3} C ${bw / 2 - 2 * k} ${-T * 0.1} ${ww / 2 + 4 * k} ${-T * 0.02} ${ww / 2} 0 L ${hw / 2} ${hem} C ${hw / 4} ${hem + 8 * k} ${-hw / 4} ${hem + 8 * k} ${-hw / 2} ${hem} L ${-ww / 2} 0 C ${-ww / 2 - 4 * k} ${-T * 0.02} ${-bw / 2 + 2 * k} ${-T * 0.1} ${-bw / 2} ${-T * 0.3} C ${-bw / 2 - 2 * k} ${-T * 0.5} ${-sw / 2 - 8 * k} ${-T * 0.62} ${-sw / 2} ${-T + 10 * k} Z`;
+  const torsoPath = hv > 0 ? heavyTorso : `M ${-sw / 2} ${-T + 10 * k} C ${-sw / 2} ${-T - 6 * k} ${sw / 2} ${-T - 6 * k} ${sw / 2} ${-T + 10 * k} C ${sw / 2 + 4 * k} ${-T * 0.5} ${ww / 2 + 2 * k} ${-T * 0.2} ${ww / 2} 0 L ${hw / 2} ${hem} C ${hw / 4} ${hem + 8 * k} ${-hw / 4} ${hem + 8 * k} ${-hw / 2} ${hem} L ${-ww / 2} 0 C ${-ww / 2 - 2 * k} ${-T * 0.2} ${-sw / 2 - 4 * k} ${-T * 0.5} ${-sw / 2} ${-T + 10 * k} Z`;
 
   // ---------------- head
-  const hh = 106 * k * H; // head height
-  const hwid = 84 * k * H;
+  const hh = 106 * k * H * (1 + 0.1 * hv); // head height
+  const hwid = 84 * k * H * (1 + 0.12 * hv);
   const turn = Math.max(-1, Math.min(1, p.turn));
   const fx = turn * 15 * k * H;
   const eyeY = -hh * 0.5;
   const eyeGap = 14 * k * H * (1 - 0.3 * Math.abs(turn));
+  const sq = Math.max(0, Math.min(1, (p.smile - 0.45) / 0.5)) * (hv > 0 ? 1 : 0.55) * (1 - p.blink); // smiling eyes
   const eye = (side: number) => {
     const far = side === 1 ? 1 - 0.35 * Math.max(0, turn) : 1 - 0.35 * Math.max(0, -turn);
     const ex = fx + side * eyeGap;
@@ -184,7 +221,14 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
             <circle cx={p.look * 3 * k - 1.6} cy={-1.4} r={1.3 * k * H} fill="#ffffff" />
           </>
         ) : null}
+        {sq > 0.02 ? <ellipse cy={ry * (2.25 - 1.0 * sq)} rx={10.5 * k * H} ry={ry * 1.25} fill={tone(look.skin, 0.97)} /> : null}
         <path d={`M ${-9 * k * H} ${-ry * 0.2} Q 0 ${-ry - 4 * k} ${9 * k * H} ${-ry * 0.2}`} stroke="#2a1a12" strokeWidth={2.2 * k} fill="none" strokeLinecap="round" />
+        {look.age && sq > 0.2 ? (
+          <g stroke={tone(look.skin, 0.7)} strokeWidth={1.4} fill="none" opacity={sq}>
+            <path d={`M ${side * 11 * k} ${-1} l ${side * 6 * k} ${-3 * k}`} />
+            <path d={`M ${side * 11 * k} ${2} l ${side * 6 * k} ${2 * k}`} />
+          </g>
+        ) : null}
       </g>
     );
   };
@@ -195,7 +239,7 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
   };
   const mouthY = -hh * 0.2;
   const mouth = () => {
-    const mw = 11 * k * H * (1 - 0.25 * Math.abs(turn));
+    const mw = 11 * k * H * (1 + 0.25 * hv) * (1 - 0.25 * Math.abs(turn));
     if (p.mouth > 0.08) {
       const oh = (2.5 + 11 * p.mouth) * k * H;
       return (
@@ -206,7 +250,7 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
         </g>
       );
     }
-    const c = p.smile * 6 * k;
+    const c = p.smile * (6 + 3 * hv) * k;
     return <path transform={`translate(${fx + turn * 3} ${mouthY})`} d={`M ${-mw} ${-c * 0.3} Q 0 ${c} ${mw} ${-c * 0.3}`} stroke={look.lips ?? tone(look.skin, 0.55)} strokeWidth={3 * k} strokeLinecap="round" fill="none" />;
   };
 
@@ -221,6 +265,27 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
     switch (look.hairStyle) {
       case 'short':
         return <path d={`M ${-hwid / 2 - 3} ${-hh * 0.48} C ${-hwid / 2 - 8} ${-hh * 1.2} ${hwid / 2 + 8} ${-hh * 1.22} ${hwid / 2 + 1} ${-hh * 0.6} C ${hwid * 0.28} ${-hh * 0.86} ${-hwid * 0.1 + fx} ${-hh * 0.9} ${-hwid / 2 + 8} ${-hh * 0.62} Z`} fill={look.hair} />;
+      case 'side': {
+        const tips = 7;
+        let d = `M ${-hwid / 2 - 3} ${-hh * 0.5} C ${-hwid / 2 - 6} ${-hh * 0.86} ${-hwid * 0.42} ${-hh * 1.02} ${-hwid * 0.36} ${-hh * 1.06}`;
+        for (let i = 1; i <= tips; i++) {
+          const x = -hwid * 0.36 + (i / tips) * hwid * 0.84;
+          const y = -hh * (1.08 + 0.015 * Math.sin(i * 2.3)) + (i / tips) * hh * 0.07;
+          d += ` Q ${x - hwid * 0.06} ${y - hh * 0.035} ${x} ${y}`;
+        }
+        d += ` C ${hwid / 2 + 6} ${-hh * 0.96} ${hwid / 2 + 4} ${-hh * 0.72} ${hwid / 2 + 1} ${-hh * 0.56}`;
+        d += ` C ${hwid * 0.44} ${-hh * 0.7} ${hwid * 0.3} ${-hh * 0.8} ${fx + hwid * 0.12} ${-hh * 0.82}`;
+        d += ` C ${fx - hwid * 0.1} ${-hh * 0.86} ${-hwid * 0.3} ${-hh * 0.8} ${-hwid * 0.4} ${-hh * 0.7} C ${-hwid * 0.44} ${-hh * 0.62} ${-hwid / 2 + 6} ${-hh * 0.56} ${-hwid / 2 + 4} ${-hh * 0.48} Z`;
+        return (
+          <g>
+            <path d={d} fill={look.hair} />
+            <g stroke={tone(look.hair, 1.6)} strokeWidth={2} strokeLinecap="round" fill="none" opacity={0.5}>
+              <path d={`M ${-hwid * 0.2} ${-hh * 0.9} Q ${0} ${-hh * 1.0} ${hwid * 0.22} ${-hh * 0.96}`} />
+              <path d={`M ${-hwid * 0.3} ${-hh * 0.82} Q ${-hwid * 0.05} ${-hh * 0.94} ${hwid * 0.1} ${-hh * 0.9}`} />
+            </g>
+          </g>
+        );
+      }
       case 'bun':
         return <path d={`M ${-hwid / 2 - 2} ${-hh * 0.45} C ${-hwid / 2 - 4} ${-hh * 1.1} ${hwid / 2 + 4} ${-hh * 1.12} ${hwid / 2 + 2} ${-hh * 0.5} C ${hwid * 0.3} ${-hh * 0.8} ${fx} ${-hh * 0.86} ${fx - 2} ${-hh * 0.84} C ${-hwid * 0.2} ${-hh * 0.86} ${-hwid * 0.4} ${-hh * 0.7} ${-hwid / 2 + 6} ${-hh * 0.4} Z`} fill={look.hair} />;
       case 'curly':
@@ -247,13 +312,14 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
     }
   };
 
-  const ear = (side: number) => <ellipse cx={side * (hwid / 2 - 2)} cy={-hh * 0.47} rx={6 * k * H} ry={10 * k * H} fill={tone(look.skin, 0.92)} />;
+  const ear = (side: number) => <ellipse cx={side * (hwid / 2 - 2 + 6 * hv)} cy={-hh * 0.47} rx={6 * k * H} ry={10 * k * H} fill={tone(look.skin, 0.92)} />;
 
   const head = (
-    <g transform={`translate(0 ${-T - 14 * k}) ${R(-p.head)}`}>
+    <g transform={`translate(0 ${-T - 14 * k + 8 * k * hv}) ${R(-p.head)}`}>
       {/* neck */}
-      <path d={capsule(18 * k, 30 * k, 32 * k)} transform={`translate(0 ${-14 * k})`} fill={tone(look.skin, 0.82)} />
+      <path d={capsule(18 * k, 30 * k * (1 + 0.4 * hv), 32 * k * (1 + 0.45 * hv))} transform={`translate(0 ${-14 * k})`} fill={tone(look.skin, 0.82)} />
       <g transform={`translate(0 ${-6 * k})`}>
+        {look.glow ? <circle cx={0} cy={-hh * 0.55} r={hh * 1.35} fill={`url(#${id}-tej)`} style={{mixBlendMode: 'screen'}} /> : null}
         {hairBack}
         {Math.abs(turn) < 0.25 ? (
           <>
@@ -264,10 +330,34 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
           ear(-Math.sign(turn))
         )}
         <path
-          d={`M 0 ${-hh} C ${hwid * 0.62} ${-hh} ${hwid * 0.56} ${-hh * 0.28} ${hwid * 0.36} ${-hh * 0.08} C ${hwid * 0.2} ${hh * 0.02} ${-hwid * 0.2} ${hh * 0.02} ${-hwid * 0.36} ${-hh * 0.08} C ${-hwid * 0.56} ${-hh * 0.28} ${-hwid * 0.62} ${-hh} 0 ${-hh} Z`}
+          d={hv > 0
+            ? `M 0 ${-hh} C ${hwid * 0.64} ${-hh} ${hwid * 0.63} ${-hh * 0.32} ${hwid * 0.46} ${-hh * 0.1} C ${hwid * 0.3} ${hh * 0.07} ${-hwid * 0.3} ${hh * 0.07} ${-hwid * 0.46} ${-hh * 0.1} C ${-hwid * 0.63} ${-hh * 0.32} ${-hwid * 0.64} ${-hh} 0 ${-hh} Z`
+            : `M 0 ${-hh} C ${hwid * 0.62} ${-hh} ${hwid * 0.56} ${-hh * 0.28} ${hwid * 0.36} ${-hh * 0.08} C ${hwid * 0.2} ${hh * 0.02} ${-hwid * 0.2} ${hh * 0.02} ${-hwid * 0.36} ${-hh * 0.08} C ${-hwid * 0.56} ${-hh * 0.28} ${-hwid * 0.62} ${-hh} 0 ${-hh} Z`}
           transform={`translate(${turn * 4} 0)`}
           fill={g('skinhead')}
         />
+        {hv > 0 ? <path d={`M ${-hwid * 0.24} ${hh * 0.02} Q ${turn * 6} ${hh * 0.11} ${hwid * 0.24} ${hh * 0.02}`} stroke={tone(look.skin, 0.78)} strokeWidth={2} fill="none" opacity={0.55} /> : null}
+        {look.stubble ? (
+          <path
+            transform={`translate(${fx * 0.5} 0)`}
+            d={`M ${-hwid * 0.44} ${-hh * 0.32} C ${-hwid * 0.42} ${-hh * 0.06} ${-hwid * 0.26} ${hh * 0.05} 0 ${hh * 0.06} C ${hwid * 0.26} ${hh * 0.05} ${hwid * 0.42} ${-hh * 0.06} ${hwid * 0.44} ${-hh * 0.32} C ${hwid * 0.3} ${-hh * 0.2} ${hwid * 0.16} ${-hh * 0.3} 0 ${-hh * 0.3} C ${-hwid * 0.16} ${-hh * 0.3} ${-hwid * 0.3} ${-hh * 0.2} ${-hwid * 0.44} ${-hh * 0.32} Z`}
+            fill={look.stubble}
+            opacity={0.12}
+            filter="url(#blur2)"
+          />
+        ) : null}
+        {look.glow ? (
+          <g fill="#fff8e6" style={{mixBlendMode: 'screen'}}>
+            <ellipse cx={fx - hwid * 0.08} cy={-hh * 0.74} rx={hwid * 0.2} ry={hh * 0.06} opacity={0.35} />
+            <ellipse cx={fx - hwid * 0.26} cy={-hh * 0.36} rx={hwid * 0.08} ry={hh * 0.05} opacity={0.3} />
+          </g>
+        ) : null}
+        {look.age && p.smile > 0.3 ? (
+          <g stroke={tone(look.skin, 0.72)} strokeWidth={1.6} fill="none" opacity={0.45 * Math.min(1, p.smile)}>
+            <path d={`M ${fx - 12 * k} ${-hh * 0.33} Q ${fx - 17 * k} ${-hh * 0.24} ${fx - 14 * k} ${-hh * 0.16}`} />
+            <path d={`M ${fx + 12 * k} ${-hh * 0.33} Q ${fx + 17 * k} ${-hh * 0.24} ${fx + 14 * k} ${-hh * 0.16}`} />
+          </g>
+        ) : null}
         {/* cheek warmth */}
         <ellipse cx={fx + eyeGap * 1.3} cy={-hh * 0.32} rx={9 * k} ry={5 * k} fill="#e07a6a" opacity={0.18} />
         <ellipse cx={fx - eyeGap * 1.3} cy={-hh * 0.32} rx={9 * k} ry={5 * k} fill="#e07a6a" opacity={0.18 * (1 - Math.max(0, turn))} />
@@ -275,10 +365,17 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
         {eye(1)}
         {brow(-1)}
         {brow(1)}
+        {look.tilak ? (
+          <g transform={`translate(${fx} 0)`}>
+            <path d={`M ${-3.6 * k} ${-hh * 0.61} C ${-4 * k} ${-hh * 0.67} ${-2.4 * k} ${-hh * 0.73} 0 ${-hh * 0.76} C ${2.4 * k} ${-hh * 0.73} ${4 * k} ${-hh * 0.67} ${3.6 * k} ${-hh * 0.61} C ${2.4 * k} ${-hh * 0.58} ${-2.4 * k} ${-hh * 0.58} ${-3.6 * k} ${-hh * 0.61} Z`} fill="#f2a83a" opacity={0.75} />
+            <path d={`M ${-1.6 * k} ${-hh * 0.61} L 0 ${-hh * 0.73} L ${1.6 * k} ${-hh * 0.61} Z`} fill="#e0441e" />
+            <circle cx={0} cy={-hh * 0.605} r={1.9 * k} fill="#c0161c" />
+          </g>
+        ) : null}
         {/* nose */}
         <path d={`M ${fx + turn * 7} ${-hh * 0.42} Q ${fx + turn * 12 + 5 * k} ${-hh * 0.3} ${fx + turn * 7 - 1} ${-hh * 0.29}`} stroke={tone(look.skin, 0.62)} strokeWidth={2.4 * k} fill="none" strokeLinecap="round" />
         {look.moustache ? (
-          <path transform={`translate(${fx + turn * 4} ${-hh * 0.255})`} d={`M ${-15 * k} ${4 * k} C ${-10 * k} ${-5 * k} ${-3 * k} ${-4 * k} 0 ${-1 * k} C ${3 * k} ${-4 * k} ${10 * k} ${-5 * k} ${15 * k} ${4 * k} C ${8 * k} ${1 * k} ${3 * k} ${2 * k} 0 ${2 * k} C ${-3 * k} ${2 * k} ${-8 * k} ${1 * k} ${-15 * k} ${4 * k} Z`} fill={look.moustache} />
+          <path opacity={look.trimMoustache ? 0.8 : 1} transform={`translate(${fx + turn * 4} ${-hh * 0.255}) scale(${look.trimMoustache ? 0.9 : 1} ${look.trimMoustache ? 0.55 : 1})`} d={`M ${-15 * k} ${4 * k} C ${-10 * k} ${-5 * k} ${-3 * k} ${-4 * k} 0 ${-1 * k} C ${3 * k} ${-4 * k} ${10 * k} ${-5 * k} ${15 * k} ${4 * k} C ${8 * k} ${1 * k} ${3 * k} ${2 * k} 0 ${2 * k} C ${-3 * k} ${2 * k} ${-8 * k} ${1 * k} ${-15 * k} ${4 * k} Z`} fill={look.moustache} />
         ) : null}
         {mouth()}
         {hairFront()}
@@ -309,6 +406,15 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
           <stop offset="1" stopColor={tone(look.skin, 0.7)} />
         </radialGradient>
         {look.apron ? <Cyl id={`${id}-apron`} c={look.apron} /> : null}
+        <radialGradient id={`${id}-tej`}>
+          <stop offset="0" stopColor="#fff2c2" stopOpacity="0.75" />
+          <stop offset="0.45" stopColor="#ffd77a" stopOpacity="0.3" />
+          <stop offset="1" stopColor="#ffc24a" stopOpacity="0" />
+        </radialGradient>
+        <radialGradient id={`${id}-belly`} cx="0.42" cy="0.4" r="0.6">
+          <stop offset="0" stopColor="#fff" stopOpacity="0.22" />
+          <stop offset="1" stopColor="#fff" stopOpacity="0" />
+        </radialGradient>
         <linearGradient id="torso-shade" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#fff" stopOpacity="0.10" />
           <stop offset="0.35" stopColor="#000" stopOpacity="0" />
@@ -328,7 +434,7 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
         </linearGradient>
       </defs>
       {/* contact shadow */}
-      <ellipse cx={10} cy={2} rx={(look.child ? 62 : 86) * (1 - p.sit * 0.2)} ry={13} fill="rgba(0,0,0,0.28)" />
+      <ellipse cx={10} cy={2} rx={(look.child ? 62 : 86 * (1 + 0.3 * hv)) * (1 - p.sit * 0.2)} ry={13} fill="rgba(0,0,0,0.28)" />
       <g transform={`translate(0 ${hipY})`}>
         <g transform={R(p.lean)}>
           <g transform={`translate(${-sw * 0.4} ${-T + 18 * k})`} opacity={0.92}>{arm(p.shB, p.elB, false)}</g>
@@ -338,7 +444,7 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
         <g transform={R(p.lean)}>
           <path d={torsoPath} fill={g('top')} stroke={tone(look.top, 0.5)} strokeOpacity={0.35} strokeWidth={1.5} />
           <path d={torsoPath} fill="url(#torso-shade)" />
-          {look.topStyle === 'kurta' || look.topStyle === 'kurti' ? (
+          {hv > 0 ? null : look.topStyle === 'kurta' || look.topStyle === 'kurti' ? (
             <g stroke={tone(look.top, 0.72)} strokeWidth={2.2} fill="none" opacity={0.6} strokeLinecap="round">
               <path d={`M ${-ww * 0.3} ${10 * k} Q ${-ww * 0.34} ${hem * 0.5} ${-hw * 0.32} ${hem - 4 * k}`} />
               <path d={`M ${ww * 0.18} ${14 * k} Q ${ww * 0.24} ${hem * 0.55} ${hw * 0.24} ${hem - 2 * k}`} />
@@ -348,8 +454,15 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
             <path d={`M ${-ww * 0.25} ${-T * 0.2} Q ${-ww * 0.1} ${-T * 0.12} ${-ww * 0.2} ${-4 * k}`} stroke={tone(look.top, 0.75)} strokeWidth={2} fill="none" opacity={0.5} />
           )}
           {/* collar / placket */}
-          {look.topStyle === 'kurta' || look.topStyle === 'kurti' ? (
+          {look.collar === 'band' ? null : look.topStyle === 'kurta' || look.topStyle === 'kurti' ? (
             <path d={`M ${-12 * k} ${-T + 2 * k} L 0 ${-T + 30 * k} L ${12 * k} ${-T + 2 * k} M 0 ${-T + 30 * k} L 0 ${-T + 80 * k}`} stroke={tone(look.top, 0.6)} strokeWidth={2.5} fill="none" />
+          ) : null}
+          {hv > 0 ? (
+            <g>
+              <ellipse cx={bw * 0.1} cy={-T * 0.3} rx={bw * 0.4} ry={T * 0.3} fill={`url(#${id}-belly)`} />
+              <path d={`M ${-ww * 0.4} ${-T * 0.02} Q ${ww * 0.05} ${T * 0.08} ${ww * 0.42} ${-T * 0.03}`} stroke={tone(look.top, 0.75)} strokeWidth={6} fill="none" opacity={0.35} filter="url(#blur2)" />
+              <path d={`M ${ww * 0.1} ${8 * k} Q ${ww * 0.16} ${hem * 0.5} ${hw * 0.2} ${hem - 4 * k}`} stroke={tone(look.top, 0.78)} strokeWidth={4} fill="none" opacity={0.35} filter="url(#blur2)" />
+            </g>
           ) : null}
           {look.topStyle === 'jacket' ? <path d={`M 0 ${-T + 4 * k} L 0 ${10 * k}`} stroke={tone(look.top, 0.5)} strokeWidth={3} /> : null}
           {look.apron ? (
@@ -364,6 +477,13 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
             <path d={`M ${sw * 0.42} ${-T + 4 * k} C ${sw * 0.1} ${-T * 0.6} ${-sw * 0.2} ${-T * 0.3} ${-ww * 0.5} ${-T * 0.05} L ${-ww * 0.52} ${-T * 0.05 + 26 * k} C ${-sw * 0.1} ${-T * 0.25} ${sw * 0.2} ${-T * 0.5} ${sw * 0.5} ${-T + 26 * k} Z`} fill={look.dupatta} opacity={0.92} />
           ) : null}
           {head}
+          {look.collar === 'band' ? (
+            <g>
+              <path d={`M ${-19 * k * aw} ${-T + 4 * k} Q 0 ${-T + 14 * k} ${19 * k * aw} ${-T + 4 * k} L ${18 * k * aw} ${-T - 8 * k} Q 0 ${-T + 2 * k} ${-18 * k * aw} ${-T - 8 * k} Z`} fill={tone(look.top, 0.9)} stroke={tone(look.top, 0.6)} strokeWidth={1.5} />
+              <path d={`M ${3 * k} ${-T + 10 * k} L ${3 * k} ${-T + 96 * k}`} stroke={tone(look.top, 0.62)} strokeWidth={2.2} />
+              {[30, 56, 82].map((y) => <circle key={y} cx={-1 * k} cy={-T + y * k} r={3 * k} fill={tone(look.top, 0.7)} />)}
+            </g>
+          ) : null}
           <g transform={`translate(${sw * 0.4} ${-T + 18 * k})`}>{arm(p.shF, p.elF, true)}</g>
         </g>
       </g>
@@ -374,10 +494,8 @@ export const Character: React.FC<{look: Look; pose: Pose; hold?: Hold | null; ph
 // ------------------------------------------------------------ 2-bone IK
 /** shoulder + elbow angles that put a hand at world point (tx, ty) */
 export function reach(look: Look, p: Pose, tx: number, ty: number, front = true): {sh: number; el: number} {
-  const k = look.child ? 0.68 : 1;
-  const T = 178 * k, UA = 108 * k, FA = 100 * k + 16 * k;
-  const TH = 158 * k, SH = 150 * k;
-  const sw = 116 * k;
+  const {k, T, UA, TH, SH, sw} = dims(look);
+  const FA = dims(look).FA + 16 * k;
   const hipY = -(TH + SH + 14 * k) + p.sit * (TH * 0.95) + p.bob;
   const sx = (front ? 1 : -1) * sw * 0.4;
   const sy = -T + 18 * k;

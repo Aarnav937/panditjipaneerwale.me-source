@@ -9,6 +9,7 @@ import type {AdProps} from './ad/Ad';
 import {adSchema} from './ad/types';
 import type {AdWords} from './ad/types';
 import {Toon} from './toon/Film';
+import {Cast} from './toon/Cast';
 import type {ToonProps} from './toon/Film';
 import type {ToonWords} from './toon/anim';
 
@@ -62,5 +63,6 @@ export const RemotionRoot: React.FC = () => (
       return {durationInFrames: Math.ceil(words.duration * 30), props: {...p, words}};
     }}
   />
+  <Composition id="ToonCast" component={Cast} width={1080} height={1920} fps={30} durationInFrames={90} />
   </>
 );
