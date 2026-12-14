@@ -9,8 +9,8 @@ export const gl = process.env.REMOTION_GL || 'angle';
 export async function prepare(slug, extra = {}) {
   const serveUrl = await bundle({entryPoint: path.join(root, 'src/index.ts'), publicDir: path.join(root, 'public')});
   const inputProps = {slug, captions: true, audio: true, ...extra};
-  // public/ads/<slug> = product ad (composition "Ad"); public/stories/<slug> = story short
-  const id = fs.existsSync(path.join(root, 'public/ads', slug)) ? 'Ad' : 'Short';
+  // public/toons/<slug> = character film ("Toon"); public/ads/<slug> = product ad (composition "Ad"); public/stories/<slug> = story short
+  const id = fs.existsSync(path.join(root, 'public/toons', slug)) ? 'Toon' : fs.existsSync(path.join(root, 'public/ads', slug)) ? 'Ad' : 'Short';
   const composition = await selectComposition({serveUrl, id, inputProps, chromiumOptions: {gl}});
   return {serveUrl, composition, inputProps};
 }

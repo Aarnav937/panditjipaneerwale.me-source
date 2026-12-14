@@ -1,7 +1,9 @@
 """Hindi voiceover for an ad: Chatterbox Multilingual (Hindi finetune), one line at a time.
 
 Usage: <tts-venv>/bin/python scripts/ad_voice.py <slug>
-Reads  public/ads/<slug>/script.json   {voice: {...}, lines: [{hi, cap}]}
+Reads  public/ads/<slug>/script.json or public/toons/<slug>/script.json
+       {voice: {...}, lines: [{hi, cap}]}  or  {voices: {name: {...}}, lines: [{who, hi, cap}]}
+       (a voice may set "pitch" > 1 for a child's voice: shifted with ffmpeg)
 Writes public/ads/<slug>/vo.wav        48 kHz mono
        public/ads/<slug>/words.json    {duration, lines: [{start, end}], words: [{text, start, end, line}]}
 
@@ -73,8 +75,10 @@ def trim(x, sr, thr=0.012, pad=0.04):
     return x[s:e]
 
 
-def resample(x, sr_in, sr_out, tempo=1.0):
+def resample(x, sr_in, sr_out, tempo=1.0, pitch=1.0):
     af = f"aresample={sr_out}" + (f",atempo={tempo:.4f}" if abs(tempo - 1) > 1e-3 else "")
+    if abs(pitch - 1) > 1e-3:  # raise pitch and formants, keep duration (scaled by tempo)
+        af = f"asetrate={int(sr_in * pitch)},aresample={sr_out},atempo={tempo / pitch:.4f}"
     p = subprocess.run(
         ["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr_in), "-ac", "1", "-i", "-", "-af", af, "-f", "f32le", "-"],
         input=x.astype(np.float32).tobytes(), capture_output=True, check=True)
@@ -124,19 +128,28 @@ def align_line(script_words, wh_words, dur):
 
 def main(slug):
     d = ROOT / "public" / "ads" / slug
+    if not d.exists():
+        d = ROOT / "public" / "toons" / slug
     spec = json.loads((d / "script.json").read_text())
-    v = spec["voice"]
+    voices = spec.get("voices") or {"narrator": spec["voice"]}
     tts = load_tts()
-    tts.prepare_conditionals(str(ROOT / v["ref"]), exaggeration=v.get("exaggeration", 0.5))
+    conds = {}
     from faster_whisper import WhisperModel
     wm = WhisperModel("small", device="cpu", compute_type="int8")
 
     cache = d / ".lines"
     cache.mkdir(exist_ok=True)
-    gap_comma, gap_stop = v.get("gapComma", 0.16), v.get("gapStop", 0.34)
+    v0 = next(iter(voices.values()))
+    gap_comma, gap_stop = v0.get("gapComma", 0.16), v0.get("gapStop", 0.34)
     audio, words, lines, t = [], [], [], 0.25
     audio.append(np.zeros(int(0.25 * SR_OUT), np.float32))
     for li, line in enumerate(spec["lines"]):
+        who = line.get("who", "narrator")
+        v = voices[who]
+        if who not in conds:
+            tts.prepare_conditionals(str(ROOT / v["ref"]), exaggeration=v.get("exaggeration", 0.5))
+            conds[who] = tts.conds
+        tts.conds = conds[who]
         hi_words, cap_words = line["hi"].split(), line["cap"].split()
         if len(hi_words) != len(cap_words):
             sys.exit(f"line {li}: {len(hi_words)} Hindi words vs {len(cap_words)} caption words\n  {line['hi']}\n  {line['cap']}")
@@ -151,7 +164,7 @@ def main(slug):
                 wav = tts.generate(line["hi"], language_id="hi", exaggeration=v.get("exaggeration", 0.5),
                                    cfg_weight=v.get("cfg", 0.5)).squeeze().numpy()
                 np.save(key, wav)
-            x = resample(trim(wav, tts.sr), tts.sr, SR_OUT, v.get("tempo", 1.0))
+            x = resample(trim(wav, tts.sr), tts.sr, SR_OUT, v.get("tempo", 1.0), v.get("pitch", 1.0))
             segs, _ = wm.transcribe(x if SR_OUT == 16000 else resample(x, SR_OUT, 16000), language="hi", word_timestamps=True)
             wh = [w for s in segs for w in s.words]
             timing, score = align_line(hi_words, wh, len(x) / SR_OUT)
@@ -163,7 +176,7 @@ def main(slug):
         x, timing, score = best
         for wi, (s, e) in enumerate(timing):
             words.append({"text": cap_words[wi], "start": round(t + s, 3), "end": round(t + e, 3), "line": li})
-        lines.append({"start": round(t, 3), "end": round(t + len(x) / SR_OUT, 3), "match": round(score, 2)})
+        lines.append({"start": round(t, 3), "end": round(t + len(x) / SR_OUT, 3), "match": round(score, 2), "who": who})
         audio.append(x)
         t += len(x) / SR_OUT
         gap = gap_stop if re.search(r"[।.!?]$", line["hi"]) else gap_comma
@@ -175,7 +188,12 @@ def main(slug):
     y = y / max(1e-6, np.abs(y).max()) * 0.89
     import soundfile as sf
     sf.write(d / "vo.wav", y, SR_OUT, subtype="PCM_16")
-    (d / "words.json").write_text(json.dumps({"duration": round(len(y) / SR_OUT, 3), "lines": lines, "words": words}, ensure_ascii=False, indent=1))
+    # mouth-opening envelope at 30 fps for lip-sync (RMS, 0..1)
+    hop = SR_OUT // 30
+    rms = np.sqrt(np.convolve(y ** 2, np.ones(hop) / hop, mode="same")[::hop])
+    env = np.clip(rms / (np.percentile(rms[rms > 1e-4], 95) + 1e-6), 0, 1)
+    (d / "words.json").write_text(json.dumps({"duration": round(len(y) / SR_OUT, 3), "lines": lines, "words": words,
+                                              "env": [round(float(e), 2) for e in env]}, ensure_ascii=False, indent=1))
     print(f"vo.wav {len(y) / SR_OUT:.2f}s, {len(words)} words")
 
 

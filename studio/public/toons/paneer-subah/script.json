@@ -1,0 +1,21 @@
+{
+  "voices": {
+    "narrator": {"ref": "voices/pandit_ref_male.wav", "seed": 7, "exaggeration": 0.55, "cfg": 0.5},
+    "mom": {"ref": "voices/pandit_ref_female.wav", "seed": 21, "exaggeration": 0.6, "cfg": 0.5},
+    "kid": {"ref": "voices/pandit_ref_female.wav", "seed": 33, "exaggeration": 0.8, "cfg": 0.5, "pitch": 1.22}
+  },
+  "lines": [
+    {"who": "narrator", "hi": "सुबह-सुबह, जब अबू धाबी अभी जाग ही रहा होता है,", "cap": "Subah-subah, jab Abu Dhabi abhi jaag hi raha hota hai,"},
+    {"who": "narrator", "hi": "पंडित जी की दुकान में, ताज़ा पनीर बन रहा होता है।", "cap": "Pandit Ji ki dukaan mein, taaza paneer ban raha hota hai."},
+    {"who": "narrator", "hi": "उधर, प्रिया के घर में...", "cap": "Udhar, Priya ke ghar mein..."},
+    {"who": "kid", "hi": "मम्मी! आज पनीर टिक्का!", "cap": "Mummy! Aaj paneer tikka!"},
+    {"who": "narrator", "hi": "फ्रिज खोला... और पनीर ख़त्म!", "cap": "Fridge khola... aur paneer khatam!"},
+    {"who": "mom", "hi": "कोई बात नहीं। पंडित जी को व्हाट्सऐप करती हूँ।", "cap": "Koi baat nahi. Pandit Ji ko WhatsApp karti hoon."},
+    {"who": "narrator", "hi": "मैसेज पहुँचा, पनीर पैक हुआ,", "cap": "Message pahuncha, paneer pack hua,"},
+    {"who": "narrator", "hi": "और डिलीवरी निकल पड़ी।", "cap": "aur delivery nikal padi."},
+    {"who": "narrator", "hi": "अबू धाबी में फ्री डिलीवरी, सीधे घर तक।", "cap": "Abu Dhabi mein free delivery, seedhe ghar tak."},
+    {"who": "kid", "hi": "पनीर आ गया!", "cap": "Paneer aa gaya!"},
+    {"who": "narrator", "hi": "नरम, ताज़ा, और स्वाद बिल्कुल घर जैसा।", "cap": "Naram, taaza, aur swaad bilkul ghar jaisa."},
+    {"who": "narrator", "hi": "पंडित जी पनीर वाले। ताज़गी का भरोसा।", "cap": "Pandit Ji Paneer Wale. Taazgi ka bharosa."}
+  ]
+}
