@@ -56,62 +56,80 @@ def bezier(p, t):
 
 
 # ================================================================== butterflies
-def _wing_poly(upper=True, n=30):
-    t = np.linspace(0, 1, n)
-    if upper:  # big rounded upper wing, pointing up-out
-        r = 0.55 + 0.12 * np.sin(np.pi * t) ** 2
-        a = -np.pi * 0.08 - t * np.pi * 0.62
-        pts = np.stack([np.cos(a) * r * 1.05, np.sin(a) * r], 1) * np.sin(np.pi * t)[:, None] ** 0.55
-    else:  # smaller lower wing, a drop shape down-out
-        r = 0.42
-        a = np.pi * 0.05 + t * np.pi * 0.5
-        pts = np.stack([np.cos(a) * r * 0.9, np.sin(a) * r * 1.1], 1) * np.sin(np.pi * t)[:, None] ** 0.6
-    return pts
+def _chaikin(P, it=3):
+    P = np.asarray(P, float)
+    for _ in range(it):
+        Q = np.roll(P, -1, 0)
+        P = np.stack([0.75 * P + 0.25 * Q, 0.25 * P + 0.75 * Q], 1).reshape(-1, 2)
+    return P
 
 
-_UP, _LO = _wing_poly(True), _wing_poly(False)
+_FORE = _chaikin([(0.03, -0.05), (0.2, -0.3), (0.47, -0.44), (0.63, -0.36), (0.62, -0.13), (0.46, 0.01),
+                  (0.2, 0.05), (0.04, 0.03)])
+_HIND = _chaikin([(0.03, 0.04), (0.24, 0.05), (0.46, 0.14), (0.5, 0.31), (0.37, 0.46), (0.18, 0.44),
+                  (0.05, 0.24)])
+_VEINS = [[(0.04, -0.02), (0.55, -0.36)], [(0.04, -0.01), (0.58, -0.17)], [(0.04, 0.0), (0.42, 0.0)],
+          [(0.04, 0.06), (0.45, 0.26)], [(0.04, 0.07), (0.28, 0.42)]]
 
 
 def draw_butterfly(img, mask, cx, cy, s, heading, flap, col_a, col_b):
-    """Glossy butterfly seen from above. flap 0..1 (0 = wings flat open, 1 = closed)."""
+    """Glossy butterfly seen from above, head toward -y. flap 0..1 (0 = open, 1 = closed)."""
     ca, sa = math.cos(heading), math.sin(heading)
-    open_k = 0.18 + 0.82 * abs(math.cos(flap * math.pi / 2))
+    open_k = 0.12 + 0.88 * abs(math.cos(flap * math.pi / 2))
 
-    def X(p, side):
-        x = p[:, 0] * s * open_k * side
+    def X(p, side=1, k=1.0):
+        p = np.asarray(p, float)
+        x = p[:, 0] * s * k * side
         y = p[:, 1] * s
         return np.stack([cx + x * ca - y * sa, cy + x * sa + y * ca], 1)
 
     def fill(target, pts, c):
         cv2.fillPoly(target, [np.round(pts * 16).astype(np.int32)], c, cv2.LINE_AA, 4)
 
-    dark = tuple(float(v * 0.35) for v in col_a)
+    def line(target, pts, c, th, closed=False):
+        cv2.polylines(target, [np.round(pts * 16).astype(np.int32)], closed, c, max(1, int(th)), cv2.LINE_AA, 4)
+
+    dark = tuple(float(v * 0.28) for v in col_a)
+    th = s * 0.022
     for side in (-1, 1):
-        for poly, c, kk in ((_LO, col_b, 0.95), (_UP, col_a, 1.0)):
-            P = X(poly, side)
+        for poly, c in ((_HIND, col_b), (_FORE, col_a)):
+            root = poly[0]
+            P = X(poly, side, open_k)
             fill(mask, P, 255)
-            fill(img, P, tuple(float(min(255, v * 0.7)) for v in c))
-            inner = X(poly * 0.78 + np.array([0.0, 0.0]), side)
-            fill(img, inner, tuple(float(min(255, v * kk)) for v in c))
-            core = X(poly * 0.42, side)
-            fill(img, core, tuple(float(min(255, v * 1.15 + 40)) for v in c))
-            cv2.polylines(img, [np.round(P * 16).astype(np.int32)], True, dark, max(1, int(s * 0.03)), cv2.LINE_AA, 4)
-        # white spots on the upper wing edge
-        for u in (0.3, 0.55, 0.78):
-            q = X(_UP[int(u * (len(_UP) - 1))][None] * 0.88, side)[0]
-            cv2.circle(img, (int(q[0] * 16), int(q[1] * 16)), int(max(1, s * 0.035) * 16), (250, 250, 255), -1,
-                       cv2.LINE_AA, 4)
-    # body + antennae
-    body = np.array([[0, -0.2], [0.05, -0.05], [0.04, 0.25], [0, 0.32], [-0.04, 0.25], [-0.05, -0.05]])
-    B = X(body, 1) if open_k else body
-    B = np.stack([cx + body[:, 0] * s * ca - body[:, 1] * s * sa, cy + body[:, 0] * s * sa + body[:, 1] * s * ca], 1)
+            fill(img, P, tuple(float(v * 0.55) for v in c))                       # dark edge band
+            inner = root + (poly - root) * 0.8
+            fill(img, X(inner, side, open_k), tuple(float(min(255, v * 1.0)) for v in c))
+            core = root + (poly - root) * 0.45
+            fill(img, X(core, side, open_k), tuple(float(min(255, v * 1.15 + 45)) for v in c))
+            line(img, P, dark, th, True)
+            # white dots along the outer edge
+            n = len(poly)
+            for u in np.linspace(0.3, 0.75, 4):
+                q = root + (poly[int(u * (n - 1))] - root) * 0.9
+                Q = X(q[None], side, open_k)[0]
+                r = max(1.0, s * 0.024) * (0.4 + 0.6 * open_k)
+                cv2.ellipse(img, (int(Q[0] * 16), int(Q[1] * 16)), (int(r * 16 * max(open_k, 0.3)), int(r * 16)),
+                            math.degrees(heading), 0, 360, (250, 250, 255), -1, cv2.LINE_AA, 4)
+        for v in _VEINS:
+            line(img, X(v, side, open_k), tuple(float(x * 0.7) for x in col_a), th * 0.38)
+        # gloss
+        g = X([(0.16, -0.2), (0.32, -0.3)], side, open_k)
+        line(img, g, (255, 255, 255), th * 1.4)
+    # body: thorax + abdomen + head, antennae with clubs
+    body = _chaikin([(0, -0.12), (0.045, -0.06), (0.04, 0.12), (0.025, 0.36), (0, 0.4), (-0.025, 0.36),
+                     (-0.04, 0.12), (-0.045, -0.06)], 2)
+    B = X(body)
     fill(mask, B, 255)
-    fill(img, B, (40, 30, 45))
+    fill(img, B, (45, 30, 50))
+    hd = X([(0, -0.14)])[0]
+    cv2.circle(img, (int(hd[0] * 16), int(hd[1] * 16)), int(s * 0.045 * 16), (45, 30, 50), -1, cv2.LINE_AA, 4)
+    cv2.circle(mask, (int(hd[0] * 16), int(hd[1] * 16)), int(s * 0.045 * 16), 255, -1, cv2.LINE_AA, 4)
     for side in (-1, 1):
-        ant = np.array([[0.0, -0.2], [side * 0.08, -0.38], [side * 0.14, -0.46]])
-        A = np.stack([cx + ant[:, 0] * s * ca - ant[:, 1] * s * sa, cy + ant[:, 0] * s * sa + ant[:, 1] * s * ca], 1)
-        cv2.polylines(img, [np.round(A * 16).astype(np.int32)], False, (60, 50, 70), max(1, int(s * 0.02)), cv2.LINE_AA, 4)
-        cv2.polylines(mask, [np.round(A * 16).astype(np.int32)], False, 255, max(1, int(s * 0.02)), cv2.LINE_AA, 4)
+        A = X([(0.0, -0.16), (side * 0.06, -0.3), (side * 0.14, -0.4)])
+        line(img, A, (60, 45, 70), th * 0.7)
+        line(mask, A, 255, th * 0.7)
+        cv2.circle(img, (int(A[-1][0] * 16), int(A[-1][1] * 16)), int(s * 0.022 * 16), (60, 45, 70), -1, cv2.LINE_AA, 4)
+        cv2.circle(mask, (int(A[-1][0] * 16), int(A[-1][1] * 16)), int(s * 0.022 * 16), 255, -1, cv2.LINE_AA, 4)
 
 
 BUTTERFLY_COLS = [((255, 120, 60), (255, 70, 170)),    # blue -> violet   (BGR)
