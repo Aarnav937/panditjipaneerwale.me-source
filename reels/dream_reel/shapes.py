@@ -203,3 +203,156 @@ def mosaic_targets(img, levels=(46, 31, 21, 14, 9), density=0.64, thresh=(0, 9, 
         L.append(np.full(n, li))
     return dict(pos=np.concatenate(P), size=np.concatenate(S), rot=np.concatenate(R),
                 kind=np.concatenate(K), col=np.concatenate(C), level=np.concatenate(L))
+
+
+# ================================================================== BIG shapes
+# For big particles (30-220 px) every shape is drawn individually with cv2 so it can carry
+# real shading: glossy hearts, bevelled 3D stars, horizontal fish silhouettes (and optional leaves).
+FISH = 3
+KIND_NAMES = {"heart": HEART, "star": STAR, "leaf": LEAF, "fish": FISH}
+
+
+def _fish_outline(n=36):
+    """Horizontal fish silhouette (ichthys-like): almond body, small waist, forked tail.
+    No eye, no fins - just the shape."""
+    u = np.linspace(0, 1, n)
+    x = 0.5 - u * 0.74                                   # nose (0.5) -> waist (-0.24)
+    top = -(0.2 * np.sin(np.pi * u) ** 0.72 + 0.035 * u)
+    upper = np.stack([x, top], 1)
+    lower = np.stack([x, -top], 1)[::-1]
+    tail = np.array([[-0.5, -0.23], [-0.41, 0.0], [-0.5, 0.23]])
+    return np.concatenate([upper, tail, lower])
+
+
+_FISH = _fish_outline()
+_UNIT = {HEART: _outline(HEART, 64), STAR: _outline(STAR), LEAF: _outline(LEAF, 64), FISH: _FISH}
+
+
+def _xf(p, cx, cy, s, ca, sa, flip=1.0):
+    x = p[:, 0] * s * flip
+    y = p[:, 1] * s
+    return np.stack([cx + x * ca - y * sa, cy + x * sa + y * ca], 1)
+
+
+def _fp(img, pts, col):
+    cv2.fillPoly(img, [np.round(pts * 16).astype(np.int32)], col, cv2.LINE_AA, 4)
+
+
+def _pl(img, pts, col, th, closed=True):
+    cv2.polylines(img, [np.round(pts * 16).astype(np.int32)], closed, col, max(1, int(th)), cv2.LINE_AA, 4)
+
+
+def _c(col, k=1.0, add=0.0):
+    return tuple(float(min(255, max(0, v * k + add))) for v in col)
+
+
+def draw_big(img, mask, kind, cx, cy, s, rot, col, flip=1.0):
+    """One shaded shape of width ~s px. img uint8 BGR (drawn over), mask uint8 coverage."""
+    a = math.radians(rot)
+    ca, sa = math.cos(a), math.sin(a)
+    th = max(1.0, s * 0.028)
+    if kind == HEART:
+        P = _xf(_UNIT[HEART], cx, cy, s, ca, sa)
+        _fp(mask, P, 255)
+        _fp(img, P, _c(col, 0.72))
+        inner = _xf(_UNIT[HEART] * 0.86 + np.array([-0.02, -0.035]), cx, cy, s, ca, sa)
+        _fp(img, inner, _c(col, 1.0))
+        core = _xf(_UNIT[HEART] * 0.55 + np.array([-0.06, -0.08]), cx, cy, s, ca, sa)
+        _fp(img, core, _c(col, 1.12, 12))
+        hx, hy = -0.2 * s, -0.17 * s
+        q = (cx + hx * ca - hy * sa, cy + hx * sa + hy * ca)
+        cv2.ellipse(img, (int(q[0] * 16), int(q[1] * 16)), (int(s * 0.095 * 16), int(s * 0.055 * 16)),
+                    rot - 35, 0, 360, _c(col, 0.35, 175), -1, cv2.LINE_AA, 4)
+        _pl(img, P, _c(col, 0.45), th)
+    elif kind == STAR:
+        P = _xf(_UNIT[STAR], cx, cy, s, ca, sa)
+        C = _xf(np.array([[0.0, 0.04]]), cx, cy, s, ca, sa)[0]
+        _fp(mask, P, 255)
+        for i in range(5):  # bevel: each arm has a lit and a shaded face
+            tip, il, ir = P[2 * i], P[(2 * i - 1) % 10], P[2 * i + 1]
+            _fp(img, np.array([C, il, tip]), _c(col, 1.18, 22))
+            _fp(img, np.array([C, tip, ir]), _c(col, 0.78))
+        _pl(img, P, _c(col, 0.45), th)
+    elif kind == LEAF:
+        P = _xf(_UNIT[LEAF], cx, cy, s, ca, sa)
+        _fp(mask, P, 255)
+        n = len(P) // 2
+        _fp(img, P, _c(col, 0.8))
+        _fp(img, P[:n + 1], _c(col, 1.08, 10))  # upper half catches the light
+        rib = _xf(np.array([[-0.48, 0.0], [0.48, 0.0]]), cx, cy, s, ca, sa)
+        _pl(img, rib, _c(col, 1.3, 35), th * 0.9, closed=False)
+        for v in (-0.25, -0.05, 0.15):
+            for sg in (-1, 1):
+                seg = _xf(np.array([[v, 0.0], [v + 0.13, sg * 0.13]]), cx, cy, s, ca, sa)
+                _pl(img, seg, _c(col, 1.25, 25), max(1, th * 0.6), closed=False)
+        _pl(img, P, _c(col, 0.45), th)
+    else:  # FISH silhouette: two-tone body + a soft gloss streak, like the hearts
+        P = _xf(_FISH, cx, cy, s, ca, sa, flip)
+        _fp(mask, P, 255)
+        _fp(img, P, _c(col, 0.74))
+        n = (len(_FISH) - 3) // 2
+        lit = np.concatenate([_FISH[:n + 2], [[-0.41, 0.0], [0.5, 0.0]]])  # upper half + upper tail lobe
+        _fp(img, _xf(lit, cx, cy, s, ca, sa, flip), _c(col, 1.05, 8))
+        streak = np.stack([np.linspace(0.36, -0.08, 12), -0.13 + 0.06 * np.linspace(0, 1, 12) ** 2], 1)
+        _pl(img, _xf(streak, cx, cy, s, ca, sa, flip), _c(col, 0.35, 175), max(1, th * 1.4), closed=False)
+        _pl(img, P, _c(col, 0.45), th)
+
+
+class BigRenderer:
+    """Draws a list of big shaded shapes, biggest first (so small detail ends on top)."""
+
+    def __init__(self, w, h):
+        self.w, self.h = w, h
+
+    def render(self, pos, size, rot, kind, col, flip):
+        img = np.zeros((self.h, self.w, 3), np.uint8)
+        mask = np.zeros((self.h, self.w), np.uint8)
+        # size bands, biggest band first; random inside a band so no shape type gets buried
+        band = -np.floor(np.log(np.maximum(size, 1.0)) / np.log(1.6))
+        jitter = (np.arange(len(size)) * 0.6180339887) % 1.0
+        order = np.lexsort((jitter, -band))[::-1] if len(size) else []
+        for i in order:
+            s = float(size[i])
+            x, y = float(pos[i, 0]), float(pos[i, 1])
+            if s < 2 or x < -s or y < -s or x > self.w + s or y > self.h + s:
+                continue
+            draw_big(img, mask, int(kind[i]), x, y, s, float(rot[i]), tuple(float(v) for v in col[i]),
+                     float(flip[i]))
+        return img, mask
+
+
+def big_mosaic(img, levels=(200, 128, 80, 50, 32), density=0.7, thresh=(0, 8, 11, 14, 999),
+               mix=(0.4, 0.3, 0.0, 0.3), focus=None, seed=21):
+    """Big-shape mosaic of the picture, coarse -> fine. mix = heart, star, leaf, fish-shape."""
+    rng = np.random.default_rng(seed)
+    h, w = img.shape[:2]
+    imgf = img.astype(np.float32)
+    out = {k: [] for k in ("pos", "size", "rot", "kind", "col", "level", "flip")}
+    for li, sz in enumerate(levels):
+        blur = cv2.GaussianBlur(imgf, (0, 0), max(1.0, sz / 4.0))
+        win = max(3, int(sz * 0.6))
+        mean = cv2.blur(imgf, (win, win))
+        var = cv2.blur(imgf * imgf, (win, win)) - mean * mean
+        std = np.sqrt(np.clip(var, 0, None)).mean(axis=2)
+        step = sz * density
+        gy, gx = np.mgrid[step / 2:h + step / 2:step, step / 2:w + step / 2:step]
+        px = np.clip((gx + rng.uniform(-0.4, 0.4, gx.shape) * step).ravel(), 0, w - 1)
+        py = np.clip((gy + rng.uniform(-0.4, 0.4, gy.shape) * step).ravel(), 0, h - 1)
+        if li > 0:
+            th = np.full(len(px), float(thresh[li]))
+            if focus is not None:
+                fx, fy, rx, ry = focus
+                d = ((px - fx) / rx) ** 2 + ((py - fy) / ry) ** 2
+                th = th * (1 - (1 - smooth01((d - 0.7) / 0.6)))
+            keep = std[py.astype(int), px.astype(int)] >= th
+            px, py = px[keep], py[keep]
+        n = len(px)
+        m = np.array(mix, float)
+        kind = rng.choice(4, n, p=m / m.sum())
+        size = sz * rng.uniform(0.85, 1.15, n) * np.where(kind == LEAF, 1.2, np.where(kind == FISH, 1.25, 1.0))
+        rot = np.select([kind == HEART, kind == STAR, kind == LEAF], [rng.uniform(-18, 18, n), rng.uniform(-36, 36, n),
+                        rng.uniform(-20, 20, n)], rng.uniform(-14, 14, n))
+        out["pos"].append(np.stack([px, py], 1)); out["size"].append(size); out["rot"].append(rot)
+        out["kind"].append(kind); out["col"].append(blur[py.astype(int), px.astype(int)])
+        out["level"].append(np.full(n, li)); out["flip"].append(rng.choice([-1.0, 1.0], n))
+    return {k: np.concatenate(v) for k, v in out.items()}

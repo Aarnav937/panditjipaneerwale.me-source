@@ -4,8 +4,8 @@ flowers.py - a directed, petal-by-petal flower bloom drawn entirely in code.
 Not stamped sprites: every flower is a small rig of petals, leaves and a centre. Each
 petal has its own open time, so outer rings unfurl first, inner rings follow, the whole
 head untwists, colour deepens -> brightens, and soft shadows fall from each ring onto the
-ring below it. Flowers are placed on an elliptical golden-angle spiral, the hero opens
-first in the centre and the rest come in as a wave that rolls out to the screen edges.
+ring below it. Flowers sit in concentric rings (a mandala): the hero opens first in the
+centre, then ring 1, ring 2, ring 3... each sweeping round the circle.
 
 Types: rose, marigold, dahlia, daisy, blossom (sakura). Leaves sit behind each head.
 
@@ -19,16 +19,15 @@ import numpy as np
 
 SS = 2  # supersampling for petal edges
 
-# RGB palette, tuned to the photo (marigold garlands, pink suit, gold bangles, diya light)
+# RGB palette: saturated, festive, no muddy tones
 PAL = {
-    "rose": [(240, 120, 160), (226, 72, 110), (205, 35, 60), (250, 175, 150), (246, 228, 222),
-             (190, 120, 210), (250, 150, 120)],
-    "marigold": [(250, 140, 20), (252, 186, 30), (240, 100, 20), (255, 205, 60)],
-    "dahlia": [(220, 60, 120), (245, 120, 90), (170, 110, 220), (235, 85, 70), (250, 160, 190)],
-    "daisy": [(248, 244, 238), (250, 190, 215), (200, 175, 245), (255, 225, 120)],
-    "blossom": [(252, 200, 215), (248, 232, 236), (240, 160, 190)],
+    "rose": [(255, 40, 120), (255, 30, 70), (255, 105, 170), (255, 120, 60), (190, 60, 255)],
+    "marigold": [(255, 150, 0), (255, 205, 0), (255, 105, 0)],
+    "dahlia": [(255, 0, 140), (175, 70, 255), (255, 70, 80), (255, 120, 210)],
+    "daisy": [(255, 255, 255), (255, 165, 215), (195, 150, 255), (255, 235, 70)],
+    "blossom": [(255, 170, 205), (255, 250, 250), (255, 120, 180)],
 }
-LEAF_GREENS = [(46, 110, 64), (70, 140, 80), (110, 160, 110), (38, 92, 70), (95, 140, 60)]
+LEAF_GREENS = [(40, 170, 80), (70, 200, 90), (20, 140, 70), (110, 210, 80)]
 
 
 def ease_out_back(x, s=1.5):
@@ -116,7 +115,8 @@ class Flower:
                 n = [7, 7, 6, 6, 5, 4][i]
                 L = R * (0.98 - 0.66 * k)
                 W = L * (1.05 - 0.15 * k)
-                self._ring(n, L, W, "round", off=R * 0.02, delay=0.06 + 0.11 * i, rng=rng, shade=1 - 0.22 * k,
+                self._ring(n, L, W, "round", off=R * 0.02, delay=0.06 + 0.11 * i, rng=rng,
+                           shade=(1.1 - 0.32 * k) * (1.0 if i % 2 == 0 else 0.9),
                            ang0=i * 31 + rng.uniform(-8, 8))
             self.center = "swirl"
             self.dark = 0.6
@@ -174,7 +174,7 @@ class Flower:
 
     # tau: 0..1 bloom progress (>1 = fully open)
     def sprite(self, tau):
-        """Premultiplied BGRA float32 sprite at 1x (includes soft drop shadow), and its top-left."""
+        """Premultiplied BGRA float32 sprite at 1x (includes soft drop shadow)."""
         if tau >= 1.0 and self.cache is not None:
             return self.cache
         R = self.R
@@ -220,7 +220,7 @@ class Flower:
                 W = pt["W"] * SS * (0.4 + 0.6 * min(1.0, e))
                 ang = self.rot + pt["ang"] + tw * (1 + 0.25 * ri)
                 pts = place_pts(petal_outline(L, W, pt["shape"], seed=pt["seed"]), ang, c, c, off=pt["off"] * SS * e)
-                bright = 0.72 + 0.28 * min(1.0, max(0.0, p))  # bud is deeper in colour
+                bright = 0.85 + 0.15 * min(1.0, max(0.0, p))  # bud is deeper in colour
                 items.append((pts, pt, bright, ang, L, e))
             # shadow of this ring onto the layers below (worked on a crop at 1/4 res)
             allp = np.concatenate([it[0] for it in items])
@@ -236,8 +236,8 @@ class Flower:
                 sh = cv2.GaussianBlur(sh.astype(np.float32) / 255, (0, 0), sig / q)
                 sh = cv2.resize(sh, (x1 - x0, y1 - y0))
                 reg = col[y0:y1, x0:x1].astype(np.float32)
-                col[y0:y1, x0:x1] = (reg * (1 - 0.5 * sh[..., None])).astype(np.uint8)
-                alpha[y0:y1, x0:x1] = np.maximum(alpha[y0:y1, x0:x1], (sh * 140).astype(np.uint8))
+                col[y0:y1, x0:x1] = (reg * (1 - 0.26 * sh[..., None])).astype(np.uint8)
+                alpha[y0:y1, x0:x1] = np.maximum(alpha[y0:y1, x0:x1], (sh * 90).astype(np.uint8))
             for pts, pt, bright, ang, L, e in items:
                 k = pt["tint"] * bright
                 poly(col, pts, bgr(base, k))
@@ -245,9 +245,9 @@ class Flower:
                 # inner gradient: the base of each petal is deeper
                 inner = place_pts(petal_outline(L * 0.5, pt["W"] * SS * 0.55 * min(1.0, e + 0.3), "oval"), ang, c, c,
                                   off=pt["off"] * SS * e)
-                poly(col, inner, bgr(base, k * 0.86))
+                poly(col, inner, bgr(base, k * 0.93))
                 # rim (darker) + curled tip highlight + a vein
-                line(col, pts, bgr(base, k * 0.62), 1, closed=True)
+                line(col, pts, bgr(base, k * 0.74), 1, closed=True)
                 n = len(pts)
                 line(col, pts[int(n * 0.30):int(n * 0.70)], bgr(base, k * 1.22, 28), max(1, SS))
                 a = math.radians(ang)
@@ -276,34 +276,37 @@ class Flower:
                 cv2.circle(col, (int(q[0] * 8), int(q[1] * 8)), int(max(1.2, cr * 0.03) * 8), bgr((255, 215, 90)), -1,
                            cv2.LINE_AA, 3)
         elif self.center == "dot":
-            cv2.circle(col, C8, int(cr * 0.12 * g1 * 8), bgr(base, 0.45), -1, cv2.LINE_AA, 3)
-            for a, r in self.stamen[:14]:
-                q = (c + math.cos(a) * cr * 0.1 * r, c + math.sin(a) * cr * 0.1 * r)
-                cv2.circle(col, (int(q[0] * 8), int(q[1] * 8)), int(max(1, cr * 0.018) * 8), bgr((250, 210, 90)), -1,
+            cv2.circle(col, C8, int(cr * 0.14 * g1 * 8), bgr((255, 190, 20)), -1, cv2.LINE_AA, 3)
+            for a, r in self.stamen[:22]:
+                q = (c + math.cos(a) * cr * 0.12 * r, c + math.sin(a) * cr * 0.12 * r)
+                cv2.circle(col, (int(q[0] * 8), int(q[1] * 8)), int(max(1, cr * 0.022) * 8), bgr((255, 245, 150)), -1,
+                           cv2.LINE_AA, 3)
+        elif self.center == "deep":  # marigold: a bright tuft of tiny florets
+            for a, r in self.stamen:
+                q = (c + math.cos(a) * cr * 0.13 * r * g1, c + math.sin(a) * cr * 0.13 * r * g1)
+                cv2.circle(col, (int(q[0] * 8), int(q[1] * 8)), int(max(1, cr * 0.03) * 8), bgr(base, 1.2, 40), -1,
                            cv2.LINE_AA, 3)
         elif self.center == "swirl":
             for j in range(3):
                 rr = cr * (0.05 + 0.05 * j) * g1
                 a0 = int(self.rot + j * 120 + tw * 2)
-                cv2.ellipse(col, C8, (int(rr * 8), int(rr * 0.8 * 8)), a0, 0, 250, bgr(base, 0.5), max(1, SS),
+                cv2.ellipse(col, C8, (int(rr * 8), int(rr * 0.8 * 8)), a0, 0, 250, bgr(base, 1.15, 25), max(1, SS),
                             cv2.LINE_AA, 3)
-        # ---- down to 1x, then depth: everything darkens toward the heart of the flower
+        # ---- down to 1x
         s1 = S // SS
         colf = cv2.resize(col, (s1, s1), interpolation=cv2.INTER_AREA).astype(np.float32)
         a1 = cv2.resize(alpha, (s1, s1), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
-        if getattr(self, "_dark", None) is None or self._dark.shape[0] != s1:
-            yy, xx = np.mgrid[0:s1, 0:s1].astype(np.float32)
-            d = np.hypot(xx - s1 / 2, yy - s1 / 2) / (R + 1e-6)
-            self._dark = (self.dark + (1 - self.dark) * smooth(0.0, 0.85, d))[..., None].astype(np.float32)
-        colf *= self._dark
         # soft drop shadow (only darkens what's under the flower)
         shadow = cv2.GaussianBlur(a1, (0, 0), max(2.0, R * 0.08))
         shadow = np.roll(np.roll(shadow, int(R * 0.06), 0), int(R * 0.03), 1) * 0.55
         a_tot = a1 + shadow * (1 - a1)
-        out = (np.dstack([colf, a_tot]), (int(round(self.x)) - s1 // 2, int(round(self.y)) - s1 // 2))
+        spr = np.dstack([colf, a_tot])
         if tau >= 1.0:
-            self.cache = out
-        return out
+            self.cache = spr
+        return spr
+
+    def origin(self, spr):
+        return int(round(self.x)) - spr.shape[1] // 2, int(round(self.y)) - spr.shape[0] // 2
 
 
 def composite(canvas, spr, origin):
@@ -336,95 +339,96 @@ def composite4(dst, spr, origin):
 
 # ----------------------------------------------------------------- the garden
 class Garden:
-    """Hero flower opens in the centre, then waves of flowers roll out to the screen edges."""
+    """A mandala of flowers. The hero opens in the centre, then ring 1, ring 2, ring 3...
+    each ring blooms in a sweep around the circle, small blossoms bead the gaps between
+    rings, and the rings turn gently in alternating directions before settling."""
 
-    def __init__(self, w, h, n=95, seed=4, hero_r=190, spread=2.7, first=0.55):
+    # (kind, colours) per ring, cycling outward
+    RINGS = [("marigold", [(255, 205, 0), (255, 150, 0)]),
+             ("dahlia", [(255, 0, 140), (175, 70, 255)]),
+             ("rose", [(255, 30, 70), (255, 105, 170)]),
+             ("daisy", [(255, 255, 255), (255, 165, 215)]),
+             ("marigold", [(255, 105, 0), (255, 205, 0)]),
+             ("rose", [(190, 60, 255), (255, 40, 120)]),
+             ("dahlia", [(255, 70, 80), (255, 120, 210)]),
+             ("daisy", [(195, 150, 255), (255, 235, 70)])]
+
+    def __init__(self, w, h, seed=4, hero_r=165, ring_gap=0.8, sweep=0.55, dur=1.35, spin=11.0):
         rng = np.random.default_rng(seed)
         self.w, self.h = w, h
         cx, cy = w / 2, h / 2
+        self.cx, self.cy = cx, cy
+        far = math.hypot(w / 2, h / 2)
         self.flowers = []
-        self.flowers.append(Flower(cx, cy, hero_r, "rose", PAL["rose"][1], 0.0, 1.7, rng, twist=-45))
-        golden = math.pi * (3 - math.sqrt(5))
-        ax, ay = w * 0.78, h * 0.74  # ellipse that covers the screen
-        kinds = ["rose"] * 30 + ["marigold"] * 26 + ["dahlia"] * 16 + ["daisy"] * 18 + ["blossom"] * 10
-        for k in range(1, n):
-            rn = math.sqrt((k + 0.5) / n)
-            a = k * golden + 0.3
-            x, y = cx + ax * rn * math.cos(a), cy + ay * rn * math.sin(a)
-            x += rng.uniform(-18, 18)
-            y += rng.uniform(-18, 18)
-            kind = kinds[int(rng.integers(len(kinds)))]
-            R = rng.uniform(0.85, 1.1) * (92 + 55 * rn)
-            if kind == "blossom":
-                R *= 0.7
-            if kind == "daisy":
-                R *= 0.95
-            if x < -R * 0.6 or x > w + R * 0.6 or y < -R * 0.6 or y > h + R * 0.6:
-                continue
-            st = first + spread * rn ** 1.1 + rng.uniform(0, 0.18)
-            pal = PAL[kind]
-            self.flowers.append(Flower(x, y, R, kind, pal[int(rng.integers(len(pal)))], st,
-                                       rng.uniform(0.95, 1.25), rng, depth=rn))
-        # fill any gaps that would show black at the end with small blossoms
-        cov = np.zeros((h, w), np.uint8)
-        for f in self.flowers:
-            cv2.circle(cov, (int(f.x), int(f.y)), int(f.R * 1.05), 255, -1)
-        extra = 0
-        while extra < 60:
-            dist = cv2.distanceTransform(255 - cov, cv2.DIST_L2, 5)
-            yx = np.unravel_index(np.argmax(dist), dist.shape)
-            if dist[yx] < 16:
+        hero = Flower(cx, cy, hero_r, "rose", (255, 40, 120), 0.0, 1.9, rng, twist=-50)
+        hero.ring, hero.r, hero.theta, hero.key = 0, 0.0, 0.0, 0
+        self.flowers.append(hero)
+        r_out = hero_r * 0.92
+        k = 1
+        while True:
+            R = min(150.0, 72 + 11 * k)
+            r = r_out + R * 0.86
+            if r - R > far:
                 break
-            y, x = yx
-            rn = min(1.0, math.hypot((x - cx) / ax, (y - cy) / ay))
-            kind = ["blossom", "daisy", "marigold"][extra % 3]
-            R = min(95.0, max(45.0, dist[yx] * 1.25))
-            pal = PAL[kind]
-            st = first + spread * rn ** 1.1 + rng.uniform(0.1, 0.3)
-            self.flowers.append(Flower(x, y, R, kind, pal[int(rng.integers(len(pal)))], st,
-                                       rng.uniform(0.9, 1.1), rng, depth=rn))
-            cv2.circle(cov, (int(x), int(y)), int(R * 1.05), 255, -1)
-            extra += 1
-        # draw order: latest bloomers underneath, so new flowers emerge from behind the bouquet
-        self.flowers.sort(key=lambda f: -f.start)
-        self.duration = max(f.start + f.dur for f in self.flowers)
-        # ambient: pollen motes + a few big out-of-focus petals drifting in front
+            n = max(6, int(round(2 * math.pi * r / (1.72 * R))))
+            kind, cols = self.RINGS[(k - 1) % len(self.RINGS)]
+            Rk = R * (0.8 if kind == "daisy" else 1.0)
+            s0 = 0.75 + (k - 1) * ring_gap
+            off = (k % 2) * math.pi / n
+            for j in range(n):
+                th = off + 2 * math.pi * j / n
+                f = Flower(0, 0, Rk, kind, cols[j % len(cols)], s0 + sweep * j / n + rng.uniform(0, 0.05), dur, rng,
+                           leaves=True)
+                f.ring, f.r, f.theta, f.key = k, r, th, 2 * k
+                self.flowers.append(f)
+            # little blossoms beading the boundary to the next ring
+            rb = r + R * 0.95
+            for j in range(n):
+                th = off + 2 * math.pi * (j + 0.5) / n
+                pal = PAL["blossom"]
+                f = Flower(0, 0, R * 0.36, "blossom", pal[j % len(pal)], s0 + 0.35 + sweep * j / n, dur * 0.8, rng,
+                           leaves=False)
+                f.ring, f.r, f.theta, f.key = k, rb, th, 2 * k + 1
+                self.flowers.append(f)
+            r_out = r + R * 0.8
+            k += 1
+        self.nrings = k - 1
+        self.duration = max(f.start + f.dur for f in self.flowers) + 0.2
+        self.spin = spin
+        # draw order: outer rings first (bottom), the hero last (top)
+        self.flowers.sort(key=lambda f: -f.key)
         self.motes = dict(x=rng.uniform(0, w, 220), y=rng.uniform(0, h, 220), r=rng.uniform(1.0, 3.2, 220),
                           sp=rng.uniform(15, 60, 220), ph=rng.uniform(0, 6.28, 220))
         self.fg = []
         for i in range(9):
             pal = PAL["blossom"] + PAL["rose"][:2]
-            self.fg.append(dict(x=rng.uniform(-100, w), y=rng.uniform(-h * 0.6, h * 0.3), vx=rng.uniform(40, 110),
-                                vy=rng.uniform(120, 230), s=rng.uniform(40, 80), rot=rng.uniform(0, 360),
+            self.fg.append(dict(x=rng.uniform(-100, w), y=rng.uniform(-h * 0.6, h * 0.3), vx=rng.uniform(30, 80),
+                                vy=rng.uniform(80, 160), s=rng.uniform(40, 80), rot=rng.uniform(0, 360),
                                 spin=rng.uniform(-90, 90), col=pal[i % len(pal)], blur=rng.uniform(3, 7)))
-        self.full = None
+
+    def ring_angle(self, ring, t):
+        """Rings turn in alternating directions, then settle by the end of the bloom."""
+        if ring == 0:
+            return 0.0
+        sgn = 1 if ring % 2 else -1
+        amp = math.radians(self.spin) * (1 + 0.15 * ring)
+        return sgn * amp * float(smooth(0.0, self.duration, t))
 
     def base(self, t):
-        """Flowers only (no ambient), float32 BGR. Finished flowers are merged into one cached layer."""
-        if not hasattr(self, "_order") or t < getattr(self, "_last_t", -1):
-            self._order = sorted(self.flowers, key=lambda f: f.start)  # top of the stack first
-            self._top = np.zeros((self.h, self.w, 4), np.float32)    # premultiplied, everything finished
-            self._ndone = 0
-        self._last_t = t
-        # flowers finish in roughly start order; a finished flower sits UNDER every earlier one
-        while self._ndone < len(self._order) and (t - self._order[self._ndone].start) / self._order[self._ndone].dur >= 1:
-            f = self._order[self._ndone]
-            spr, org = f.sprite(1.0)
-            tmp = np.zeros((self.h, self.w, 4), np.float32)
-            composite4(tmp, spr, org)
-            self._top += tmp * (1 - self._top[..., 3:4])
-            f.cache = None  # free memory, it lives in _top now
-            self._ndone += 1
         canvas = np.empty((self.h, self.w, 3), np.float32)
         canvas[:] = (9, 8, 10)
-        for f in self._order[self._ndone:][::-1]:
+        for f in self.flowers:
             tau = (t - f.start) / f.dur
             if tau <= 0:
                 continue
-            spr, org = f.sprite(tau)
-            composite(canvas, spr, org)
-        canvas *= (1 - self._top[..., 3:4])
-        canvas += self._top[..., :3]
+            a = f.theta + self.ring_angle(f.ring, t)
+            f.x = self.cx + f.r * math.cos(a)
+            f.y = self.cy + f.r * math.sin(a)
+            m = f.span + f.R * 0.3
+            if f.x < -m or f.x > self.w + m or f.y < -m or f.y > self.h + m:
+                continue
+            spr = f.sprite(tau)
+            composite(canvas, spr, f.origin(spr))
         return canvas
 
     def ambient(self, canvas, t, strength=1.0):
@@ -437,8 +441,7 @@ class Garden:
             cv2.circle(glow, (int(xi / 2 * 4), int(yi / 2 * 4)), int(ri * 2), float(ti), -1, cv2.LINE_AA, 2)
         glow = cv2.resize(cv2.GaussianBlur(glow, (0, 0), 1.2), (self.w, self.h))
         canvas += glow[..., None] * np.array([150, 215, 255], np.float32) * 0.9 * strength
-        # foreground petals (bokeh, close to the lens)
-        for p in self.fg:
+        for p in self.fg:  # out-of-focus petals close to the lens
             px, py = p["x"] + p["vx"] * t, p["y"] + p["vy"] * t
             if py > self.h + 100:
                 continue
