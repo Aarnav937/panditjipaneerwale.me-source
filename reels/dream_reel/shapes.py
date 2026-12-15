@@ -209,7 +209,8 @@ def mosaic_targets(img, levels=(46, 31, 21, 14, 9), density=0.64, thresh=(0, 9, 
 # For big particles (30-220 px) every shape is drawn individually with cv2 so it can carry
 # real shading: glossy hearts, bevelled 3D stars, horizontal fish silhouettes (and optional leaves).
 FISH = 3
-KIND_NAMES = {"heart": HEART, "star": STAR, "leaf": LEAF, "fish": FISH}
+CAT = 4
+KIND_NAMES = {"heart": HEART, "star": STAR, "leaf": LEAF, "fish": FISH, "cat": CAT}
 
 
 def _fish_outline(n=36):
@@ -286,6 +287,8 @@ def draw_big(img, mask, kind, cx, cy, s, rot, col, flip=1.0):
                 seg = _xf(np.array([[v, 0.0], [v + 0.13, sg * 0.13]]), cx, cy, s, ca, sa)
                 _pl(img, seg, _c(col, 1.25, 25), max(1, th * 0.6), closed=False)
         _pl(img, P, _c(col, 0.45), th)
+    elif kind == CAT:
+        draw_cat(img, mask, cx, cy, s, rot, col, flip)
     else:  # FISH silhouette: two-tone body + a soft gloss streak, like the hearts
         P = _xf(_FISH, cx, cy, s, ca, sa, flip)
         _fp(mask, P, 255)
@@ -296,6 +299,86 @@ def draw_big(img, mask, kind, cx, cy, s, rot, col, flip=1.0):
         streak = np.stack([np.linspace(0.36, -0.08, 12), -0.13 + 0.06 * np.linspace(0, 1, 12) ** 2], 1)
         _pl(img, _xf(streak, cx, cy, s, ca, sa, flip), _c(col, 0.35, 175), max(1, th * 1.4), closed=False)
         _pl(img, P, _c(col, 0.45), th)
+
+
+def _ellipse_pts(cx, cy, rx, ry, n=40, a0=0.0, a1=2 * math.pi):
+    t = np.linspace(a0, a1, n)
+    return np.stack([cx + rx * np.cos(t), cy + ry * np.sin(t)], 1)
+
+
+def _cat_parts():
+    """Kawaii cat head in unit space (width ~1, centred). Returns dict of polygons."""
+    head = _ellipse_pts(0.0, 0.07, 0.47, 0.36, 56)
+    # ears: rounded-tip triangles
+    def ear(sg):
+        base_out = np.array([sg * 0.45, -0.02])
+        tip = np.array([sg * 0.37, -0.47])
+        base_in = np.array([sg * 0.07, -0.25])
+        # round the tip with a small arc
+        pts = [base_out]
+        for u in np.linspace(0, 1, 7):
+            a = (1 - u) * (tip + (base_out - tip) * 0.14) + u * (tip + (base_in - tip) * 0.14)
+            pts.append(a + (tip - a) * 0.55 * math.sin(math.pi * u))
+        pts.append(base_in)
+        return np.array(pts)
+    def inner_ear(sg):
+        return np.array([[sg * 0.36, -0.08], [sg * 0.345, -0.38], [sg * 0.15, -0.22]])
+    return {"head": head, "earL": ear(-1), "earR": ear(1), "inL": inner_ear(-1), "inR": inner_ear(1)}
+
+
+_CAT = _cat_parts()
+_CAT_SIL = np.concatenate([_CAT["earL"], _CAT["head"]])  # rough, used for outline-free sampling only
+PINK = (180, 150, 255)  # BGR
+
+
+def _mix(a, b, k):
+    return tuple(float(x * (1 - k) + y * k) for x, y in zip(a, b))
+
+
+def draw_cat(img, mask, cx, cy, s, rot, col, flip=1.0):
+    """Kawaii cat head: two-tone fur, pink inner ears, glossy eyes, nose, 'w' mouth, whiskers."""
+    a = math.radians(rot)
+    ca, sa = math.cos(a), math.sin(a)
+    X = lambda p: _xf(np.asarray(p, np.float64), cx, cy, s, ca, sa, flip)  # noqa: E731
+    th = max(1.0, s * 0.026)
+    dark = _c(col, 0.42)
+    for k in ("earL", "earR", "head"):
+        _fp(mask, X(_CAT[k]), 255)
+    for k, ki in (("earL", "inL"), ("earR", "inR")):
+        _fp(img, X(_CAT[k]), _c(col, 0.78))
+        if s >= 26:
+            _fp(img, X(_CAT[ki]), _mix(_c(col, 1.05, 10), PINK, 0.55))
+        _pl(img, X(_CAT[k]), dark, th, closed=False)
+    _fp(img, X(_CAT["head"]), _c(col, 0.8))
+    lit = _ellipse_pts(-0.03, 0.02, 0.42, 0.3, 40)
+    _fp(img, X(lit), _c(col, 1.04, 8))
+    # muzzle glow
+    _fp(img, X(_ellipse_pts(0.0, 0.2, 0.2, 0.12, 24)), _c(col, 1.18, 30))
+    # gloss on the forehead
+    _fp(img, X(_ellipse_pts(-0.17, -0.1, 0.1, 0.045, 18)), _c(col, 0.35, 170))
+    if s >= 18:
+        eye = _c(col, 0.18)
+        for sg in (-1, 1):
+            _fp(img, X(_ellipse_pts(sg * 0.18, 0.06, 0.06, 0.08, 20)), eye)
+            if s >= 34:
+                _fp(img, X(_ellipse_pts(sg * 0.18 - 0.02, 0.035, 0.022, 0.026, 10)), (250, 250, 250))
+        # nose + mouth
+        _fp(img, X([[-0.045, 0.15], [0.045, 0.15], [0.0, 0.195]]), _mix(_c(col, 0.8), PINK, 0.7))
+        if s >= 40:
+            u = np.linspace(0, 1, 9)
+            for sg in (-1, 1):
+                m = np.stack([sg * 0.075 * u, 0.2 + 0.045 * np.sin(np.pi * u)], 1)
+                _pl(img, X(m), dark, max(1, th * 0.8), closed=False)
+            # blush
+            for sg in (-1, 1):
+                _fp(img, X(_ellipse_pts(sg * 0.3, 0.2, 0.065, 0.035, 14)), _mix(_c(col, 1.0), PINK, 0.6))
+        if s >= 70:
+            for sg in (-1, 1):
+                for dy in (-0.02, 0.04):
+                    wpts = X([[sg * 0.33, 0.15 + dy * 0.5], [sg * 0.58, 0.1 + dy * 1.6]])
+                    _pl(img, wpts, _c(col, 0.4, 150), max(1, th * 0.55), closed=False)
+                    _pl(mask, wpts, 255, max(1, th * 0.55), closed=False)
+    _pl(img, X(_CAT["head"]), dark, th)
 
 
 class BigRenderer:
@@ -322,8 +405,8 @@ class BigRenderer:
 
 
 def big_mosaic(img, levels=(200, 128, 80, 50, 32), density=0.7, thresh=(0, 8, 11, 14, 999),
-               mix=(0.4, 0.3, 0.0, 0.3), focus=None, seed=21):
-    """Big-shape mosaic of the picture, coarse -> fine. mix = heart, star, leaf, fish-shape."""
+               mix=(0.4, 0.25, 0.0, 0.0, 0.35), focus=None, seed=21):
+    """Big-shape mosaic of the picture, coarse -> fine. mix = heart, star, leaf, fish-shape, cat."""
     rng = np.random.default_rng(seed)
     h, w = img.shape[:2]
     imgf = img.astype(np.float32)
@@ -347,11 +430,12 @@ def big_mosaic(img, levels=(200, 128, 80, 50, 32), density=0.7, thresh=(0, 8, 11
             keep = std[py.astype(int), px.astype(int)] >= th
             px, py = px[keep], py[keep]
         n = len(px)
-        m = np.array(mix, float)
-        kind = rng.choice(4, n, p=m / m.sum())
-        size = sz * rng.uniform(0.85, 1.15, n) * np.where(kind == LEAF, 1.2, np.where(kind == FISH, 1.25, 1.0))
-        rot = np.select([kind == HEART, kind == STAR, kind == LEAF], [rng.uniform(-18, 18, n), rng.uniform(-36, 36, n),
-                        rng.uniform(-20, 20, n)], rng.uniform(-14, 14, n))
+        m = np.array(tuple(mix) + (0.0,) * (5 - len(mix)), float)
+        kind = rng.choice(5, n, p=m / m.sum())
+        size = sz * rng.uniform(0.85, 1.15, n) * np.select([kind == LEAF, kind == FISH, kind == CAT], [1.2, 1.25, 1.12], 1.0)
+        rot = np.select([kind == HEART, kind == STAR, kind == LEAF, kind == CAT],
+                        [rng.uniform(-18, 18, n), rng.uniform(-36, 36, n), rng.uniform(-20, 20, n),
+                         rng.uniform(-12, 12, n)], rng.uniform(-14, 14, n))
         out["pos"].append(np.stack([px, py], 1)); out["size"].append(size); out["rot"].append(rot)
         out["kind"].append(kind); out["col"].append(blur[py.astype(int), px.astype(int)])
         out["level"].append(np.full(n, li)); out["flip"].append(rng.choice([-1.0, 1.0], n))
