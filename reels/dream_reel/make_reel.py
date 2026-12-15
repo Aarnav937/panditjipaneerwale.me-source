@@ -403,7 +403,7 @@ class Reel:
         S_T1, S_T2, S_T3 = 2.4, 6.0, 9.3
         T["form1"], T["form2"], T["portrait"] = T["break"] + S_T1, T["break"] + S_T2, T["break"] + S_T3
         T["wink"] = T["break"] + S_T1 + 2.75
-        T["beats"] = [T["break"] + S_T2 + 1.95, T["break"] + S_T2 + 2.75]
+        T["beats"] = [T["break"] + S_T2 + 1.95, T["break"] + S_T2 + 2.7]
         T["land"] = T["break"] + 14.6
         T["melt"] = T["land"] + 0.7
         T["final"] = T["melt"] + 1.5

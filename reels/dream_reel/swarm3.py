@@ -89,8 +89,17 @@ def cat_face_image(cx, cy, s):
     f[dark] = (215, 90, 190)  # outline/mouth: bright violet so the lines read on black
     img = np.clip(f, 0, 255).astype(np.uint8)
     m2 = np.zeros_like(mask)
+    fur = tuple(float(min(255, v * 1.04 + 8)) for v in (195, 160, 255))
+    # paint over the forehead gloss (it reads as a white blob in particles) and the round eyes
+    cv2.ellipse(img, (int(cx - 0.17 * s), int(cy - 0.1 * s)), (int(0.13 * s), int(0.07 * s)), 0, 0, 360, fur, -1,
+                cv2.LINE_AA)
+    for sg in (-1, 1):
+        cv2.ellipse(img, (int(cx + sg * 0.18 * s), int(cy + 0.06 * s)), (int(0.085 * s), int(0.105 * s)), 0, 0, 360,
+                    fur, -1, cv2.LINE_AA)
     for sg in (-1, 1):  # heart eyes
-        shapes.draw_big(img, m2, shapes.HEART, cx + sg * 0.18 * s, cy + 0.065 * s, 0.2 * s, sg * -8, (70, 40, 245))
+        shapes.draw_big(img, m2, shapes.HEART, cx + sg * 0.18 * s, cy + 0.065 * s, 0.22 * s, sg * -8, (70, 40, 245))
+    nose = np.array([[cx - 0.06 * s, cy + 0.145 * s], [cx + 0.06 * s, cy + 0.145 * s], [cx, cy + 0.205 * s]])
+    cv2.fillPoly(img, [np.round(nose * 16).astype(np.int32)], (150, 90, 255), cv2.LINE_AA, 4)
     return img, mask
 
 
@@ -186,7 +195,7 @@ class Swarm3:
         self.span = self.T3 + float(self.d3.max()) + self.dur3
         self.renderer = shapes.BigRenderer(W, H)
         self.WINK = self.T1 + 2.75
-        self.BEATS = (self.T2 + 1.95, self.T2 + 2.75)
+        self.BEATS = (self.T2 + 1.95, self.T2 + 2.7)
 
     # ------------------------------------------------------------------
     def screen_alpha(self, t):

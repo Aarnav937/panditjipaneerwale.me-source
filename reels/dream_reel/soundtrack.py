@@ -106,7 +106,7 @@ def build(path, T, dur):
     m.add("kenney_close_02", T["crt"] + 0.1, 0.9, rate=0.7)
     m.add("kenney_lowfreq_explosion", T["crt"] + 0.12, 0.35, fade_out=0.8)
     # ---- music: piano waltz enters on the black, under the title
-    mus = T["title"] - 0.3
+    mus = T["black"] - 0.3  # puts the shatter, landing and kitten hop on downbeats of the waltz
     m.add("snowfall_music", mus, 0.85, fade_in=1.2, length=dur - mus, fade_out=2.5, music=True)
     # ---- title
     m.add("magical_1", T["title"] + 0.5, 0.9)
